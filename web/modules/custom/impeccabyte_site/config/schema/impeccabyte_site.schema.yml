@@ -83,9 +83,6 @@ impeccabyte_site.wording:
     signup_lead:
       type: text
       label: 'Sign-up: text'
-    signup_done:
-      type: label
-      label: 'Sign-up: line after it worked'
     signup_closed:
       type: text
       label: 'Sign-up: line while no form is connected'
@@ -95,6 +92,12 @@ impeccabyte_site.wording:
     signup_form:
       type: string
       label: 'HubSpot form id'
+    hubspot_region:
+      type: string
+      label: 'HubSpot region'
+    hubspot_scheduler:
+      type: string
+      label: 'HubSpot calendar address'
     legal_blocked:
       type: text
       label: 'Legal pages: note below the policy'

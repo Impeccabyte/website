@@ -14,7 +14,7 @@
         const guides = [...section.querySelectorAll('.thirds > [data-topic]')];
         const count = section.querySelector('[role=status]');
         const more = section.querySelector('.s-guide-latest__more');
-        const everything = count.textContent;
+        const everything = count?.textContent;
         let all = false;
 
         const show = (chosen) => {
@@ -25,7 +25,7 @@
             guide.hidden = !found.slice(0, limit).includes(guide);
           });
           chips.forEach((chip) => chip.setAttribute('aria-pressed', String(chip === chosen)));
-          count.textContent = topic
+          if (count) count.textContent = topic
             ? Drupal.formatPlural(found.length, '1 guide about @topic', '@count guides about @topic', {
                 '@topic': chosen.textContent.toLowerCase(),
               })

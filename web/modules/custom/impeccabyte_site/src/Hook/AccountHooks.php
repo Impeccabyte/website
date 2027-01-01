@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Drupal\impeccabyte_site\Hook;
 
+use Drupal\Core\Cache\CacheableMetadata;
 use Drupal\Core\Entity\EntityTypeManagerInterface;
 use Drupal\Core\Flood\FloodInterface;
 use Drupal\Core\Form\FormStateInterface;
@@ -66,12 +67,15 @@ final class AccountHooks {
    */
   #[Hook('form_user_login_form_alter')]
   public function login(array &$form): void {
+    // The link waits until the dashboard has an address.
+    $wording = \Drupal::config('impeccabyte_site.wording');
+    CacheableMetadata::createFromRenderArray($form)->addCacheableDependency($wording)->applyTo($form);
     $this->page($form, [
       'heading' => $this->t('Welcome back'),
       'lead' => $this->t('This log-in is for the Impeccabyte team.'),
       'art' => 'account-login',
       'background' => 'slate',
-      'after' => $this->t('Looking for your business? <a href=":url">Go to your dashboard</a>', [':url' => Url::fromRoute('impeccabyte_site.dashboard')->toString()]),
+      'after' => $wording->get('dashboard_url') ? $this->t('Looking for your business? <a href=":url">Go to your dashboard</a>', [':url' => Url::fromRoute('impeccabyte_site.dashboard')->toString()]) : '',
     ]);
     $form['name']['#required_error'] = $this->t('Enter your username.');
     $form['pass']['#required_error'] = $this->t('Enter your password.');

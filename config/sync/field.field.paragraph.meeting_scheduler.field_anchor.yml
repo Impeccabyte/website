@@ -1,0 +1,19 @@
+uuid: 6063f547-ca13-41f3-aa75-1cc4b8d47474
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_anchor
+    - paragraphs.paragraphs_type.meeting_scheduler
+id: paragraph.meeting_scheduler.field_anchor
+field_name: field_anchor
+entity_type: paragraph
+bundle: meeting_scheduler
+label: 'Link name'
+description: 'Lets a link jump to this section. With the name "compare" the link ends in #compare. Leave it empty if you do not need it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

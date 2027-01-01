@@ -1,0 +1,34 @@
+uuid: bf7d77d4-9165-4f8f-a450-7111075bd810
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.meeting_scheduler.field_anchor
+    - field.field.paragraph.meeting_scheduler.field_note
+    - paragraphs.paragraphs_type.meeting_scheduler
+  module:
+    - text
+id: paragraph.meeting_scheduler.default
+targetEntityType: paragraph
+bundle: meeting_scheduler
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_note:
+    type: text_textarea
+    weight: 0
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

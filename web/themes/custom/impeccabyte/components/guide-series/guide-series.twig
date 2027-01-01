@@ -1,3 +1,6 @@
+{% set written = series.items|default([])|filter(item => item.guide) %}
+{# A series starts with two guides people can read. #}
+{% if written|length > 1 %}
 <section{% if anchor %} id="{{ anchor }}"{% endif %} class="bg-blush s-guide-series">
   <div class="wrap s-guide-series__inner">
     <div class="s-guide-series__top">
@@ -7,7 +10,7 @@
       {% endif %}
     </div>
     <ol class="list s-guide-series__road">
-      {% for item in series.items|filter(item => item.guide) %}
+      {% for item in written %}
         <li>
           <span class="s-guide-series__pin" aria-hidden="true">{{ loop.index }}</span>
           <a href="{{ item.guide.url }}">{{ item.label }}
@@ -18,3 +21,4 @@
     </ol>
   </div>
 </section>
+{% endif %}

@@ -623,6 +623,20 @@ sections:
       heading: { type: string, label: 'Heading', required: true }
       items: { type: items, label: 'Links', item: link_card, required: true }
       note: { type: html, label: 'Text below' }
+  request_form:
+    label: 'HubSpot form'
+    help: 'A form made in HubSpot, with a few notes next to it. The account it belongs to is under Content, Site wording, HubSpot.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      form_id: { type: string, label: 'HubSpot form ID', help: 'In HubSpot, open the form and copy the long code in its address.', required: true }
+      items: { type: items, label: 'Notes next to the form', item: point }
+      note: { type: html, label: 'Text below the notes' }
+  meeting_scheduler:
+    label: 'Meeting calendar'
+    help: 'The HubSpot calendar for booking a meeting. Its address is under Content, Site wording, HubSpot.'
+    fields:
+      note: { type: html, label: 'Text below the calendar' }
   notes_scene:
     label: 'Three notes above a drawing'
     fields:

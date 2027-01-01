@@ -1,0 +1,16 @@
+{#
+  form: portal, region, form (the ID) and title, or nothing when HubSpot is not
+  set up. HubSpot's script finds the hs-form-html element and fills it.
+#}
+{% set mail %}<a href="mailto:howdy@impeccabyte.com">howdy@impeccabyte.com</a>{% endset %}
+{% if form %}
+  {{ attach_library('impeccabyte/hubspot-forms') }}
+  <div class="c-hubspot-form" data-hubspot-form data-title="{{ form.title }}" aria-busy="true">
+    <div class="c-hubspot-form__wait" role="status"><span class="visually-hidden">{{ 'Loading the form.'|t }}</span></div>
+    <div class="hs-form-html" data-region="{{ form.region }}" data-form-id="{{ form.form }}" data-portal-id="{{ form.portal }}"></div>
+    <p class="body c-hubspot-form__late" hidden>{{ 'The form is taking longer than usual. Refresh the page, or write to'|t }} {{ mail }}</p>
+    <noscript><p class="body">{{ 'This form needs JavaScript. Turn it on, or write to'|t }} {{ mail }}</p></noscript>
+  </div>
+{% else %}
+  <p class="body">{{ closed ?: 'This form isn’t open yet. Write to us and a person will answer:'|t }}{% if not closed %} {{ mail }}{% endif %}</p>
+{% endif %}

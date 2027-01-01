@@ -1,0 +1,19 @@
+uuid: 4dc766b6-0f9b-4169-9fe7-236070c66e1f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lead
+    - paragraphs.paragraphs_type.request_form
+id: paragraph.request_form.field_lead
+field_name: field_lead
+entity_type: paragraph
+bundle: request_form
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

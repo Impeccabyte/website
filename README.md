@@ -32,7 +32,10 @@ deletes the database, so avoid it.
 | Guide topics, kinds and "Words worth knowing" | Structure, Taxonomy |
 | The guides on the Guides page | Content, edit the page "Guides" |
 | Words that service pages, guides, search and sign-up share | Content, Site wording |
-| The dashboard link, the email sign-up and the legal page codes | Content, Site wording |
+| The dashboard link, the HubSpot account and the legal page codes | Content, Site wording |
+| The questions in a form | HubSpot |
+| Which form a page shows | Content, edit the page, open "HubSpot form" |
+| Old addresses that lead to new pages | Configuration, URL redirects |
 | The emails for accounts | Configuration, Account settings |
 | The text while the site is closed | Configuration, Maintenance mode |
 | Footer introduction and disclosures | Content, Blocks |
@@ -50,6 +53,16 @@ The price is then always the one under Rates and fees.
 
 People with the Content editor role can do all of this. They cannot change
 modules, content types or settings.
+
+## Forms
+
+The quote form, the email sign-up and the meeting calendar come from HubSpot,
+and answers go straight there. Drupal stores none of them. To put another form
+on a page, add the section "HubSpot form" and paste the form's ID. The form
+takes the site's fonts and colors by itself. After someone sends the quote
+form, HubSpot opens the page set in the form, which is `/get-a-quote/thank-you`.
+
+Sending a form from a local copy creates a real contact in HubSpot.
 
 ## Guides
 

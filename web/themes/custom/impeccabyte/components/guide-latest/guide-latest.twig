@@ -1,14 +1,20 @@
+{# A single guide is already on the newsstand above. #}
+{% if guides|length > 1 %}
 <section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-guide-latest">
   <div class="s-guide-latest__top">
     <h2 class="big s-guide-latest__heading">{{ heading }}</h2>
+    {% if topics|length > 1 %}
     <div class="chips" role="group" aria-label="{{ 'Show a topic'|t }}">
       <a href="{{ search }}" class="chip" data-topic="">{{ 'Everything'|t }}</a>
       {% for topic in topics %}
         <a href="{{ topic.url }}" class="chip" data-topic="{{ topic.id }}">{{ topic.title }}</a>
       {% endfor %}
     </div>
+    {% endif %}
   </div>
-  <p class="body s-guide-latest__count" role="status">{{ 'The newest guides on everything'|t }}</p>
+  {% if topics|length > 1 %}
+    <p class="body s-guide-latest__count" role="status">{{ 'The newest guides on everything'|t }}</p>
+  {% endif %}
   <div class="thirds">
     {% for guide in guides %}
       <div data-topic="{{ guide.topic.id }}"{{ loop.index > 6 ? ' hidden' }}>
@@ -22,3 +28,4 @@
     </div>
   {% endif %}
 </section>
+{% endif %}

@@ -704,7 +704,7 @@
         "lead": "Take cards in person, online or on the road. Every fee is in writing before you sign.",
         "links": [
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           },
           {
@@ -915,11 +915,11 @@
         "lead": "Or tell us how you sell, and get a quote with every fee listed.",
         "links": [
           {
-            "uri": "https://impeccabyte.com/pricing#statement",
+            "uri": "internal:/get-a-quote",
             "title": "Send a statement"
           },
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           }
         ],
@@ -943,7 +943,7 @@
         "lead": "At the counter, at the table or at the market. Tap, chip, swipe and phone wallets all work.",
         "links": [
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           },
           {
@@ -1120,11 +1120,11 @@
         "lead": "We’ll suggest a setup and put every fee in writing. Have a recent statement? We’ll read it for free.",
         "links": [
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           },
           {
-            "uri": "https://impeccabyte.com/pricing#statement",
+            "uri": "internal:/get-a-quote",
             "title": "Send a statement"
           }
         ],
@@ -1148,7 +1148,7 @@
         "lead": "Send a link, add checkout to your site or bill on a schedule. You don’t need a website to start.",
         "links": [
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           },
           {
@@ -1313,11 +1313,11 @@
         "lead": "Tell us what you sell and we’ll put every fee in writing. Have a recent statement? We’ll read it for free.",
         "links": [
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           },
           {
-            "uri": "https://impeccabyte.com/pricing#statement",
+            "uri": "internal:/get-a-quote",
             "title": "Send a statement"
           }
         ],
@@ -1358,11 +1358,11 @@
         "text": "An estimate for cards taken in person, with typical network costs of 1.80% + 10¢. Simple is priced for US cards on a card reader. Your real numbers come from your statement.",
         "links": [
           {
-            "uri": "https://impeccabyte.com/pricing#statement",
+            "uri": "internal:/get-a-quote",
             "title": "Send a statement"
           },
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           }
         ]
@@ -1536,11 +1536,11 @@
         ],
         "links": [
           {
-            "uri": "https://impeccabyte.com/pricing#statement",
+            "uri": "internal:/get-a-quote",
             "title": "Send a statement"
           },
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           }
         ]
@@ -1563,7 +1563,7 @@
         "lead": "For businesses just starting out. We set up your payments on Stripe and test them with you. It’s [rate:simple-monthly] a month, and that covers support and account care.",
         "links": [
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           },
           {
@@ -1882,7 +1882,7 @@
         "heading": "Ready for your first sale?",
         "links": [
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           },
           {
@@ -1913,7 +1913,7 @@
         "heading": "Where your money is, and when",
         "lead": "How sales turn into deposits, and what happens if a customer questions one.",
         "link": {
-          "uri": "https://impeccabyte.com/get-a-quote",
+          "uri": "internal:/get-a-quote",
           "title": "Get a quote"
         },
         "items": [
@@ -2063,7 +2063,7 @@
             "title": "Get help"
           },
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           }
         ]
@@ -2114,11 +2114,11 @@
         "heading": "Tell us how you sell and we’ll pick one for you",
         "links": [
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           },
           {
-            "uri": "https://impeccabyte.com/pricing#statement",
+            "uri": "internal:/get-a-quote",
             "title": "Send a statement"
           }
         ],
@@ -2141,7 +2141,7 @@
         "heading": "Works with what you already use",
         "lead": "We start with your current tools and look for a way to connect them.",
         "link": {
-          "uri": "https://impeccabyte.com/get-a-quote",
+          "uri": "internal:/get-a-quote",
           "title": "Ask about your software"
         },
         "label": "Pick a kind of tool",
@@ -2338,11 +2338,11 @@
         "heading": "Tell us what you use and we’ll check it",
         "links": [
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           },
           {
-            "uri": "https://impeccabyte.com/pricing#statement",
+            "uri": "internal:/get-a-quote",
             "title": "Send a statement"
           }
         ]
@@ -2365,7 +2365,7 @@
         "heading": "What kind of business do you run?",
         "label": "Industry",
         "link": {
-          "uri": "https://impeccabyte.com/get-a-quote",
+          "uri": "internal:/get-a-quote",
           "title": "Get a quote"
         },
         "items": [
@@ -2479,11 +2479,11 @@
         "heading": "Don’t see yours? Tell us what you do.",
         "links": [
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           },
           {
-            "uri": "https://impeccabyte.com/pricing#statement",
+            "uri": "internal:/get-a-quote",
             "title": "Send a statement"
           }
         ],
@@ -2508,7 +2508,7 @@
         "lead": "Some industries get a closer look before they can take cards. We help you get ready for it.",
         "text": "Will you be approved? We can’t promise it. The processor and its banks decide.",
         "link": {
-          "uri": "https://impeccabyte.com/get-a-quote",
+          "uri": "internal:/get-a-quote",
           "title": "Start pre-qualification"
         },
         "art": "scene-folder"
@@ -2637,7 +2637,7 @@
             "title": "Ask for a review"
           },
           {
-            "uri": "https://impeccabyte.com/get-a-quote",
+            "uri": "internal:/get-a-quote",
             "title": "Get a quote"
           }
         ]
@@ -2710,6 +2710,53 @@
       {
         "type": "site_search",
         "heading": "Search the site"
+      }
+    ]
+  },
+  {
+    "path": "/get-a-quote",
+    "title": "Get a quote",
+    "summary": "Tell us what you sell and how you take payments. We’ll put every fee in writing.",
+    "search_group": "payments",
+    "sections": [
+      {
+        "type": "request_form",
+        "heading": "Tell us about your business",
+        "lead": "A few questions about what you sell and how you take payments. We’ll write back with a quote.",
+        "form_id": "488c32d9-d1a9-4516-8791-7e60be915a52",
+        "items": [
+          {
+            "heading": "Every fee in writing",
+            "text": "You see what it costs before you sign anything."
+          },
+          {
+            "heading": "Have a statement? Add it in step 3",
+            "text": "A PDF or a photo, from any processor. We’ll read every line for free."
+          },
+          {
+            "heading": "A quote is just a quote",
+            "text": "Asking doesn’t sign you up for anything."
+          }
+        ],
+        "note": "<p>Rather write? <a href=\"mailto:howdy@impeccabyte.com\">howdy@impeccabyte.com</a></p>"
+      }
+    ]
+  },
+  {
+    "path": "/get-a-quote/thank-you",
+    "title": "Quote request received",
+    "search_group": "hidden",
+    "sections": [
+      {
+        "type": "message_hero",
+        "background": "sky",
+        "heading": "Got it. Let’s get acquainted",
+        "lead": "Pick a time that works for you. We’ll talk through how you get paid today and what would make it easier.",
+        "art": "scene-thank-you"
+      },
+      {
+        "type": "meeting_scheduler",
+        "note": "<p>Can’t find a time? Write to <a href=\"mailto:howdy@impeccabyte.com\">howdy@impeccabyte.com</a>.</p>"
       }
     ]
   },
@@ -2885,11 +2932,11 @@
         "type": "message_hero",
         "background": "coral",
         "heading": "This gate’s locked",
-        "lead": "This page is for our team. If you’re looking for your filings or your payments, they’re in your dashboard.",
+        "lead": "This page is for our team. If you followed a link on our site to get here, tell us and we’ll fix it.",
         "links": [
           {
-            "uri": "internal:/dashboard",
-            "title": "Go to your dashboard"
+            "uri": "internal:/",
+            "title": "Back to the homepage"
           },
           {
             "uri": "internal:/user/login",

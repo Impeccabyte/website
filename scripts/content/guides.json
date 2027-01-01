@@ -48,7 +48,8 @@
       "background": "gold",
       "art": "cover-two-setups",
       "author": "Ryan Bealey",
-      "needs_check": true
+      "needs_check": true,
+      "hidden": true
     },
     {
       "title": "Get your tax ID yourself. It’s free.",
@@ -59,7 +60,8 @@
       "background": "blush",
       "art": "cover-tax-id",
       "author": "Ryan Bealey",
-      "needs_check": true
+      "needs_check": true,
+      "hidden": true
     },
     {
       "title": "What a registered agent does all year",
@@ -70,7 +72,8 @@
       "background": "sage",
       "art": "cover-registered-agent",
       "author": "Ryan Bealey",
-      "needs_check": true
+      "needs_check": true,
+      "hidden": true
     },
     {
       "title": "May 15 and your Texas LLC",
@@ -81,7 +84,8 @@
       "background": "peach",
       "art": "cover-may-15",
       "author": "Ryan Bealey",
-      "needs_check": true
+      "needs_check": true,
+      "hidden": true
     },
     {
       "title": "How to read your card statement",
@@ -92,7 +96,8 @@
       "background": "mist",
       "art": "cover-statement",
       "author": "Ryan Bealey",
-      "needs_check": false
+      "needs_check": false,
+      "hidden": true
     },
     {
       "title": "Where the money goes when someone taps a card",
@@ -103,7 +108,8 @@
       "background": "coral",
       "art": "cover-card-fee",
       "author": "Ryan Bealey",
-      "needs_check": false
+      "needs_check": false,
+      "hidden": true
     },
     {
       "title": "Cash and card prices: how to post them clearly",
@@ -114,7 +120,8 @@
       "background": "gold",
       "art": "cover-two-prices",
       "author": "Ryan Bealey",
-      "needs_check": true
+      "needs_check": true,
+      "hidden": true
     },
     {
       "title": "A customer disputed a charge. Now what?",
@@ -125,7 +132,8 @@
       "background": "slate",
       "art": "cover-dispute",
       "author": "Ryan Bealey",
-      "needs_check": false
+      "needs_check": false,
+      "hidden": true
     },
     {
       "title": "Why a deposit shows up later than you expected",
@@ -136,7 +144,8 @@
       "background": "sage",
       "art": "cover-deposit",
       "author": "Ryan Bealey",
-      "needs_check": false
+      "needs_check": false,
+      "hidden": true
     },
     {
       "title": "Picking a card reader for a food truck",
@@ -147,7 +156,8 @@
       "background": "mist",
       "art": "cover-food-truck",
       "author": "Ryan Bealey",
-      "needs_check": false
+      "needs_check": false,
+      "hidden": true
     },
     {
       "title": "Your first month taking cards",
@@ -158,7 +168,8 @@
       "background": "blush",
       "art": "cover-first-month",
       "author": "Ryan Bealey",
-      "needs_check": false
+      "needs_check": false,
+      "hidden": true
     },
     {
       "title": "Tips on the screen: cash, card and the awkward part",
@@ -169,7 +180,8 @@
       "background": "sage",
       "art": "cover-tips",
       "author": "Ryan Bealey",
-      "needs_check": false
+      "needs_check": false,
+      "hidden": true
     },
     {
       "title": "Before you sign an equipment lease",
@@ -180,7 +192,8 @@
       "background": "gold",
       "art": "cover-lease",
       "author": "Ryan Bealey",
-      "needs_check": false
+      "needs_check": false,
+      "hidden": true
     },
     {
       "title": "Your business name and your legal name",
@@ -191,7 +204,8 @@
       "background": "mist",
       "art": "cover-business-name",
       "author": "Ryan Bealey",
-      "needs_check": true
+      "needs_check": true,
+      "hidden": true
     },
     {
       "title": "Opening a shop in Texas: the paperwork, in order",

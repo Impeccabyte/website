@@ -77,7 +77,7 @@ final class Guides {
    * The page of a topic.
    */
   public function topic(TermInterface $term, CacheableMetadata $cache): array {
-    $others = array_values(array_filter($this->topics($cache), static fn ($topic) => $topic['id'] !== $term->id()));
+    $others = array_values(array_filter($this->usedTopics($cache), static fn ($topic) => $topic['id'] !== $term->id()));
     return [
       'guides' => $this->newest($cache, $term->id(), 6),
       'others' => $others,
@@ -135,6 +135,13 @@ final class Guides {
   }
 
   /**
+   * The topics that have a published guide, in order.
+   */
+  public function usedTopics(CacheableMetadata $cache): array {
+    return array_values(array_filter($this->topics($cache), fn (array $topic) => $this->query($cache)->condition('field_topic', $topic['id'])->range(0, 1)->execute()));
+  }
+
+  /**
    * Every kind of guide, in order.
    */
   public function kinds(CacheableMetadata $cache): array {
@@ -156,7 +163,8 @@ final class Guides {
     return [
       'heading' => $wording->get('signup_heading'),
       'lead' => $wording->get('signup_lead'),
-      'action' => Url::fromRoute('impeccabyte_site.signup')->toString(),
+      'hubspot' => $this->presenter->hubspot((string) $wording->get('signup_form'), (string) $wording->get('signup_heading'), $cache),
+      'closed' => $wording->get('signup_closed'),
     ];
   }
 
@@ -192,7 +200,7 @@ final class Guides {
     // A guide that is not published yet does not count.
     $items = array_values(array_filter($data['items'], static fn ($item) => $item['guide']));
     $at = array_search($node->id(), array_column(array_column($items, 'guide'), 'id'));
-    return $at === FALSE ? NULL : [
+    return $at === FALSE || count($items) < 2 ? NULL : [
       'title' => $data['title'],
       'inline' => $this->inline($data['title']),
       'items' => $items,

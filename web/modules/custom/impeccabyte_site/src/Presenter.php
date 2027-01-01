@@ -66,13 +66,12 @@ final class Presenter {
         break;
 
       case 'guide_topics':
-        $data['topics'] = ($this->guides)()->topics($cache);
+        $data['topics'] = ($this->guides)()->usedTopics($cache);
         break;
 
       case 'guide_latest':
         $data['guides'] = ($this->guides)()->newest($cache);
-        $used = array_column(array_filter(array_column($data['guides'], 'topic')), 'id');
-        $data['topics'] = array_values(array_filter(($this->guides)()->topics($cache), static fn ($topic) => in_array($topic['id'], $used)));
+        $data['topics'] = ($this->guides)()->usedTopics($cache);
         $data['search'] = ($this->guides)()->searchUrl($cache);
         break;
 
@@ -92,6 +91,15 @@ final class Presenter {
         $data = ($this->search)()->site($cache) + $data + ['wording' => $this->wording($cache)];
         break;
 
+      case 'request_form':
+        $data['hubspot'] = $this->hubspot((string) $data['form_id'], $data['heading'], $cache);
+        break;
+
+      case 'meeting_scheduler':
+        $address = (string) ($this->wording($cache)['hubspot_scheduler'] ?? '');
+        $data['address'] = str_starts_with($address, 'https://') ? strtok($address, '?#') . '?embed=true' : '';
+        break;
+
       case 'message_hero':
         $data['search_url'] = $this->url(Url::fromUri('internal:/search'), $cache);
         break;
@@ -103,6 +111,16 @@ final class Presenter {
         break;
     }
     return $data;
+  }
+
+  /**
+   * What the theme needs to show a form from HubSpot, or NULL without one.
+   */
+  public function hubspot(string $form, string $title, CacheableMetadata $cache): ?array {
+    $wording = $this->wording($cache);
+    $portal = (string) ($wording['signup_portal'] ?? '');
+    $region = (string) ($wording['hubspot_region'] ?? '');
+    return $portal && $region && $form ? ['portal' => $portal, 'region' => $region, 'form' => trim($form), 'title' => $title] : NULL;
   }
 
   /**

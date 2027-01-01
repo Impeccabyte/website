@@ -104,6 +104,20 @@
         font-size: clamp(30px, 3.2vw, 50px);
       }
     }
+    /* One guide fills the stand on its own. */
+    .s-guides-hero__guide:only-child {
+      grid-column: 1 / -1;
+      @media (min-width: 901px) {
+        flex-direction: row;
+        .s-guide-cover {
+          flex: 0 0 56%;
+          min-height: 400px;
+        }
+        .s-guides-hero__text {
+          justify-content: center;
+        }
+      }
+    }
     .s-guides-hero__counter {
       height: 34px;
       margin: 0 -16px;

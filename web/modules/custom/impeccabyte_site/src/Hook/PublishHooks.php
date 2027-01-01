@@ -13,6 +13,7 @@ use Drupal\Core\Render\Markup;
 use Drupal\Core\Routing\RouteMatchInterface;
 use Drupal\Core\Url;
 use Drupal\node\NodeInterface;
+use Drupal\taxonomy\TermInterface;
 
 /**
  * What search engines see, and what a guide needs before it goes live.
@@ -51,6 +52,13 @@ final class PublishHooks {
     $node = $this->route->getParameter('node');
     $name = (string) $this->route->getRouteName();
     if (!$node instanceof NodeInterface || $name !== 'entity.node.canonical') {
+      $term = $name === 'entity.taxonomy_term.canonical' ? $this->route->getParameter('taxonomy_term') : NULL;
+      if ($term instanceof TermInterface) {
+        CacheableMetadata::createFromRenderArray($attachments)->addCacheTags(['node_list:guide'])->applyTo($attachments);
+      }
+      if ($term instanceof TermInterface && $this->isEmpty($term->id())) {
+        $this->hide($attachments);
+      }
       if (str_starts_with($name, 'user.') || str_starts_with($name, 'impeccabyte_site.password')) {
         $this->hide($attachments);
       }
@@ -101,6 +109,9 @@ final class PublishHooks {
       if (($info['entity_type'] ?? '') === 'node' && ($node = $storage->load($info['id'])) && $this->isHidden($node)) {
         unset($links[$key]);
       }
+      elseif (($info['entity_type'] ?? '') === 'taxonomy_term' && $this->isEmpty($info['id'])) {
+        unset($links[$key]);
+      }
     }
   }
 
@@ -114,6 +125,15 @@ final class PublishHooks {
       'guide' => $node->get('field_parts')->isEmpty(),
       default => FALSE,
     };
+  }
+
+  /**
+   * Whether a topic has no published guide yet.
+   */
+  private function isEmpty(int|string $topic): bool {
+    return !$this->entityTypeManager->getStorage('node')->getQuery()->accessCheck(FALSE)
+      ->condition('type', 'guide')->condition('status', 1)->condition('field_topic', $topic)
+      ->range(0, 1)->execute();
   }
 
   /**
