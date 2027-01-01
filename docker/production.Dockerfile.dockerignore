@@ -1,0 +1,10 @@
+.git
+.env
+vendor
+web/core
+web/modules/contrib
+web/themes/contrib
+web/profiles/contrib
+web/sites/*/files
+scripts/content/disclosures.local.html
+BEFORE-LAUNCH.md

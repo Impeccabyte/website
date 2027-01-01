@@ -832,7 +832,7 @@ $settings['entity_update_backup'] = TRUE;
 # }
 
 /**
- * Local Docker settings. Secrets come from .env, through docker-compose.yml.
+ * Docker settings. Secrets come from .env, through the Compose file.
  */
 $databases['default']['default'] = [
   'driver' => 'mysql',
@@ -852,6 +852,15 @@ $databases['default']['default'] = [
 $settings['hash_salt'] = getenv('HASH_SALT');
 $settings['config_sync_directory'] = '../config/sync';
 $settings['trusted_host_patterns'] = ['^localhost$', '^127\.0\.0\.1$'];
+
+// On a server, docker-compose.production.yml adds its own host names.
+foreach (preg_split('/\s+/', (string) getenv('SITE_HOSTS'), -1, PREG_SPLIT_NO_EMPTY) as $host) {
+  $settings['trusted_host_patterns'][] = '^' . preg_quote($host) . '$';
+}
+if (getenv('BEHIND_PROXY') === 'on' && isset($_SERVER['REMOTE_ADDR'])) {
+  $settings['reverse_proxy'] = TRUE;
+  $settings['reverse_proxy_addresses'] = [$_SERVER['REMOTE_ADDR']];
+}
 
 // When Drupal cannot even start, for example without a database, visitors get
 // the same page as for any other error. The details go to the server log.
