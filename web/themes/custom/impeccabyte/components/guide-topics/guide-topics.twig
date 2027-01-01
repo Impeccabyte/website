@@ -1,3 +1,5 @@
+{# One topic is no choice, so the section waits for a second. #}
+{% if topics|length > 1 %}
 <section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-guide-topics">
   <h2 class="big s-guide-topics__heading">{{ heading }}</h2>
   <div class="s-guide-topics__folders">
@@ -6,3 +8,4 @@
     {% endfor %}
   </div>
 </section>
+{% endif %}

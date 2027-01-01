@@ -22,7 +22,7 @@ content:
       view_mode: default
       link: ''
     third_party_settings: {  }
-    weight: 114
+    weight: 115
     region: content
   links:
     settings: {  }

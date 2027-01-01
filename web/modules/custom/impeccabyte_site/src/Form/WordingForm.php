@@ -109,10 +109,13 @@ final class WordingForm extends ConfigFormBase {
       'signup' => [$this->t('Email sign-up'), [
         'signup_heading' => [$this->t('Heading')],
         'signup_lead' => [$this->t('Introduction')],
-        'signup_done' => [$this->t('Message after signing up')],
         'signup_closed' => [$this->t('Message while sign-up is not connected')],
-        'signup_portal' => [$this->t('HubSpot account number'), $this->t('Leave it empty to keep the sign-up closed.'), FALSE],
-        'signup_form' => [$this->t('HubSpot form ID'), $this->t('In HubSpot, open the form and copy the long code in its address.'), FALSE],
+        'signup_form' => [$this->t('HubSpot form ID'), $this->t('In HubSpot, open the form and copy the long code in its address. Empty it to close the sign-up.'), FALSE],
+      ]],
+      'hubspot' => [$this->t('HubSpot'), [
+        'signup_portal' => [$this->t('Account number'), $this->t('Every form on the site comes from this account. While it is empty, pages show an email address in place of a form.'), FALSE],
+        'hubspot_region' => [$this->t('Region'), $this->t('The short code in the embed snippet of a form, such as na2.'), FALSE],
+        'hubspot_scheduler' => [$this->t('Address of the meeting calendar'), $this->t('In HubSpot, open Meetings and copy the link of the calendar.'), FALSE],
       ]],
       'legal' => [$this->t('Legal pages'), [
         'legal_token' => [$this->t('GetTerms token'), $this->t('The long code in the embed snippet from GetTerms. While it is empty, the legal pages show their own text.'), FALSE],
@@ -139,6 +142,7 @@ final class WordingForm extends ConfigFormBase {
       }
     }
     $form['other']['dashboard_url']['#type'] = 'url';
+    $form['hubspot']['hubspot_scheduler']['#type'] = 'url';
     return parent::buildForm($form, $form_state);
   }
 
@@ -153,11 +157,20 @@ final class WordingForm extends ConfigFormBase {
     if (!$form_state->isValueEmpty('signup_portal') && !ctype_digit((string) $form_state->getValue('signup_portal'))) {
       $form_state->setErrorByName('signup_portal', $this->t('The account number only has digits.'));
     }
-    foreach (['signup_form' => '/^[0-9a-f-]{36}$/i', 'cookie_banner' => '/^[0-9a-f-]{36}$/i', 'legal_token' => '/^[\w-]+$/'] as $key => $pattern) {
+    foreach (['signup_form' => '/^[0-9a-f-]{36}$/i', 'cookie_banner' => '/^[0-9a-f-]{36}$/i', 'legal_token' => '/^[\w-]+$/', 'hubspot_region' => '/^[a-z]+\d*$/'] as $key => $pattern) {
       if (!$form_state->isValueEmpty($key) && !preg_match($pattern, (string) $form_state->getValue($key))) {
         $form_state->setErrorByName($key, $this->t('That does not look like the right code. Copy it again, without spaces or quotes.'));
       }
     }
+  }
+
+  /**
+   * {@inheritdoc}
+   */
+  public function submitForm(array &$form, FormStateInterface $form_state): void {
+    parent::submitForm($form, $form_state);
+    // The address of HubSpot's script holds the account number.
+    \Drupal::service('library.discovery')->clear();
   }
 
 }

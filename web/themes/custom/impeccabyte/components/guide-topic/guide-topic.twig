@@ -1,3 +1,4 @@
+{% set groups = groups|default([])|filter(group => group.guides) %}
 <div class="s-guide-topic">
   <section class="{{ bg(background) }} s-guide-topic__hero">
     <div class="s-guide-topic__text">

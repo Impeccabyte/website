@@ -36,6 +36,11 @@ getterms:
   js:
     https://gettermscdn.com/dist/js/embed.js: { type: external, minified: true, attributes: { defer: true } }
 
+# The account number in this address is set under Content, Site wording. See
+# impeccabyte_library_info_alter().
+hubspot-forms:
+  js: {}
+
 lottie:
   version: 5.x
   license:

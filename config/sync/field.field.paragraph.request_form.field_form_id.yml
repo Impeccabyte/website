@@ -1,0 +1,19 @@
+uuid: 90a87535-c9b4-4cb2-b15d-ef889f373887
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_form_id
+    - paragraphs.paragraphs_type.request_form
+id: paragraph.request_form.field_form_id
+field_name: field_form_id
+entity_type: paragraph
+bundle: request_form
+label: 'HubSpot form ID'
+description: 'In HubSpot, open the form and copy the long code in its address.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

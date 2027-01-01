@@ -36,14 +36,6 @@ impeccabyte_site.feedback:
       node:
         type: entity:node
 
-impeccabyte_site.signup:
-  path: '/guides/sign-up'
-  defaults:
-    _controller: '\Drupal\impeccabyte_site\Controller\GuideController::signup'
-  requirements:
-    _permission: 'access content'
-  methods: [POST]
-
 impeccabyte_site.dashboard:
   path: '/dashboard'
   defaults:

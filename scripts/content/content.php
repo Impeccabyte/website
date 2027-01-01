@@ -189,8 +189,8 @@ foreach ($guides['guides'] as $age => $item) {
   if (find('node', ['type' => 'guide', 'title' => $item['title']])) {
     continue;
   }
-  $node = Node::create(['type' => 'guide', 'title' => $item['title'], 'uid' => 1, 'created' => \Drupal::time()->getRequestTime() - 60 * $age, 'moderation_state' => 'published']);
-  fill($node, array_diff_key($item, ['title' => 1, 'related' => 1]));
+  $node = Node::create(['type' => 'guide', 'title' => $item['title'], 'uid' => 1, 'created' => \Drupal::time()->getRequestTime() - 60 * $age, 'moderation_state' => empty($item['hidden']) ? 'published' : 'archived']);
+  fill($node, array_diff_key($item, ['title' => 1, 'related' => 1, 'hidden' => 1]));
   $node->save();
   $new[] = [$node, $item['related'] ?? []];
   $made['guides'] = ($made['guides'] ?? 0) + 1;
@@ -261,7 +261,12 @@ if (\Drupal::hasService('simple_sitemap.entity_manager') && ($page = find('node'
 
 echo $made ? 'Added: ' . implode(', ', array_map(fn ($count, $name) => "$count $name", $made, array_keys($made))) . ".\n" : "Nothing to add.\n";
 
-// People who guess the address of the blog end up at the guides.
-if (!\Drupal::service('redirect.repository')->findBySourcePath('blog')) {
-  Redirect::create(['redirect_source' => ['path' => 'blog'], 'redirect_redirect' => 'internal:/guides', 'status_code' => 301])->save();
+// Addresses from the earlier site. The temporary ones lead to pages that may
+// come back, so search engines keep the old address.
+foreach ($read('redirects') as $kind => $redirects) {
+  foreach ($redirects as $from => $to) {
+    if (!\Drupal::service('redirect.repository')->findBySourcePath($from)) {
+      Redirect::create(['redirect_source' => ['path' => $from], 'redirect_redirect' => "internal:$to", 'status_code' => $kind === 'permanent' ? 301 : 302])->save();
+    }
+  }
 }

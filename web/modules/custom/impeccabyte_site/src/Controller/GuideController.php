@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Drupal\impeccabyte_site\Controller;
 
-use Drupal\Component\Utility\EmailValidatorInterface;
 use Drupal\Core\Cache\CacheableMetadata;
 use Drupal\Core\Cache\CacheableRedirectResponse;
 use Drupal\Core\Controller\ControllerBase;
@@ -14,11 +13,7 @@ use Drupal\Core\Flood\FloodInterface;
 use Drupal\Core\Routing\TrustedRedirectResponse;
 use Drupal\Core\Url;
 use Drupal\node\NodeInterface;
-use GuzzleHttp\ClientInterface;
-use GuzzleHttp\Exception\GuzzleException;
 use Symfony\Component\HttpFoundation\JsonResponse;
-use Symfony\Component\HttpFoundation\RedirectResponse;
-use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 
 /**
@@ -31,8 +26,6 @@ final class GuideController extends ControllerBase {
   public function __construct(
     private readonly Connection $database,
     private readonly FloodInterface $flood,
-    private readonly ClientInterface $http,
-    private readonly EmailValidatorInterface $emails,
   ) {}
 
   /**
@@ -49,51 +42,6 @@ final class GuideController extends ControllerBase {
         ->execute();
     }
     return new JsonResponse(['ok' => TRUE]);
-  }
-
-  /**
-   * Hands an email address to HubSpot.
-   */
-  public function signup(Request $request): Response {
-    $wording = $this->config('impeccabyte_site.wording');
-    $email = $request->request->all()['email'] ?? '';
-    $email = is_string($email) ? trim($email) : '';
-    [$portal, $form] = [(string) $wording->get('signup_portal'), (string) $wording->get('signup_form')];
-    $trap = $request->request->all()['website'] ?? '';
-    $ok = FALSE;
-    if (!$this->emails->isValid($email)) {
-      $text = $this->t('Enter an email address, like name@example.com.');
-    }
-    elseif ($portal === '' || $form === '') {
-      $text = $wording->get('signup_closed');
-    }
-    elseif (!$this->flood->isAllowed('impeccabyte_signup', 5)) {
-      $text = $this->t('That was a lot of tries. Please wait an hour and try again.');
-    }
-    else {
-      $this->flood->register('impeccabyte_signup');
-      $ok = TRUE;
-      // Only programs fill in the hidden field.
-      if ($trap === '') {
-        try {
-          $this->http->request('POST', 'https://api.hsforms.com/submissions/v3/integration/submit/' . rawurlencode($portal) . '/' . rawurlencode($form), [
-            'json' => ['fields' => [['objectTypeId' => '0-1', 'name' => 'email', 'value' => $email]]],
-            'timeout' => 8,
-          ]);
-        }
-        catch (GuzzleException $error) {
-          // The message can hold the address, so only the code is kept.
-          $this->getLogger('impeccabyte_site')->error('HubSpot did not take a sign-up. Code: @code', ['@code' => $error->getCode()]);
-          $ok = FALSE;
-        }
-      }
-      $text = $ok ? $wording->get('signup_done') : $this->t('That didn’t go through. Please try again in a few minutes.');
-    }
-    if (str_contains((string) $request->headers->get('Accept'), 'application/json')) {
-      return new JsonResponse(['ok' => $ok, 'text' => (string) $text]);
-    }
-    $ok ? $this->messenger()->addStatus($text) : $this->messenger()->addWarning($text);
-    return new RedirectResponse(Url::fromUri('internal:/guides')->toString(), 303);
   }
 
   /**

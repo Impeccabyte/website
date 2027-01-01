@@ -260,12 +260,12 @@
       "links": [
         {
           "title": "Get a free review",
-          "uri": "https://impeccabyte.com/pricing#statement",
+          "uri": "internal:/get-a-quote",
           "description": "Have a recent statement?"
         },
         {
           "title": "Get a quote",
-          "uri": "https://impeccabyte.com/get-a-quote",
+          "uri": "internal:/get-a-quote",
           "description": "Ready to start?"
         }
       ]
@@ -274,7 +274,8 @@
   "header-buttons": [
     {
       "title": "Log in",
-      "uri": "internal:/dashboard"
+      "uri": "internal:/dashboard",
+      "hidden": true
     },
     {
       "title": "Get started",
@@ -451,7 +452,8 @@
         },
         {
           "title": "Log in",
-          "uri": "internal:/dashboard"
+          "uri": "internal:/dashboard",
+          "hidden": true
         }
       ]
     }

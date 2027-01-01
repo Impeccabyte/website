@@ -1,0 +1,31 @@
+uuid: 980b29ac-a331-4859-b098-fd7760a59f7b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.item_point
+    - paragraphs.paragraphs_type.request_form
+  module:
+    - entity_reference_revisions
+id: paragraph.request_form.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: request_form
+label: 'Notes next to the form'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_point: item_point
+    negate: 0
+    target_bundles_drag_drop:
+      item_point:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

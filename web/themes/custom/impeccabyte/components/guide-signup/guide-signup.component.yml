@@ -2,7 +2,3 @@ $schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schema
 name: "Email sign-up"
 group: Sections
 status: stable
-libraryOverrides:
-  dependencies:
-    - core/drupal
-    - core/once

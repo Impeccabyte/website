@@ -1,0 +1,24 @@
+uuid: 70afbddd-debc-4802-b963-6ad148512edd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_note
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.meeting_scheduler
+  module:
+    - text
+id: paragraph.meeting_scheduler.field_note
+field_name: field_note
+entity_type: paragraph
+bundle: meeting_scheduler
+label: 'Text below the calendar'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

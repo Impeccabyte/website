@@ -1,0 +1,89 @@
+/* HubSpot reads these variables in every step of a form, so the form looks like
+   the site without changes in HubSpot. */
+@layer detail {
+  .c-hubspot-form {
+    position: relative;
+    .c-hubspot-form__wait {
+      min-height: 360px;
+      border-radius: 20px;
+      background: var(--surface-sunken);
+    }
+    &:is(.is-ready, .is-late) .c-hubspot-form__wait {
+      display: none;
+    }
+  }
+}
+
+.c-hubspot-form .hs-form-html {
+  --hsf-global__font-family: var(--font-sans);
+  --hsf-global__color: var(--ink-900);
+  --hsf-background__padding: 0;
+  --hsf-background__background-color: transparent;
+  --hsf-background__border-width: 0;
+  --hsf-background__border-radius: 0;
+  --hsf-heading__font-family: var(--font-sans);
+  --hsf-heading__color: var(--ink-900);
+  --hsf-richtext__font-family: var(--font-sans);
+  --hsf-richtext__color: var(--ink-900);
+  --hsf-field-label__font-family: var(--font-sans);
+  --hsf-field-label__font-size: 17px;
+  --hsf-field-label__color: var(--ink-900);
+  --hsf-field-description__font-family: var(--font-sans);
+  --hsf-field-description__font-size: 15px;
+  --hsf-field-description__color: var(--ink-700);
+  --hsf-field-footer__font-family: var(--font-sans);
+  --hsf-field-footer__color: var(--ink-700);
+  --hsf-field-input__font-family: var(--font-sans);
+  --hsf-field-input__font-size: 18px;
+  --hsf-field-input__color: var(--ink-900);
+  --hsf-field-input__background-color: var(--white);
+  --hsf-field-input__placeholder-color: var(--ink-500);
+  --hsf-field-input__border-color: #5D6E79;
+  --hsf-field-input__border-radius: 14px;
+  --hsf-field-input__padding: 14px 16px;
+  --hsf-field-textarea__font-family: var(--font-sans);
+  --hsf-field-textarea__font-size: 18px;
+  --hsf-field-textarea__color: var(--ink-900);
+  --hsf-field-textarea__background-color: var(--white);
+  --hsf-field-textarea__placeholder-color: var(--ink-500);
+  --hsf-field-textarea__border-color: #5D6E79;
+  --hsf-field-textarea__border-radius: 14px;
+  --hsf-field-textarea__border-width: 1px;
+  --hsf-field-textarea__padding: 14px 16px;
+  --hsf-field-checkbox__color: #0B7457;
+  --hsf-field-checkbox__background-color: var(--white);
+  --hsf-field-checkbox__border-color: #5D6E79;
+  --hsf-field-radio__color: #0B7457;
+  --hsf-field-radio__background-color: var(--white);
+  --hsf-field-radio__border-color: #5D6E79;
+  --hsf-field-dropdown-options__border-radius: 14px;
+  --hsf-erroralert__font-family: var(--font-sans);
+  --hsf-erroralert__color: #A8123E;
+  --hsf-infoalert__font-family: var(--font-sans);
+  --hsf-infoalert__color: var(--ink-900);
+  --hsf-button__font-family: var(--font-sans);
+  --hsf-button__font-size: 16px;
+  --hsf-button__font-weight: 500;
+  --hsf-button__color: var(--on-action);
+  --hsf-button__background-color: var(--action);
+  --hsf-button__border-radius: var(--radius-md);
+  --hsf-button__padding: 16px 24px;
+  --hsf-button--hover__background-color: var(--action-hover);
+  --hsf-progressbar-text__font-family: var(--font-sans);
+  --hsf-progressbar-text__color: var(--ink-900);
+  --hsf-progressbar-progressLine__background-color: #0B7457;
+  --hsf-progressbar-trackLine__background-color: var(--ink-200);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.c-hubspot-form .hs-form-html a {
+  color: var(--text-link);
+  text-decoration: underline;
+}
+.c-hubspot-form .hs-form-html a:hover {
+  color: var(--text-strong);
+}
+/* HubSpot sets its headings far apart when they wrap. */
+.c-hubspot-form .hs-form-html h1 {
+  line-height: 1.2;
+}

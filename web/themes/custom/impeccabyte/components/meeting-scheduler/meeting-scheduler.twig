@@ -1,0 +1,8 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-meeting-scheduler">
+  {% if address %}
+    <iframe class="s-meeting-scheduler__calendar" src="{{ address }}" title="{{ 'Pick a time to meet with Impeccabyte'|t }}" data-meeting-calendar></iframe>
+  {% endif %}
+  {% if note %}
+    <div class="body s-meeting-scheduler__note">{{ note }}</div>
+  {% endif %}
+</section>

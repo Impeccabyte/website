@@ -1,0 +1,17 @@
+uuid: cde9f22d-58bb-475e-be37-aeff49a19f7b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.meeting_scheduler.field_anchor
+    - field.field.paragraph.meeting_scheduler.field_note
+    - paragraphs.paragraphs_type.meeting_scheduler
+id: paragraph.meeting_scheduler.default
+targetEntityType: paragraph
+bundle: meeting_scheduler
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_note: true
+  search_api_excerpt: true

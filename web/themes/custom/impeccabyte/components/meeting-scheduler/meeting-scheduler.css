@@ -1,0 +1,24 @@
+@layer detail {
+  .s-meeting-scheduler {
+    padding-block: clamp(40px, 5vw, 80px) clamp(72px, 8vw, 128px);
+    .s-meeting-scheduler__calendar {
+      display: block;
+      width: 100%;
+      max-width: 960px;
+      height: 764px;
+      margin: 0 auto;
+      border: 0;
+    }
+    .s-meeting-scheduler__note {
+      margin-top: 24px;
+      text-align: center;
+    }
+    /* The calendar is never narrower than 312px. */
+    @media (max-width: 400px) {
+      .s-meeting-scheduler__calendar {
+        width: calc(100% + 32px);
+        margin-inline: -16px;
+      }
+    }
+  }
+}

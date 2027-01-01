@@ -1,0 +1,10 @@
+uuid: 865b2d99-8765-49fa-9713-6b7b4a72ad6d
+langcode: en
+status: true
+dependencies: {  }
+id: request_form
+label: 'HubSpot form'
+icon_uuid: null
+icon_default: null
+description: 'A form made in HubSpot, with a few notes next to it. The account it belongs to is under Content, Site wording, HubSpot.'
+behavior_plugins: {  }

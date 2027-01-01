@@ -1,3 +1,4 @@
+{% if guides %}
 <section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-guide-picks">
   <h2 class="big s-guide-picks__heading">{{ heading }}</h2>
   <div class="thirds">
@@ -6,3 +7,4 @@
     {% endfor %}
   </div>
 </section>
+{% endif %}

@@ -1,0 +1,10 @@
+uuid: 925c4906-fa88-469f-af84-372b4fc1b3aa
+langcode: en
+status: true
+dependencies: {  }
+id: meeting_scheduler
+label: 'Meeting calendar'
+icon_uuid: null
+icon_default: null
+description: 'The HubSpot calendar for booking a meeting. Its address is under Content, Site wording, HubSpot.'
+behavior_plugins: {  }
