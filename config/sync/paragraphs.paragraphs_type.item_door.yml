@@ -1,0 +1,10 @@
+uuid: 5355e39c-2820-4c52-83d5-284d97fc1232
+langcode: en
+status: true
+dependencies: {  }
+id: item_door
+label: Door
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

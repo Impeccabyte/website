@@ -1,0 +1,31 @@
+uuid: 4cb4023c-60fc-4c47-b631-3c3b2e551221
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.compare
+    - paragraphs.paragraphs_type.item_column
+  module:
+    - entity_reference_revisions
+id: paragraph.compare.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: compare
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_column: item_column
+    negate: 0
+    target_bundles_drag_drop:
+      item_column:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

@@ -1,0 +1,29 @@
+uuid: 9a6616bd-a04f-45b2-a026-4b3036040ea9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.message_hero.field_anchor
+    - field.field.paragraph.message_hero.field_art
+    - field.field.paragraph.message_hero.field_background
+    - field.field.paragraph.message_hero.field_heading
+    - field.field.paragraph.message_hero.field_label
+    - field.field.paragraph.message_hero.field_lead
+    - field.field.paragraph.message_hero.field_links
+    - field.field.paragraph.message_hero.field_search
+    - paragraphs.paragraphs_type.message_hero
+id: paragraph.message_hero.default
+targetEntityType: paragraph
+bundle: message_hero
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_art: true
+  field_background: true
+  field_heading: true
+  field_label: true
+  field_lead: true
+  field_links: true
+  field_search: true
+  search_api_excerpt: true

@@ -1,0 +1,22 @@
+uuid: 5e1a3dce-711e-455a-93de-f97885cd1604
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.guide_kind
+  module:
+    - text
+id: taxonomy_term.guide_kind.default
+targetEntityType: taxonomy_term
+bundle: guide_kind
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

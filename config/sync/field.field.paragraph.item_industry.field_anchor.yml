@@ -1,0 +1,19 @@
+uuid: 3d26693f-24d0-440f-bc05-15be49f68a07
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_anchor
+    - paragraphs.paragraphs_type.item_industry
+id: paragraph.item_industry.field_anchor
+field_name: field_anchor
+entity_type: paragraph
+bundle: item_industry
+label: Anchor
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

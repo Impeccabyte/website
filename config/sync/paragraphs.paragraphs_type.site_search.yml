@@ -1,0 +1,10 @@
+uuid: 17288d90-24f1-4a22-a981-d7c458d18302
+langcode: en
+status: true
+dependencies: {  }
+id: site_search
+label: 'Search the whole site'
+icon_uuid: null
+icon_default: null
+description: 'The search field, the filters and the results. They fill themselves.'
+behavior_plugins: {  }

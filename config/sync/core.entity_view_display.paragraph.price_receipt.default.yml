@@ -1,0 +1,29 @@
+uuid: a751b23f-4834-4f7e-ab13-e019fa4da371
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.price_receipt.field_anchor
+    - field.field.paragraph.price_receipt.field_heading
+    - field.field.paragraph.price_receipt.field_items
+    - field.field.paragraph.price_receipt.field_lead
+    - field.field.paragraph.price_receipt.field_link
+    - field.field.paragraph.price_receipt.field_receipt_caption
+    - field.field.paragraph.price_receipt.field_receipt_heading
+    - field.field.paragraph.price_receipt.field_receipt_note
+    - paragraphs.paragraphs_type.price_receipt
+id: paragraph.price_receipt.default
+targetEntityType: paragraph
+bundle: price_receipt
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  field_link: true
+  field_receipt_caption: true
+  field_receipt_heading: true
+  field_receipt_note: true
+  search_api_excerpt: true

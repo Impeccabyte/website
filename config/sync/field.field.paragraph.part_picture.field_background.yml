@@ -1,0 +1,21 @@
+uuid: 41261c18-c55a-4c46-a130-d26fa95b194b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background
+    - paragraphs.paragraphs_type.part_picture
+  module:
+    - options
+id: paragraph.part_picture.field_background
+field_name: field_background
+entity_type: paragraph
+bundle: part_picture
+label: 'Color behind the drawing'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

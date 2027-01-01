@@ -1,0 +1,27 @@
+uuid: 163a0c75-5891-4ee3-b443-8f0541e61e35
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_series
+    - node.type.series
+    - paragraphs.paragraphs_type.guide_series
+id: paragraph.guide_series.field_series
+field_name: field_series
+entity_type: paragraph
+bundle: guide_series
+label: Series
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      series: series
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

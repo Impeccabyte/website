@@ -1,0 +1,24 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-dispute-path">
+  <div class="wrap s-dispute-path__inner">
+    <div class="s-dispute-path__group">
+      <h2 class="big s-dispute-path__heading">{{ heading }}</h2>
+      {% if lead %}
+        <p class="lead s-dispute-path__lead">{{ lead }}</p>
+      {% endif %}
+    </div>
+    <div class="dpw">
+      {{ art('dispute-road') }}
+      <ol class="list dp">
+        {% for item in items %}
+          <li>
+            {{ art(item.art, 's-dispute-path__item-art') }}
+            <h3 class="title-lg s-dispute-path__item-heading">{{ item.heading }}</h3>
+            {% if item.text %}
+              <p class="body s-dispute-path__item-text">{{ item.text }}</p>
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
+</section>

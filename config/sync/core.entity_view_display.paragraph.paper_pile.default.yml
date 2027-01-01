@@ -1,0 +1,27 @@
+uuid: 1c8db914-2218-4dd4-991b-7e18b84bc18a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.paper_pile.field_anchor
+    - field.field.paragraph.paper_pile.field_button
+    - field.field.paragraph.paper_pile.field_button_done
+    - field.field.paragraph.paper_pile.field_caption
+    - field.field.paragraph.paper_pile.field_heading
+    - field.field.paragraph.paper_pile.field_heading_done
+    - field.field.paragraph.paper_pile.field_items
+    - paragraphs.paragraphs_type.paper_pile
+id: paragraph.paper_pile.default
+targetEntityType: paragraph
+bundle: paper_pile
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_button: true
+  field_button_done: true
+  field_caption: true
+  field_heading: true
+  field_heading_done: true
+  field_items: true
+  search_api_excerpt: true

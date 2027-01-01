@@ -1,0 +1,19 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-service-related">
+  <h2 class="big s-service-related__heading">{{ heading }}</h2>
+  <div class="step">
+    {% for service in services %}
+      <a href="{{ service.url }}">
+        <span class="s-service-related__text">
+          {{ art('icon-corner', 's-service-related__art') }}
+        </span>
+        <span>
+          <h3 class="s-service-related__item-heading">{{ service.title }}</h3>
+          {% if service.price %}
+            <p class="body s-service-related__item-price">{{ service.price }}{{ service.price_note ? " " ~ service.price_note }}</p>
+          {% endif %}
+        </span>
+        {{ art(service.art_small, 'duo') }}
+      </a>
+    {% endfor %}
+  </div>
+</section>

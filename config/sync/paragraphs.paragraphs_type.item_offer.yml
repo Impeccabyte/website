@@ -1,0 +1,10 @@
+uuid: f16cb958-b5a3-4d0e-abdb-f97b89d789fb
+langcode: en
+status: true
+dependencies: {  }
+id: item_offer
+label: 'Card that links to a service'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,20 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="bg-blush s-guide-series">
+  <div class="wrap s-guide-series__inner">
+    <div class="s-guide-series__top">
+      <h2 class="big s-guide-series__heading">{{ heading }}</h2>
+      {% if lead %}
+        <p class="lead s-guide-series__lead">{{ lead }}</p>
+      {% endif %}
+    </div>
+    <ol class="list s-guide-series__road">
+      {% for item in series.items|filter(item => item.guide) %}
+        <li>
+          <span class="s-guide-series__pin" aria-hidden="true">{{ loop.index }}</span>
+          <a href="{{ item.guide.url }}">{{ item.label }}
+            {%- if item.guide.minutes %}<span class="body-sm s-guide-series__minutes">{{ '@n min read'|t({'@n': item.guide.minutes}) }}</span>{% endif -%}
+          </a>
+        </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>

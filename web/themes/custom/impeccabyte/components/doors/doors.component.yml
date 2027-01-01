@@ -1,0 +1,5 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Doors to other pages"
+description: "A row of arched cards. Works best with five."
+group: Sections
+status: stable

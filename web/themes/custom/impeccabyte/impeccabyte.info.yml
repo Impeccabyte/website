@@ -1,0 +1,17 @@
+name: Impeccabyte
+type: theme
+description: The Impeccabyte website. Each page section is a component in the components folder.
+package: Impeccabyte
+core_version_requirement: ^11.2
+base theme: false
+dependencies:
+  - impeccabyte_site:impeccabyte_site
+libraries:
+  - impeccabyte/global
+regions:
+  header: Header
+  above: 'Messages and tabs'
+  title: 'Page title'
+  content: Content
+  footer: Footer
+ckeditor5-stylesheets: false

@@ -1,0 +1,26 @@
+uuid: 057d31f9-20dc-4e1f-89bc-0acfed3de55a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_related
+    - node.type.guide
+id: node.guide.field_related
+field_name: field_related
+entity_type: node
+bundle: guide
+label: 'Read these too'
+description: 'Up to three. Leave it empty for the newest on the same topic.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      guide: guide
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

@@ -1,0 +1,64 @@
+uuid: 88c82b70-d098-484d-97e9-002fd5ea537a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.popular_devices.field_anchor
+    - field.field.paragraph.popular_devices.field_devices
+    - field.field.paragraph.popular_devices.field_heading
+    - field.field.paragraph.popular_devices.field_link
+    - field.field.paragraph.popular_devices.field_note
+    - paragraphs.paragraphs_type.popular_devices
+  module:
+    - link
+    - text
+id: paragraph.popular_devices.default
+targetEntityType: paragraph
+bundle: popular_devices
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_devices:
+    type: entity_reference_autocomplete
+    weight: 2
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 20
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_link:
+    type: link_default
+    weight: 1
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_note:
+    type: text_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

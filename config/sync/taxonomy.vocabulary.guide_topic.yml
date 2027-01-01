@@ -1,0 +1,9 @@
+uuid: df4685fb-79a2-42ac-a000-4ccc3fe3aba3
+langcode: en
+status: true
+dependencies: {  }
+name: 'Guide topics'
+vid: guide_topic
+description: 'The subjects on the Guides page. Each has a page of its own. Drag to change the order.'
+weight: 0
+new_revision: false

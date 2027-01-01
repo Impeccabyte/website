@@ -1,0 +1,21 @@
+uuid: 54ec6195-c25f-4df0-923c-25e9d2b4da8a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_review_due
+    - node.type.guide
+  module:
+    - datetime
+id: node.guide.field_review_due
+field_name: field_review_due
+entity_type: node
+bundle: guide
+label: 'Check again by'
+description: 'Visitors do not see it. Content, Guides to check lists what is due.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

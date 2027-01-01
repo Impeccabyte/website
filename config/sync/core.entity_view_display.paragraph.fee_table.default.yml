@@ -1,0 +1,27 @@
+uuid: 64d67bc5-2c7f-44a5-b6b3-23a5eccfde47
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.fee_table.field_anchor
+    - field.field.paragraph.fee_table.field_columns
+    - field.field.paragraph.fee_table.field_details
+    - field.field.paragraph.fee_table.field_heading
+    - field.field.paragraph.fee_table.field_items
+    - field.field.paragraph.fee_table.field_lead
+    - field.field.paragraph.fee_table.field_note
+    - paragraphs.paragraphs_type.fee_table
+id: paragraph.fee_table.default
+targetEntityType: paragraph
+bundle: fee_table
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_columns: true
+  field_details: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  field_note: true
+  search_api_excerpt: true

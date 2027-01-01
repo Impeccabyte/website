@@ -1,0 +1,37 @@
+@layer detail {
+  .s-guide-row {
+    --cover-radius: 18px;
+    display: grid;
+    grid-template-columns: clamp(112px, 16vw, 220px) minmax(0, 1fr);
+    gap: clamp(16px, 2.4vw, 36px);
+    align-items: center;
+    padding: 20px 0;
+    text-decoration: none;
+    color: var(--ink-900);
+    li + li > & {
+      border-top: 1px solid var(--border-default);
+    }
+    &:hover .s-guide-row__title {
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    > .s-guide-cover {
+      align-self: stretch;
+      min-height: 104px;
+    }
+    .s-guide-row__title {
+      margin: 0;
+      font-size: clamp(20px, 1.8vw, 26px);
+      letter-spacing: -.03em;
+      line-height: 1.1;
+      color: var(--ink-900);
+    }
+    .s-guide-row__summary,
+    .s-guide-row__kind {
+      display: block;
+      margin-top: 8px;
+      color: var(--ink-700);
+    }
+  }
+}

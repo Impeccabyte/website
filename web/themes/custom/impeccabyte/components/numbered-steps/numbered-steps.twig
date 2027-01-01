@@ -1,0 +1,16 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-numbered-steps">
+  <div class="wrap s-numbered-steps__inner">
+    <h2 class="big s-numbered-steps__heading">{{ heading }}</h2>
+    <ol class="list stp">
+      {% for item in items %}
+        <li>
+          <span aria-hidden="true" class="s-numbered-steps__text">{{ loop.index }}</span>
+          <h3 class="title-lg s-numbered-steps__item-heading">{{ item.heading }}</h3>
+          {% if item.text %}
+            <p class="body s-numbered-steps__item-text">{{ item.text }}</p>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>

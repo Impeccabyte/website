@@ -1,0 +1,19 @@
+uuid: 4c72b21c-ee07-4bff-8fdc-9ac617833401
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_caption
+    - paragraphs.paragraphs_type.settings_picker
+id: paragraph.settings_picker.field_caption
+field_name: field_caption
+entity_type: paragraph
+bundle: settings_picker
+label: 'Small text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

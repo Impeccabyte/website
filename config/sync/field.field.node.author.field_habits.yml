@@ -1,0 +1,31 @@
+uuid: 1d3737ea-06c1-41e9-921f-a3eb4816de57
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_habits
+    - node.type.author
+    - paragraphs.paragraphs_type.item_picture_point
+  module:
+    - entity_reference_revisions
+id: node.author.field_habits
+field_name: field_habits
+entity_type: node
+bundle: author
+label: Points
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_picture_point: item_picture_point
+    negate: 0
+    target_bundles_drag_drop:
+      item_picture_point:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

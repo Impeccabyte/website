@@ -1,0 +1,10 @@
+uuid: d023a590-a3d3-4eee-a184-5ca4d8a5acdc
+langcode: en
+status: true
+dependencies: {  }
+id: item_color_point
+label: 'Color card'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

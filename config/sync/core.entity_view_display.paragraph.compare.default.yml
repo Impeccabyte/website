@@ -1,0 +1,23 @@
+uuid: 2714c598-1f81-474a-8914-fb38ef11a2e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.compare.field_anchor
+    - field.field.paragraph.compare.field_heading
+    - field.field.paragraph.compare.field_items
+    - field.field.paragraph.compare.field_note
+    - field.field.paragraph.compare.field_rows
+    - paragraphs.paragraphs_type.compare
+id: paragraph.compare.default
+targetEntityType: paragraph
+bundle: compare
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_note: true
+  field_rows: true
+  search_api_excerpt: true

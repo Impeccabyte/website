@@ -1,0 +1,27 @@
+uuid: d3b7db8a-6150-49a3-95cb-9909d91a9841
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.person_hero.field_anchor
+    - field.field.paragraph.person_hero.field_back
+    - field.field.paragraph.person_hero.field_heading
+    - field.field.paragraph.person_hero.field_items
+    - field.field.paragraph.person_hero.field_label
+    - field.field.paragraph.person_hero.field_lead
+    - field.field.paragraph.person_hero.field_links
+    - paragraphs.paragraphs_type.person_hero
+id: paragraph.person_hero.default
+targetEntityType: paragraph
+bundle: person_hero
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_back: true
+  field_heading: true
+  field_items: true
+  field_label: true
+  field_lead: true
+  field_links: true
+  search_api_excerpt: true

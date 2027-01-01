@@ -1,0 +1,27 @@
+uuid: 79a37d00-0ba4-4bee-ba94-1f4867ef5341
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.settings_picker.field_anchor
+    - field.field.paragraph.settings_picker.field_caption
+    - field.field.paragraph.settings_picker.field_heading
+    - field.field.paragraph.settings_picker.field_items
+    - field.field.paragraph.settings_picker.field_label
+    - field.field.paragraph.settings_picker.field_lead
+    - field.field.paragraph.settings_picker.field_settings
+    - paragraphs.paragraphs_type.settings_picker
+id: paragraph.settings_picker.default
+targetEntityType: paragraph
+bundle: settings_picker
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_caption: true
+  field_heading: true
+  field_items: true
+  field_label: true
+  field_lead: true
+  field_settings: true
+  search_api_excerpt: true

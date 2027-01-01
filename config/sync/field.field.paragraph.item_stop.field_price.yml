@@ -1,0 +1,19 @@
+uuid: 7e92bd7b-3af2-424f-a8b3-7329e04669b6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_price
+    - paragraphs.paragraphs_type.item_stop
+id: paragraph.item_stop.field_price
+field_name: field_price
+entity_type: paragraph
+bundle: item_stop
+label: Price
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

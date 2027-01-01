@@ -1,0 +1,20 @@
+uuid: 62aab3e7-6e7f-44c4-977a-ae65b0deb99f
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - impeccabyte
+id: impeccabyte_content
+theme: impeccabyte
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: Content
+  label_display: '0'
+  provider: system
+visibility: {  }

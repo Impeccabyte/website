@@ -1,0 +1,21 @@
+uuid: 02d890d2-4179-4e61-92d1-777bebb2c6f8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.prevent.field_anchor
+    - field.field.paragraph.prevent.field_caption
+    - field.field.paragraph.prevent.field_heading
+    - field.field.paragraph.prevent.field_items
+    - paragraphs.paragraphs_type.prevent
+id: paragraph.prevent.default
+targetEntityType: paragraph
+bundle: prevent
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_caption: true
+  field_heading: true
+  field_items: true
+  search_api_excerpt: true

@@ -1,0 +1,10 @@
+uuid: d656c14d-cfe6-4f4e-b540-4a95cdb225eb
+langcode: en
+status: true
+dependencies: {  }
+id: fee_table
+label: 'Price table'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

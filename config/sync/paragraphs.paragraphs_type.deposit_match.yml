@@ -1,0 +1,10 @@
+uuid: 36801740-dbc9-427f-bbbc-1eb0ab302178
+langcode: en
+status: true
+dependencies: {  }
+id: deposit_match
+label: 'Report next to bank'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

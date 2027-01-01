@@ -1,0 +1,54 @@
+<div class="s-guide-author">
+  <section class="sky bg-butter">
+    <div class="wrap s-guide-author__hero">
+      <div class="s-guide-author__text">
+        <a href="{{ back.url }}" class="label link back-link">{{ art('icon-back') }}{{ back.title }}</a>
+        <h1 class="big s-guide-author__heading">{{ title }}</h1>
+        <p class="lead s-guide-author__lead">{{ lead ?: role }}</p>
+        {% if link %}
+          <a href="{{ link.url }}" class="ib-btn ib-btn--lg ib-btn--strong">{{ link.title }}</a>
+        {% endif %}
+      </div>
+      <div class="s-guide-author__art">
+        {% if scene %}
+          {{ art(scene, 'scene') }}
+        {% elseif photo or art %}
+          {{ include('impeccabyte:guide-portrait', {person: {photo: photo, art: art, background: background}, size: 300}, with_context = false) }}
+        {% endif %}
+      </div>
+    </div>
+  </section>
+  {% if guides %}
+    <section class="wrap s-guide-author__section">
+      <h2 class="big s-guide-author__title">{{ 'Guides by @name'|t({'@name': first_name}) }}</h2>
+      <ul class="list">
+        {% for guide in guides %}
+          <li>{{ include('impeccabyte:guide-row', {guide: guide}, with_context = false) }}</li>
+        {% endfor %}
+      </ul>
+      <div class="s-guide-author__more">
+        <a href="{{ search }}" class="ib-btn ib-btn--lg ib-btn--line">{{ 'See every guide'|t }}</a>
+      </div>
+    </section>
+  {% endif %}
+  {% if habits_heading %}
+    <section class="bg-sky">
+      <div class="wrap s-guide-author__section">
+        <h2 class="big s-guide-author__title s-guide-author__title--habits">{{ habits_heading }}</h2>
+        <ul class="list s-guide-author__habits">
+          {% for habit in habits %}
+            <li>
+              {{ art(habit.art) }}
+              <h3 class="title-lg">{{ habit.heading }}</h3>
+              <p class="body">{{ habit.text }}</p>
+            </li>
+          {% endfor %}
+        </ul>
+        {% if habits_note %}
+          <div class="body rich s-guide-author__note">{{ habits_note }}</div>
+        {% endif %}
+      </div>
+    </section>
+  {% endif %}
+</div>
+{{ include('impeccabyte:guide-signup', signup, with_context = false) }}

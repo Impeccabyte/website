@@ -1,0 +1,21 @@
+uuid: fb92b97d-0e84-4047-a9d2-5f607eeb6095
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background
+    - paragraphs.paragraphs_type.item_folder
+  module:
+    - options
+id: paragraph.item_folder.field_background
+field_name: field_background
+entity_type: paragraph
+bundle: item_folder
+label: 'Background color'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

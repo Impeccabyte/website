@@ -1,0 +1,10 @@
+uuid: 1f71a3fe-389c-40c2-9760-6d306a79a741
+langcode: en
+status: true
+dependencies: {  }
+id: closing_night
+label: 'Closing: street at night'
+icon_uuid: null
+icon_default: null
+description: 'A last call to action above a street at night.'
+behavior_plugins: {  }

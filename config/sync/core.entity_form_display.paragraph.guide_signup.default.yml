@@ -1,0 +1,23 @@
+uuid: 50ac7557-c596-456e-94aa-749edf0c538d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.guide_signup.field_anchor
+    - paragraphs.paragraphs_type.guide_signup
+id: paragraph.guide_signup.default
+targetEntityType: paragraph
+bundle: guide_signup
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

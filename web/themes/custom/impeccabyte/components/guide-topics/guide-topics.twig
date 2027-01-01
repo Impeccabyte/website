@@ -1,0 +1,8 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-guide-topics">
+  <h2 class="big s-guide-topics__heading">{{ heading }}</h2>
+  <div class="s-guide-topics__folders">
+    {% for topic in topics %}
+      <a href="{{ topic.url }}" class="{{ bg(topic.background, 'tone') }}">{{ art(topic.art) }}{{ topic.title }}</a>
+    {% endfor %}
+  </div>
+</section>

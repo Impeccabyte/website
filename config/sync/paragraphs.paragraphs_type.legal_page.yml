@@ -1,0 +1,10 @@
+uuid: e4de09e8-f1cd-4103-b744-e29291ac0d14
+langcode: en
+status: true
+dependencies: {  }
+id: legal_page
+label: 'Legal page'
+icon_uuid: null
+icon_default: null
+description: 'Shows a policy from GetTerms. Until its code is set, it shows the text below.'
+behavior_plugins: {  }

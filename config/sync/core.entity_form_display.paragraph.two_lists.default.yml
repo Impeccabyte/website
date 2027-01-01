@@ -1,0 +1,44 @@
+uuid: f2a611f2-24a2-4b9a-bd00-640fe56b0af5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.two_lists.field_anchor
+    - field.field.paragraph.two_lists.field_items
+    - paragraphs.paragraphs_type.two_lists
+  module:
+    - paragraphs
+id: paragraph.two_lists.default
+targetEntityType: paragraph
+bundle: two_lists
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_items:
+    type: paragraphs
+    weight: 0
+    region: content
+    settings:
+      title: Item
+      title_plural: Items
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: button
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

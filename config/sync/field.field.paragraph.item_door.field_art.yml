@@ -1,0 +1,21 @@
+uuid: 33f0640b-9fd0-4b1c-98d0-4d9b650b3954
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.item_door
+  module:
+    - options
+id: paragraph.item_door.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: item_door
+label: Drawing
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,10 @@
+uuid: c7be1440-7f8b-4559-a786-bc1628933b86
+langcode: en
+status: true
+dependencies: {  }
+id: part_tip
+label: Tip
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

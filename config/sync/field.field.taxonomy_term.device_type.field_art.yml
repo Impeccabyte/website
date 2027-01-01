@@ -1,0 +1,21 @@
+uuid: 7730d2a6-3192-4309-8ebe-e401e34cbc14
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_art
+    - taxonomy.vocabulary.device_type
+  module:
+    - options
+id: taxonomy_term.device_type.field_art
+field_name: field_art
+entity_type: taxonomy_term
+bundle: device_type
+label: 'Drawing on the shelf'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

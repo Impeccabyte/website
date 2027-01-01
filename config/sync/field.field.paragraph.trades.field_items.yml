@@ -1,0 +1,31 @@
+uuid: 86fd2a82-e365-49bc-9544-4d9868cea50e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.item_trade
+    - paragraphs.paragraphs_type.trades
+  module:
+    - entity_reference_revisions
+id: paragraph.trades.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: trades
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_trade: item_trade
+    negate: 0
+    target_bundles_drag_drop:
+      item_trade:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

@@ -1,0 +1,15 @@
+uuid: 041cc3d0-cecf-461e-9f5b-d25a8b54739b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.guide_signup.field_anchor
+    - paragraphs.paragraphs_type.guide_signup
+id: paragraph.guide_signup.default
+targetEntityType: paragraph
+bundle: guide_signup
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  search_api_excerpt: true

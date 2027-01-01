@@ -1,0 +1,23 @@
+uuid: 623fa834-43de-47db-9178-7687f56f2a90
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.author
+  module:
+    - node
+id: node_author
+label: 'Guide author'
+type: 'canonical_entities:node'
+pattern: '/guides/authors/[node:title]'
+selection_criteria:
+  40255710-9a8b-463e-8af5-83dc06f5cb0e:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      author: author
+selection_logic: and
+weight: 0
+relationships: {  }

@@ -1,0 +1,21 @@
+uuid: df0c50f6-6cfc-4dc0-a166-f90415d42dae
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background
+    - paragraphs.paragraphs_type.message_hero
+  module:
+    - options
+id: paragraph.message_hero.field_background
+field_name: field_background
+entity_type: paragraph
+bundle: message_hero
+label: 'Background color'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

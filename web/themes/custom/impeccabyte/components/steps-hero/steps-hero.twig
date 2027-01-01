@@ -1,0 +1,26 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="sky s-steps-hero">
+  <div class="wrap s-steps-hero__inner">
+    <h1 class="big s-steps-hero__heading">{{ heading }}</h1>
+    {% if lead %}
+      <p class="lead s-steps-hero__lead">{{ lead }}</p>
+    {% endif %}
+    <div class="s-steps-hero__group">
+      {% for link in links %}
+        <a href="{{ link.url }}" class="ib-btn ib-btn--lg {{ loop.first ? 'ib-btn--primary' : '' }} s-steps-hero__link">{{ link.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+  {{ art('scene-shop-steps', 'scene s-steps-hero__art') }}
+  <div class="s-steps-hero__group-2">
+    <div class="wrap s-steps-hero__inner-2">
+      <ol class="list st5">
+        {% for item in items %}
+          <li class="s-steps-hero__item">
+            <button type="button" aria-current="{{ loop.last ? 'step' : 'false' }}" data-say="{{ item.text }}"><b>{{ loop.index }}</b>{{ item.label }}</button>
+          </li>
+        {% endfor %}
+      </ol>
+      <p class="lead s-steps-hero__text" aria-live="polite">{{ (items|last).text }}</p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,10 @@
+uuid: 8d17618e-d12a-4c2d-a82c-482226b72787
+langcode: en
+status: true
+dependencies: {  }
+id: popular_devices
+label: 'Devices on a shelf'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

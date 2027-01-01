@@ -1,0 +1,21 @@
+uuid: 3e1ba1b9-2bad-4c51-89ce-f2acbf726cc8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.statement_steps.field_anchor
+    - field.field.paragraph.statement_steps.field_heading
+    - field.field.paragraph.statement_steps.field_items
+    - field.field.paragraph.statement_steps.field_links
+    - paragraphs.paragraphs_type.statement_steps
+id: paragraph.statement_steps.default
+targetEntityType: paragraph
+bundle: statement_steps
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_links: true
+  search_api_excerpt: true

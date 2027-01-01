@@ -1,0 +1,11 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Questions and answers"
+description: "Pick questions from the question library. The “Have another?” line is set under Site wording."
+group: Sections
+status: stable
+libraryOverrides:
+  dependencies:
+    - core/drupal
+    - core/once
+    - impeccabyte/motion
+    - impeccabyte/lottie

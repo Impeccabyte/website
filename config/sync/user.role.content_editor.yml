@@ -1,0 +1,145 @@
+uuid: 3d60300b-01c1-4be0-9db2-7901eebcfac6
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.basic
+    - filter.format.basic_html
+    - filter.format.guide
+    - node.type.author
+    - node.type.device
+    - node.type.guide
+    - node.type.page
+    - node.type.question
+    - node.type.series
+    - node.type.service
+    - taxonomy.vocabulary.device_brand
+    - taxonomy.vocabulary.device_type
+    - taxonomy.vocabulary.glossary
+    - taxonomy.vocabulary.guide_kind
+    - taxonomy.vocabulary.guide_topic
+    - taxonomy.vocabulary.question_topic
+    - taxonomy.vocabulary.rates
+    - taxonomy.vocabulary.service_category
+    - workflows.workflow.guides
+  module:
+    - block_content
+    - content_moderation
+    - filter
+    - impeccabyte_site
+    - media
+    - node
+    - path
+    - redirect
+    - system
+    - taxonomy
+    - toolbar
+_core:
+  default_config_hash: g-zSnaBXJnH7VoimReFb6KcLjIgHCU-hisiShtZ9hjQ
+id: content_editor
+label: 'Content editor'
+weight: 2
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access block library'
+  - 'access content overview'
+  - 'access media overview'
+  - 'access taxonomy overview'
+  - 'access toolbar'
+  - 'administer menu'
+  - 'administer nodes'
+  - 'administer redirects'
+  - 'administer url aliases'
+  - 'create author content'
+  - 'create device content'
+  - 'create guide content'
+  - 'create media'
+  - 'create page content'
+  - 'create question content'
+  - 'create series content'
+  - 'create service content'
+  - 'create terms in device_brand'
+  - 'create terms in device_type'
+  - 'create terms in glossary'
+  - 'create terms in guide_kind'
+  - 'create terms in guide_topic'
+  - 'create terms in question_topic'
+  - 'create terms in rates'
+  - 'create terms in service_category'
+  - 'delete any author content'
+  - 'delete any device content'
+  - 'delete any guide content'
+  - 'delete any page content'
+  - 'delete any question content'
+  - 'delete any series content'
+  - 'delete any service content'
+  - 'delete own author content'
+  - 'delete own device content'
+  - 'delete own guide content'
+  - 'delete own page content'
+  - 'delete own question content'
+  - 'delete own series content'
+  - 'delete own service content'
+  - 'delete terms in device_brand'
+  - 'delete terms in device_type'
+  - 'delete terms in glossary'
+  - 'delete terms in guide_kind'
+  - 'delete terms in guide_topic'
+  - 'delete terms in question_topic'
+  - 'delete terms in rates'
+  - 'delete terms in service_category'
+  - 'edit any author content'
+  - 'edit any basic block content'
+  - 'edit any device content'
+  - 'edit any guide content'
+  - 'edit any page content'
+  - 'edit any question content'
+  - 'edit any series content'
+  - 'edit any service content'
+  - 'edit own author content'
+  - 'edit own device content'
+  - 'edit own guide content'
+  - 'edit own page content'
+  - 'edit own question content'
+  - 'edit own series content'
+  - 'edit own service content'
+  - 'edit site wording'
+  - 'edit terms in device_brand'
+  - 'edit terms in device_type'
+  - 'edit terms in glossary'
+  - 'edit terms in guide_kind'
+  - 'edit terms in guide_topic'
+  - 'edit terms in question_topic'
+  - 'edit terms in rates'
+  - 'edit terms in service_category'
+  - 'revert any basic block content revisions'
+  - 'revert author revisions'
+  - 'revert device revisions'
+  - 'revert guide revisions'
+  - 'revert page revisions'
+  - 'revert question revisions'
+  - 'revert series revisions'
+  - 'revert service revisions'
+  - 'update any media'
+  - 'update media'
+  - 'use guides transition archive'
+  - 'use guides transition check'
+  - 'use guides transition create_new_draft'
+  - 'use guides transition publish'
+  - 'use guides transition ready'
+  - 'use guides transition restore'
+  - 'use text format basic_html'
+  - 'use text format guide'
+  - 'view any basic block content history'
+  - 'view any unpublished content'
+  - 'view author revisions'
+  - 'view device revisions'
+  - 'view guide revisions'
+  - 'view latest version'
+  - 'view own unpublished content'
+  - 'view page revisions'
+  - 'view question revisions'
+  - 'view series revisions'
+  - 'view service revisions'
+  - 'view the administration theme'

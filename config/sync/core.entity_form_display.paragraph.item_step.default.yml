@@ -1,0 +1,32 @@
+uuid: 339c4cbd-4091-4f4f-aa5f-861c10a71a70
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_step.field_label
+    - field.field.paragraph.item_step.field_text
+    - paragraphs.paragraphs_type.item_step
+id: paragraph.item_step.default
+targetEntityType: paragraph
+bundle: item_step
+mode: default
+content:
+  field_label:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_text:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

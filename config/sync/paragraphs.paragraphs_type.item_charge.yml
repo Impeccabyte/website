@@ -1,0 +1,10 @@
+uuid: a4357dc9-cdbe-4356-9ca8-9f5b6b34e7d2
+langcode: en
+status: true
+dependencies: {  }
+id: item_charge
+label: 'Charge on a day'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

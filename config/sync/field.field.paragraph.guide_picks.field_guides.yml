@@ -1,0 +1,27 @@
+uuid: f5ab5f31-5c4f-4c2b-ae0c-8b019014ba97
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_guides
+    - node.type.guide
+    - paragraphs.paragraphs_type.guide_picks
+id: paragraph.guide_picks.field_guides
+field_name: field_guides
+entity_type: paragraph
+bundle: guide_picks
+label: Guides
+description: 'Three look best.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      guide: guide
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

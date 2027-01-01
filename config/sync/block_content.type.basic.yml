@@ -1,0 +1,8 @@
+uuid: e5124909-b04a-435f-aa9a-22abc562465d
+langcode: en
+status: true
+dependencies: {  }
+id: basic
+label: 'Basic block'
+revision: true
+description: 'A text, such as the disclosures in the footer.'

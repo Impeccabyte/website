@@ -1,0 +1,22 @@
+uuid: b279625f-67de-4cbb-92f0-1ec2b3c16b7a
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.device_brand
+  module:
+    - text
+id: taxonomy_term.device_brand.default
+targetEntityType: taxonomy_term
+bundle: device_brand
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

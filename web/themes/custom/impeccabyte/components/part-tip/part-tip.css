@@ -1,0 +1,32 @@
+@layer detail {
+  .s-part-tip {
+    margin: 1.8em 0;
+    padding: 22px 26px;
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 18px;
+    align-items: start;
+    border-radius: 20px;
+    background: #DCEAF0;
+    h3 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      font-weight: 500;
+      letter-spacing: -.02em;
+      line-height: 1.25;
+    }
+    p {
+      margin: 0;
+    }
+    p + p {
+      margin-top: .75em;
+    }
+    > svg {
+      width: 52px;
+      height: 52px;
+    }
+    @media (max-width: 560px) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+}

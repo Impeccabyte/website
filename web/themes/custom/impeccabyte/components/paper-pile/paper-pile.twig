@@ -1,0 +1,29 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-paper-pile">
+  <div class="wrap s-paper-pile__inner">
+    <h2 class="big s-paper-pile__heading" aria-live="polite" data-done="{{ heading_done }}">{{ heading }}</h2>
+    <div class="pile mess s-paper-pile__pile" data-in>
+      {% for item in items %}
+        <div class="pap p{{ loop.index }} s-paper-pile__item" style="--i: {{ loop.index0 + 1 }}">
+          <span class="label s-paper-pile__item-heading">{{ item.heading }}</span>
+          {% if item.text %}
+            <span class="caption s-paper-pile__item-text">{{ item.text }}</span>
+          {% endif %}
+          <span aria-hidden="true" class="s-paper-pile__text">
+            <span class="s-paper-pile__text-2"></span>
+            <span class="s-paper-pile__text-3"></span>
+            <span class="s-paper-pile__text-4"></span>
+          </span>
+          {% if item.status %}
+            <span class="st label s-paper-pile__item-status">{{ art('mark', 's-paper-pile__mark') }}{{ item.status }}</span>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+    {% if button %}
+      <button type="button" class="ib-btn ib-btn--strong ib-btn--lg" data-done="{{ button_done }}">{{ button }}</button>
+    {% endif %}
+    {% if caption %}
+      <p class="caption s-paper-pile__caption">{{ caption }}</p>
+    {% endif %}
+  </div>
+</section>

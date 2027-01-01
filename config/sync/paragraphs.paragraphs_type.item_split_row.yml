@@ -1,0 +1,10 @@
+uuid: 28a1c94e-3496-4fa1-8958-ed281e3dc4e3
+langcode: en
+status: true
+dependencies: {  }
+id: item_split_row
+label: 'Row with two amounts'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

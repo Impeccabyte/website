@@ -1,0 +1,19 @@
+uuid: 5bf8e1fc-74be-4a2c-891d-efb7e4ed4e6c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_value
+    - paragraphs.paragraphs_type.item_split_row
+id: paragraph.item_split_row.field_value
+field_name: field_value
+entity_type: paragraph
+bundle: item_split_row
+label: Amount
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

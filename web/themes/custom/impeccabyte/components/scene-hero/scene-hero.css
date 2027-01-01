@@ -1,0 +1,27 @@
+@layer detail {
+  .s-scene-hero {
+    --far: #C3D9E3;
+    overflow: hidden;
+    .s-scene-hero__inner {
+      position: relative;
+      padding-block: clamp(44px, 5vw, 84px) clamp(20px, 2.4vw, 40px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 22px;
+      text-align: center;
+    }
+    .s-scene-hero__heading {
+      max-width: 10em;
+      font-size: clamp(46px, 7.4vw, 116px);
+    }
+    .s-scene-hero__lead {
+      margin: 0;
+      max-width: 44ch;
+      color: var(--ink-900);
+    }
+    .s-scene-hero__art {
+      height: clamp(280px, 23vw, 540px);
+    }
+  }
+}

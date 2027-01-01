@@ -1,0 +1,10 @@
+@layer detail {
+  .s-small-print {
+    padding-block: clamp(24px, 2.4vw, 36px);
+    .s-small-print__note {
+      margin: 0;
+      max-width: 92ch;
+      color: var(--ink-700);
+    }
+  }
+}

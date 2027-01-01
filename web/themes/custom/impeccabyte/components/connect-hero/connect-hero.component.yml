@@ -1,0 +1,10 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Hero: plug in a tool"
+description: "The four cables in the drawing go with the first four tools."
+group: Heroes
+status: stable
+libraryOverrides:
+  dependencies:
+    - core/drupal
+    - core/once
+    - impeccabyte/motion

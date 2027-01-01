@@ -1,0 +1,23 @@
+uuid: 9b8f45c2-d88f-447f-9d85-86a1f999e55e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.readers.field_anchor
+    - field.field.paragraph.readers.field_heading
+    - field.field.paragraph.readers.field_items
+    - field.field.paragraph.readers.field_lead
+    - field.field.paragraph.readers.field_note
+    - paragraphs.paragraphs_type.readers
+id: paragraph.readers.default
+targetEntityType: paragraph
+bundle: readers
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  field_note: true
+  search_api_excerpt: true

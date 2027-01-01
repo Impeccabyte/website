@@ -1,0 +1,6 @@
+{#
+  The way back, with the same look as on guides.
+#}
+{% if breadcrumb %}
+  {{ include('impeccabyte:trail', {links: breadcrumb|map(item => {title: item.text, url: item.url})}, with_context = false) }}
+{% endif %}

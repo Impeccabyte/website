@@ -1,0 +1,24 @@
+uuid: 0f120fb7-d1f1-4cbf-8665-23ffb2425314
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_note
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.device_catalog
+  module:
+    - text
+id: paragraph.device_catalog.field_note
+field_name: field_note
+entity_type: paragraph
+bundle: device_catalog
+label: Note
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

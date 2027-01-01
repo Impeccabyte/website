@@ -1,0 +1,31 @@
+uuid: fd32d0db-05dc-43d7-89e5-77d28567abc5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.index_list
+    - paragraphs.paragraphs_type.item_point
+  module:
+    - entity_reference_revisions
+id: paragraph.index_list.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: index_list
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_point: item_point
+    negate: 0
+    target_bundles_drag_drop:
+      item_point:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

@@ -1,0 +1,17 @@
+uuid: 53ac1708-6d63-4682-9c39-7b76a3c1ef24
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_setting_choice.field_label
+    - field.field.paragraph.item_setting_choice.field_lines
+    - paragraphs.paragraphs_type.item_setting_choice
+id: paragraph.item_setting_choice.default
+targetEntityType: paragraph
+bundle: item_setting_choice
+mode: default
+content: {  }
+hidden:
+  field_label: true
+  field_lines: true
+  search_api_excerpt: true

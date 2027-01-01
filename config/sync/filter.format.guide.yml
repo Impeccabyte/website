@@ -1,0 +1,17 @@
+uuid: 9e78fed7-11cf-4149-944f-43b1f421fb06
+langcode: en
+status: true
+dependencies: {  }
+name: 'Guide text'
+format: guide
+weight: 0
+filters:
+  filter_html:
+    id: filter_html
+    provider: filter
+    status: true
+    weight: -10
+    settings:
+      allowed_html: '<a hreflang href> <blockquote> <br> <caption> <em> <h2 id> <h3 id> <li> <ol start type> <p> <strong> <table> <tbody> <td rowspan colspan> <th rowspan colspan> <thead> <tr> <ul type>'
+      filter_html_help: false
+      filter_html_nofollow: false

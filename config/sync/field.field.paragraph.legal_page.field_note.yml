@@ -1,0 +1,24 @@
+uuid: 2bf5e661-12d9-4166-b6ef-5c392a2543b1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_note
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.legal_page
+  module:
+    - text
+id: paragraph.legal_page.field_note
+field_name: field_note
+entity_type: paragraph
+bundle: legal_page
+label: 'Text until the policy is connected'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

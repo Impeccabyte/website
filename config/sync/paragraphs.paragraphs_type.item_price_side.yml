@@ -1,0 +1,10 @@
+uuid: 6a02c471-1215-4af4-bbaf-8841317d8ce9
+langcode: en
+status: true
+dependencies: {  }
+id: item_price_side
+label: 'Side of the price tag'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

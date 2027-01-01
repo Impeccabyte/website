@@ -1,0 +1,17 @@
+uuid: 18bbe058-08d6-48af-a25c-5dad2db844f1
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: 'main:'
+name: Question
+type: question
+description: 'A question and its answer. Sections and services pick questions from this library, so an answer changes in one place.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

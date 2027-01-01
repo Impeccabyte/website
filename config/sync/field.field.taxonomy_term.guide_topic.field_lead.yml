@@ -1,0 +1,19 @@
+uuid: 0f42f209-a5e9-453c-bed7-8d7e62ecc73e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_lead
+    - taxonomy.vocabulary.guide_topic
+id: taxonomy_term.guide_topic.field_lead
+field_name: field_lead
+entity_type: taxonomy_term
+bundle: guide_topic
+label: Introduction
+description: 'One sentence. It also shows up in search engines.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

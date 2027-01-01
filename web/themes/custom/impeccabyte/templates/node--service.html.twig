@@ -1,0 +1,38 @@
+{#
+  A service page. The same fields also feed the cards and lists on other pages.
+#}
+{% if view_mode == 'full' %}
+  {% if data.layout == 'dark' %}
+    {{ include('impeccabyte:service-hero-dark', data.hero, with_context = false) }}
+  {% elseif data.layout in ['split', 'split-flip'] %}
+    {{ include('impeccabyte:service-hero-split', data.hero|merge({flip: data.layout == 'split-flip'}), with_context = false) }}
+  {% else %}
+    {{ include('impeccabyte:service-hero-wide', data.hero, with_context = false) }}
+  {% endif %}
+  {{ include('impeccabyte:service-receipt', data.receipt, with_context = false) }}
+  {% if data.band.heading %}
+    {{ include('impeccabyte:service-band', data.band, with_context = false) }}
+  {% endif %}
+  {% if data.faq.questions %}
+    {{ include('impeccabyte:faq', data.faq, with_context = false) }}
+  {% endif %}
+  {% if data.related.services %}
+    {{ include('impeccabyte:service-related', data.related, with_context = false) }}
+  {% endif %}
+  {% if data.layout == 'dark' %}
+    {{ include('impeccabyte:closing-row', data.closing, with_context = false) }}
+  {% else %}
+    {{ include('impeccabyte:closing-night', data.closing, with_context = false) }}
+  {% endif %}
+{% elseif view_mode == 'search_index' %}
+  {{ include('impeccabyte:service-receipt', data.receipt, with_context = false) }}
+  <p>{{ data.hero.heading }} {{ data.hero.lead }}</p>
+  {% if data.faq.questions %}
+    {{ include('impeccabyte:faq', data.faq, with_context = false) }}
+  {% endif %}
+{% else %}
+  <article{{ attributes.addClass('teaser') }}>
+    <h2 class="title-lg"><a href="{{ url }}">{{ label }}</a></h2>
+    {{ content }}
+  </article>
+{% endif %}

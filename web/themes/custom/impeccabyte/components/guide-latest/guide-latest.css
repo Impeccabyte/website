@@ -1,0 +1,28 @@
+@layer detail {
+  .s-guide-latest {
+    padding-bottom: clamp(72px, 8vw, 128px);
+    .s-guide-latest__top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px 40px;
+      margin-bottom: clamp(28px, 3vw, 48px);
+    }
+    .s-guide-latest__heading {
+      font-size: clamp(40px, 5.6vw, 88px);
+    }
+    .s-guide-latest__count {
+      margin: 0 0 24px;
+      color: var(--ink-700);
+    }
+    .s-guide-latest__more {
+      margin-top: 56px;
+      display: flex;
+      justify-content: center;
+    }
+    [hidden] {
+      display: none;
+    }
+  }
+}

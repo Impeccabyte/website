@@ -1,0 +1,23 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-readers">
+  <h2 class="big s-readers__heading">{{ heading }}</h2>
+  {% if lead %}
+    <p class="lead s-readers__lead">{{ lead }}</p>
+  {% endif %}
+  <ul class="list rdr">
+    {% for item in items %}
+      <li class="{{ bg(item.background) }}">
+        {{ art(item.art) }}
+        <h3 class="s-readers__item-heading">{{ item.heading }}</h3>
+        {% if item.text %}
+          <p class="body s-readers__item-text">{{ item.text }}</p>
+        {% endif %}
+        {% if item.caption %}
+          <p class="body-sm s-readers__item-caption">{{ item.caption }}</p>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+  {% if note %}
+    <div class="body rich s-readers__note">{{ note }}</div>
+  {% endif %}
+</section>

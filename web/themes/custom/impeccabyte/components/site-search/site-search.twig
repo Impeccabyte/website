@@ -1,0 +1,42 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-site-search" data-finder>
+  <div class="bg-sage">
+    <div class="wrap s-site-search__top">
+      <h1 class="big s-site-search__heading">{{ heading }}</h1>
+      {{ include('impeccabyte:search-field', {action: action, label: 'Search the site'|t, value: q, wide: true, form_id: 'find', keep: {in: in}}, with_context = false) }}
+    </div>
+  </div>
+  <div class="wrap s-site-search__body">
+    <div class="s-site-search__bar">
+      <h2 class="title-lg" aria-live="polite" data-finder-part="count">{{ count }}</h2>
+      <div class="chips" role="group" aria-label="{{ 'Show'|t }}" data-finder-part="groups">
+        {% for group in groups %}
+          <a href="{{ action }}?{{ {q: q, in: group.id}|filter(v => v)|url_encode }}" class="chip"{{ group.on ? ' aria-current="true"' }} data-finder-link="{{ group.id }}">{{ group.title }}</a>
+        {% endfor %}
+      </div>
+    </div>
+    <div data-finder-part="results">
+      {% if results %}
+        <ul class="list">
+          {% for result in results %}
+            <li>
+              <a href="{{ result.url }}" class="s-site-search__result">
+                <span class="s-site-search__group {{ bg(result.background) }}">{{ result.group }}</span>
+                <span>
+                  <h3>{{ result.title }}</h3>
+                  {% if result.text %}<span class="body">{{ result.text }}</span>{% endif %}
+                </span>
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+        {{ pager }}
+      {% elseif searched %}
+        <div class="bg-butter s-site-search__none">
+          <h3>{{ wording.search_heading }}</h3>
+          <p class="body">{{ wording.search_text }}</p>
+          <a href="mailto:howdy@impeccabyte.com" class="ib-btn ib-btn--lg ib-btn--strong">{{ 'Ask a person'|t }}</a>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>

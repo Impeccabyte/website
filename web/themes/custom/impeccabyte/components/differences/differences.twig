@@ -1,0 +1,15 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="dark s-differences">
+  <div class="wrap s-differences__inner">
+    <h2 class="title-lg s-differences__heading">{{ heading }}</h2>
+    <div class="df">
+      {% for item in items %}
+        <div>
+          <h3>{{ item.heading }}</h3>
+          {% if item.text %}
+            <p class="lead s-differences__item-text">{{ item.text }}</p>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

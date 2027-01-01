@@ -1,0 +1,20 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="{{ bg(background) }} s-service-band">
+  <div class="wrap s-service-band__inner">
+    <div class="s-service-band__group">
+      <h2 class="big s-service-band__heading">{{ heading }}</h2>
+      {% if lead %}
+        <p class="lead s-service-band__lead">{{ lead }}</p>
+      {% endif %}
+    </div>
+    <div class="s-service-band__group-2">
+      {% for item in items %}
+        <div>
+          <h3 class="title-lg s-service-band__item-heading">{{ item.heading }}</h3>
+          {% if item.text %}
+            <p class="body s-service-band__item-text">{{ item.text }}</p>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

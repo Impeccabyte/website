@@ -1,0 +1,32 @@
+uuid: fea1275c-b068-4974-abfe-ba84f2fa58f8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.guide_latest.field_anchor
+    - field.field.paragraph.guide_latest.field_heading
+    - paragraphs.paragraphs_type.guide_latest
+id: paragraph.guide_latest.default
+targetEntityType: paragraph
+bundle: guide_latest
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

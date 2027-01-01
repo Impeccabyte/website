@@ -1,0 +1,16 @@
+{#
+  Page numbers.
+#}
+{% if items %}
+  <nav class="pages" aria-label="{{ 'Pages'|t }}">
+    <ul class="list">
+      {% if items.previous %}<li><a href="{{ items.previous.href }}" rel="prev">{{ 'Back'|t }}</a></li>{% endif %}
+      {% if ellipses.previous %}<li aria-hidden="true"><span>…</span></li>{% endif %}
+      {% for key, item in items.pages %}
+        <li><a href="{{ item.href }}"{{ current == key ? ' aria-current="page"' }}><span class="visually-hidden">{{ 'Page'|t }}</span> {{ key }}</a></li>
+      {% endfor %}
+      {% if ellipses.next %}<li aria-hidden="true"><span>…</span></li>{% endif %}
+      {% if items.next %}<li><a href="{{ items.next.href }}" rel="next">{{ 'Next'|t }}</a></li>{% endif %}
+    </ul>
+  </nav>
+{% endif %}

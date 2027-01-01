@@ -1,0 +1,23 @@
+uuid: 873c971b-2108-49b9-9aef-6c0c718aa4f1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_start_month
+    - paragraphs.paragraphs_type.year_hero
+id: paragraph.year_hero.field_start_month
+field_name: field_start_month
+entity_type: paragraph
+bundle: year_hero
+label: 'Month shown first'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

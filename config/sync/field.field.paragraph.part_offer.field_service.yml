@@ -1,0 +1,27 @@
+uuid: f6912a70-6e75-4052-b33e-05112b032afe
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_service
+    - node.type.service
+    - paragraphs.paragraphs_type.part_offer
+id: paragraph.part_offer.field_service
+field_name: field_service
+entity_type: paragraph
+bundle: part_offer
+label: Service
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      service: service
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

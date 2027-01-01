@@ -1,0 +1,10 @@
+uuid: 35baac60-a814-4813-b9d8-85879b9fd9e9
+langcode: en
+status: true
+dependencies: {  }
+id: price_tiles
+label: 'Services as price tiles'
+icon_uuid: null
+icon_default: null
+description: 'Names and prices come from each service.'
+behavior_plugins: {  }

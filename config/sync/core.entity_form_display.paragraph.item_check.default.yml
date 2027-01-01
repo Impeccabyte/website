@@ -1,0 +1,40 @@
+uuid: 6d648627-a071-4de0-9d55-6504de9eefc9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_check.field_confirmed
+    - field.field.paragraph.item_check.field_heading
+    - field.field.paragraph.item_check.field_text
+    - paragraphs.paragraphs_type.item_check
+id: paragraph.item_check.default
+targetEntityType: paragraph
+bundle: item_check
+mode: default
+content:
+  field_confirmed:
+    type: boolean_checkbox
+    weight: 2
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_text:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

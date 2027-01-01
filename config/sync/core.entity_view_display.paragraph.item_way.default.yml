@@ -1,0 +1,27 @@
+uuid: e0cefd38-fb58-4f0a-8147-c16edf4c14eb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_way.field_art
+    - field.field.paragraph.item_way.field_background
+    - field.field.paragraph.item_way.field_heading
+    - field.field.paragraph.item_way.field_link
+    - field.field.paragraph.item_way.field_price
+    - field.field.paragraph.item_way.field_price_note
+    - field.field.paragraph.item_way.field_text
+    - paragraphs.paragraphs_type.item_way
+id: paragraph.item_way.default
+targetEntityType: paragraph
+bundle: item_way
+mode: default
+content: {  }
+hidden:
+  field_art: true
+  field_background: true
+  field_heading: true
+  field_link: true
+  field_price: true
+  field_price_note: true
+  field_text: true
+  search_api_excerpt: true

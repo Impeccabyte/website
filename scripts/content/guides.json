@@ -1,0 +1,406 @@
+{
+  "authors": [
+    {
+      "title": "Ryan Bealey",
+      "first_name": "Ryan",
+      "role": "Founder of Impeccabyte",
+      "lead": "Founder of Impeccabyte. His moms opened a puppy boutique in 2012, and he became the family website guy. He writes about the parts of a small shop that have nothing to do with the shop.",
+      "link": {
+        "uri": "internal:/about",
+        "title": "Read our story"
+      },
+      "art": "portrait-ryan",
+      "background": "gold",
+      "scene": "author-scene-ryan",
+      "habits_heading": "How we write these",
+      "habits": [
+        {
+          "art": "habit-source",
+          "heading": "We name the source",
+          "text": "Every rule or fee links to the agency that set it."
+        },
+        {
+          "art": "habit-date",
+          "heading": "We put a date on it",
+          "text": "You can see when a guide was last checked."
+        },
+        {
+          "art": "habit-free",
+          "heading": "We say when it’s free",
+          "text": "If you can do it yourself, we tell you how."
+        },
+        {
+          "art": "habit-label",
+          "heading": "We say when we sell it",
+          "text": "If a guide mentions something we offer, it’s labeled."
+        }
+      ],
+      "habits_note": "<p>Found a mistake? Write to <a href=\"mailto:howdy@impeccabyte.com\">howdy@impeccabyte.com</a>.</p>"
+    }
+  ],
+  "guides": [
+    {
+      "title": "LLC or sole proprietor: what changes and what doesn’t",
+      "topic": "Starting up",
+      "kind": "Explainer",
+      "minutes": 5,
+      "summary": "The difference in paperwork, taxes and risk, in plain words.",
+      "background": "gold",
+      "art": "cover-two-setups",
+      "author": "Ryan Bealey",
+      "needs_check": true
+    },
+    {
+      "title": "Get your tax ID yourself. It’s free.",
+      "topic": "Starting up",
+      "kind": "How-to",
+      "minutes": 3,
+      "summary": "How to apply with the IRS, and when it’s worth asking for help.",
+      "background": "blush",
+      "art": "cover-tax-id",
+      "author": "Ryan Bealey",
+      "needs_check": true
+    },
+    {
+      "title": "What a registered agent does all year",
+      "topic": "Paperwork and deadlines",
+      "kind": "Explainer",
+      "minutes": 4,
+      "summary": "It’s one name on a form. Here’s what happens behind it.",
+      "background": "sage",
+      "art": "cover-registered-agent",
+      "author": "Ryan Bealey",
+      "needs_check": true
+    },
+    {
+      "title": "May 15 and your Texas LLC",
+      "topic": "Paperwork and deadlines",
+      "kind": "Explainer",
+      "minutes": 4,
+      "summary": "Which report you owe, even when you owe no tax.",
+      "background": "peach",
+      "art": "cover-may-15",
+      "author": "Ryan Bealey",
+      "needs_check": true
+    },
+    {
+      "title": "How to read your card statement",
+      "topic": "Costs and fees",
+      "kind": "How-to",
+      "minutes": 7,
+      "summary": "Five lines that matter, and the ones you can skip.",
+      "background": "mist",
+      "art": "cover-statement",
+      "author": "Ryan Bealey",
+      "needs_check": false
+    },
+    {
+      "title": "Where the money goes when someone taps a card",
+      "topic": "Costs and fees",
+      "kind": "Explainer",
+      "minutes": 5,
+      "summary": "Three companies take a share. Only one of them is negotiable.",
+      "background": "coral",
+      "art": "cover-card-fee",
+      "author": "Ryan Bealey",
+      "needs_check": false
+    },
+    {
+      "title": "Cash and card prices: how to post them clearly",
+      "topic": "Costs and fees",
+      "kind": "How-to",
+      "minutes": 5,
+      "summary": "Signs, receipts and what to say when someone asks.",
+      "background": "gold",
+      "art": "cover-two-prices",
+      "author": "Ryan Bealey",
+      "needs_check": true
+    },
+    {
+      "title": "A customer disputed a charge. Now what?",
+      "topic": "Getting paid",
+      "kind": "How-to",
+      "minutes": 6,
+      "summary": "What to send, what to skip and what happens next.",
+      "background": "slate",
+      "art": "cover-dispute",
+      "author": "Ryan Bealey",
+      "needs_check": false
+    },
+    {
+      "title": "Why a deposit shows up later than you expected",
+      "topic": "Getting paid",
+      "kind": "Explainer",
+      "minutes": 3,
+      "summary": "Batches, weekends and the other usual reasons.",
+      "background": "sage",
+      "art": "cover-deposit",
+      "author": "Ryan Bealey",
+      "needs_check": false
+    },
+    {
+      "title": "Picking a card reader for a food truck",
+      "topic": "By industry",
+      "kind": "Guide",
+      "minutes": 5,
+      "summary": "Battery, signal and sun. What matters when you’re parked outside.",
+      "background": "mist",
+      "art": "cover-food-truck",
+      "author": "Ryan Bealey",
+      "needs_check": false
+    },
+    {
+      "title": "Your first month taking cards",
+      "topic": "Getting paid",
+      "kind": "Checklist",
+      "minutes": 4,
+      "summary": "A checklist to print and keep by the register.",
+      "background": "blush",
+      "art": "cover-first-month",
+      "author": "Ryan Bealey",
+      "needs_check": false
+    },
+    {
+      "title": "Tips on the screen: cash, card and the awkward part",
+      "topic": "Equipment",
+      "kind": "How-to",
+      "minutes": 4,
+      "summary": "How to set up tipping so it feels fair to everyone.",
+      "background": "sage",
+      "art": "cover-tips",
+      "author": "Ryan Bealey",
+      "needs_check": false
+    },
+    {
+      "title": "Before you sign an equipment lease",
+      "topic": "Equipment",
+      "kind": "Checklist",
+      "minutes": 4,
+      "summary": "Six questions to ask while you can still walk away.",
+      "background": "gold",
+      "art": "cover-lease",
+      "author": "Ryan Bealey",
+      "needs_check": false
+    },
+    {
+      "title": "Your business name and your legal name",
+      "topic": "Paperwork and deadlines",
+      "kind": "Explainer",
+      "minutes": 3,
+      "summary": "When they can be different, and the form that makes it official.",
+      "background": "mist",
+      "art": "cover-business-name",
+      "author": "Ryan Bealey",
+      "needs_check": true
+    },
+    {
+      "title": "Opening a shop in Texas: the paperwork, in order",
+      "topic": "Starting up",
+      "kind": "Guide",
+      "minutes": 6,
+      "summary": "What to file, who to file it with and what it costs, from the first form to the first sale.",
+      "background": "mist",
+      "art": "cover-opening-a-shop",
+      "scene": "scene-paperwork-street",
+      "author": "Ryan Bealey",
+      "needs_check": true,
+      "checked_on": "2027-01-01",
+      "review_due": "2027-07-01",
+      "takeaways": [
+        "Form the company first. The other forms ask for its name.",
+        "The tax ID and the sales tax permit are both free.",
+        "Ask your city about licenses before you sign a lease.",
+        "Your first yearly report comes due on May 15 of the next year."
+      ],
+      "parts": [
+        {
+          "type": "part_text",
+          "note": "<p>Most of this paperwork isn’t hard. What trips people up is the order. One form needs a number from another, and that one needs a name you haven’t registered yet.</p><p>Here’s the order that works for a small shop in Texas, set up as an LLC.</p><table><caption>What to file</caption><thead><tr><th>What</th><th>Who you file with</th><th>Cost</th></tr></thead><tbody><tr><th>Certificate of formation</th><td>Secretary of State</td><td>$300</td></tr><tr><th>Tax ID</th><td>IRS</td><td>Free</td></tr><tr><th>Sales tax permit</th><td>Comptroller</td><td>Free</td></tr><tr><th>City and county licenses</th><td>Your city or county</td><td>Varies</td></tr></tbody></table><h2 id=\"form\">Form the company</h2><p>You file a certificate of formation with the Texas Secretary of State. It’s Form 205 for an LLC, and the state charges $300.</p><p>The form asks for a registered agent. That’s the person or company that receives legal mail for your business, at a real street address in Texas. You can name yourself, as long as you’re happy to have that address on the public record.</p>"
+        },
+        {
+          "type": "part_offer",
+          "heading": "Rather not do it yourself?",
+          "text": "We’ll form your LLC for [price] plus the state fee. That includes the tax ID and your first year of registered agent.",
+          "service": "llc",
+          "button": "See how it works",
+          "art": "help-form-company"
+        },
+        {
+          "type": "part_text",
+          "note": "<h2 id=\"tax\">Get a tax ID</h2><p>The IRS gives your business a tax ID, also called an EIN. Banks ask for it, and so does anyone who processes your card payments.</p>"
+        },
+        {
+          "type": "part_tip",
+          "heading": "It’s free",
+          "note": "<p>The IRS doesn’t charge for a tax ID. If a website asks you to pay for the number itself, you’re on the wrong website.</p>"
+        },
+        {
+          "type": "part_text",
+          "note": "<p>Apply after the company is formed, so the name on the tax ID matches the name on file with the state.</p><h2 id=\"permit\">Get a sales tax permit</h2><p>If you sell goods or taxable services in Texas, you need a sales tax permit from the Comptroller. There’s no fee, though the state can ask some businesses for a security bond.</p><p>The state says to allow two to three weeks for the permit to arrive, so don’t leave it for opening week.</p>"
+        },
+        {
+          "type": "part_picture",
+          "art": "cover-first-month",
+          "background": "blush",
+          "caption": "Keep the permit where customers can see it, and a copy with your other papers."
+        },
+        {
+          "type": "part_text",
+          "note": "<h2 id=\"license\">Check your city</h2><p>Texas doesn’t have one general business license. Cities and counties have their own rules, and so do some trades. Food, alcohol, hair and childcare all come with extra permits.</p><p>Call the city before you sign a lease. Ask what the space is approved for and what you’d need to open there.</p><h2 id=\"cards\">Set up the bank and the card reader</h2><p>With the formation papers and the tax ID in hand, you can open a business bank account. Card payments come after that, because deposits need somewhere to land.</p>"
+        },
+        {
+          "type": "part_checklist",
+          "heading": "Have these ready",
+          "lines": [
+            "Your stamped certificate of formation",
+            "The IRS letter with your tax ID",
+            "A photo ID for each owner",
+            "A voided check or bank letter",
+            "A rough idea of your monthly card sales"
+          ]
+        },
+        {
+          "type": "part_text",
+          "note": "<p>Not sure which reader to get? <a href=\"/payments/in-person\">Compare the ways to take cards in person</a>.</p><h2 id=\"may\">Circle May 15</h2><p>Every Texas LLC files with the Comptroller once a year, by May 15. Many small shops owe no franchise tax. For 2026 reports, the line was $2,650,000 in yearly revenue.</p><p>Owing nothing doesn’t mean filing nothing. You still send in a public information report.</p>"
+        }
+      ],
+      "questions": [
+        "guide-different-order",
+        "guide-lawyer",
+        "guide-already-open"
+      ],
+      "sources": [
+        {
+          "link": {
+            "uri": "https://www.sos.state.tx.us/corp/forms/205_boc.pdf",
+            "title": "Form 205, certificate of formation"
+          },
+          "label": "Texas Secretary of State"
+        },
+        {
+          "link": {
+            "uri": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+            "title": "Get an employer identification number"
+          },
+          "label": "IRS"
+        },
+        {
+          "link": {
+            "uri": "https://comptroller.texas.gov/taxes/sales/faq/permit.php",
+            "title": "Obtaining a sales tax permit"
+          },
+          "label": "Texas Comptroller"
+        },
+        {
+          "link": {
+            "uri": "https://comptroller.texas.gov/taxes/permit/",
+            "title": "Apply for a permit"
+          },
+          "label": "Texas Comptroller"
+        },
+        {
+          "link": {
+            "uri": "https://comptroller.texas.gov/taxes/franchise/",
+            "title": "Franchise tax"
+          },
+          "label": "Texas Comptroller"
+        },
+        {
+          "link": {
+            "uri": "https://comptroller.texas.gov/taxes/tax-policy-news/2026-april.php",
+            "title": "April 2026 tax policy news"
+          },
+          "label": "Texas Comptroller"
+        }
+      ],
+      "related": [
+        "LLC or sole proprietor: what changes and what doesn’t",
+        "What a registered agent does all year",
+        "Your business name and your legal name"
+      ]
+    }
+  ],
+  "series": [
+    {
+      "title": "Your first shop",
+      "items": [
+        {
+          "label": "Choose a setup",
+          "guide": "LLC or sole proprietor: what changes and what doesn’t"
+        },
+        {
+          "label": "File in the right order",
+          "guide": "Opening a shop in Texas: the paperwork, in order"
+        },
+        {
+          "label": "Get a tax ID",
+          "guide": "Get your tax ID yourself. It’s free."
+        },
+        {
+          "label": "Pick a card reader",
+          "guide": "Picking a card reader for a food truck"
+        },
+        {
+          "label": "Get through month one",
+          "guide": "Your first month taking cards"
+        }
+      ]
+    }
+  ],
+  "topics": {
+    "Getting paid": {
+      "start": "Your first month taking cards",
+      "groups": [
+        {
+          "heading": "Taking the card",
+          "guides": [
+            "Picking a card reader for a food truck",
+            "Tips on the screen: cash, card and the awkward part",
+            "Where the money goes when someone taps a card"
+          ]
+        },
+        {
+          "heading": "Seeing the money",
+          "guides": [
+            "Why a deposit shows up later than you expected",
+            "How to read your card statement",
+            "Cash and card prices: how to post them clearly"
+          ]
+        },
+        {
+          "heading": "When something goes wrong",
+          "guides": [
+            "A customer disputed a charge. Now what?",
+            "Before you sign an equipment lease"
+          ]
+        }
+      ],
+      "offers": [
+        {
+          "background": "sky",
+          "art": "offer-in-person",
+          "heading": "Take cards in person",
+          "link": {
+            "uri": "internal:/payments/in-person"
+          }
+        },
+        {
+          "background": "sun",
+          "art": "offer-online",
+          "heading": "Get paid online",
+          "link": {
+            "uri": "internal:/payments/online"
+          }
+        },
+        {
+          "background": "blush",
+          "art": "offer-rates",
+          "heading": "Compare card rates",
+          "link": {
+            "uri": "internal:/payments/rates"
+          }
+        }
+      ]
+    }
+  }
+}

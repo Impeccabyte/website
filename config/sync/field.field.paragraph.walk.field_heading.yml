@@ -1,0 +1,19 @@
+uuid: f721d53b-1a37-4566-920f-3f641aa29c30
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.walk
+id: paragraph.walk.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: walk
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

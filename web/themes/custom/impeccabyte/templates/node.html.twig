@@ -1,0 +1,11 @@
+{#
+  Anything without its own template.
+#}
+<article{{ attributes.addClass(view_mode == 'teaser' ? 'teaser' : 'article') }}>
+  {{ title_prefix }}
+  {% if label and not page %}
+    <h2 class="title-lg"><a href="{{ url }}" rel="bookmark">{{ label }}</a></h2>
+  {% endif %}
+  {{ title_suffix }}
+  <div{{ content_attributes.addClass('rich') }}>{{ content }}</div>
+</article>

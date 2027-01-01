@@ -1,0 +1,41 @@
+uuid: 4f1a5ff9-2973-4570-a62f-75fa085e7633
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.glossary.field_anchor
+    - field.field.paragraph.glossary.field_heading
+    - field.field.paragraph.glossary.field_lead
+    - paragraphs.paragraphs_type.glossary
+id: paragraph.glossary.default
+targetEntityType: paragraph
+bundle: glossary
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_lead:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

@@ -1,0 +1,39 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="dark s-rate-rows">
+  <div class="wrap s-rate-rows__inner">
+    <div class="s-rate-rows__group">
+      <h2 class="big s-rate-rows__heading">{{ heading }}</h2>
+      {% if link %}
+        <a href="{{ link.url }}" class="ib-btn ib-btn--lg s-rate-rows__link">{{ link.title }}</a>
+      {% endif %}
+    </div>
+    {% for item in items %}
+      <article class="rate">
+        <div>
+          <h3 class="h3 s-rate-rows__item-heading">{{ item.heading }}</h3>
+          {% if item.text %}
+            <p class="body s-rate-rows__item-text">{{ item.text }}</p>
+          {% endif %}
+        </div>
+        <p class="s-rate-rows__text">
+          {% if item.price_label %}
+            <span class="body s-rate-rows__item-price-label">{{ item.price_label }}</span>
+          {% endif %}
+          {% if item.price %}
+            <span class="s-rate-rows__item-price">{{ item.price }}</span>
+          {% endif %}
+        </p>
+        <p class="s-rate-rows__text">
+          {% if item.monthly_label %}
+            <span class="body s-rate-rows__item-monthly-label">{{ item.monthly_label }}</span>
+          {% endif %}
+          {% if item.monthly %}
+            <span class="s-rate-rows__item-monthly">{{ item.monthly }}</span>
+          {% endif %}
+        </p>
+      </article>
+    {% endfor %}
+    {% if note %}
+      <div class="body rich s-rate-rows__note">{{ note }}</div>
+    {% endif %}
+  </div>
+</section>

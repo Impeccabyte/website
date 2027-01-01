@@ -1,0 +1,19 @@
+uuid: 1d4ef22b-7b9a-45c2-b9ab-8a3ce36d1780
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_receipt_caption
+    - paragraphs.paragraphs_type.deposit_match
+id: paragraph.deposit_match.field_receipt_caption
+field_name: field_receipt_caption
+entity_type: paragraph
+bundle: deposit_match
+label: 'Receipt: small text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

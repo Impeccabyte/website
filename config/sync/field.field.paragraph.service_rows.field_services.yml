@@ -1,0 +1,27 @@
+uuid: 00521fd1-9fa6-4be3-bcba-272557f00c28
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_services
+    - node.type.service
+    - paragraphs.paragraphs_type.service_rows
+id: paragraph.service_rows.field_services
+field_name: field_services
+entity_type: paragraph
+bundle: service_rows
+label: Services
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      service: service
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

@@ -1,0 +1,31 @@
+uuid: 493b684d-1605-4ecc-a980-8509ad08f2c4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.how_it_works
+    - paragraphs.paragraphs_type.item_picture_point
+  module:
+    - entity_reference_revisions
+id: paragraph.how_it_works.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: how_it_works
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_picture_point: item_picture_point
+    negate: 0
+    target_bundles_drag_drop:
+      item_picture_point:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

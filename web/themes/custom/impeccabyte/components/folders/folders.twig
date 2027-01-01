@@ -1,0 +1,18 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-folders">
+  <div class="wrap s-folders__inner">
+    <h2 class="big s-folders__heading">{{ heading }}</h2>
+    <ol class="list fl" data-in>
+      {% for item in items %}
+        <li class="{{ bg(item.background, 'tone') }} s-folders__item" style="--n: {{ loop.index0 }}">
+          <span class="tb title-md s-folders__item-label">{{ item.label }}</span>
+          <div class="bdy">
+            <h3 class="s-folders__item-heading">{{ item.heading }}</h3>
+            {% if item.text %}
+              <p class="lead s-folders__item-text">{{ item.text }}</p>
+            {% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>

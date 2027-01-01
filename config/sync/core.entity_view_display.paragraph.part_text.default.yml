@@ -1,0 +1,15 @@
+uuid: 9dbf5b74-6689-413c-9915-51e0d48e0493
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.part_text.field_note
+    - paragraphs.paragraphs_type.part_text
+id: paragraph.part_text.default
+targetEntityType: paragraph
+bundle: part_text
+mode: default
+content: {  }
+hidden:
+  field_note: true
+  search_api_excerpt: true

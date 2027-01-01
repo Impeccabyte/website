@@ -1,0 +1,23 @@
+uuid: 9f1e57db-29a2-401e-893f-92faaf2d1733
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_link
+    - node.type.author
+  module:
+    - link
+id: node.author.field_link
+field_name: field_link
+entity_type: node
+bundle: author
+label: Button
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 17
+field_type: link

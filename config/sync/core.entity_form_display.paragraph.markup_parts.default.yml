@@ -1,0 +1,62 @@
+uuid: 04dafb60-3b73-46bc-a5b6-5861698d741f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.markup_parts.field_anchor
+    - field.field.paragraph.markup_parts.field_caption
+    - field.field.paragraph.markup_parts.field_heading
+    - field.field.paragraph.markup_parts.field_items
+    - paragraphs.paragraphs_type.markup_parts
+  module:
+    - paragraphs
+id: paragraph.markup_parts.default
+targetEntityType: paragraph
+bundle: markup_parts
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_caption:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_items:
+    type: paragraphs
+    weight: 2
+    region: content
+    settings:
+      title: Item
+      title_plural: Items
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: button
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

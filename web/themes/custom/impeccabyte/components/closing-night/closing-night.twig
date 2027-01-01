@@ -1,0 +1,15 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="sky night {{ art == 'street-night' ? 'is-large' : 'quiet' }} s-closing-night" data-in>
+  <div class="sun"></div>
+  {% if art == 'street-night' %}
+    <button type="button" class="pause label" data-pause>{{ 'Pause motion'|t }}</button>
+  {% endif %}
+  <div class="wrap s-closing-night__inner">
+    <h2 class="big s-closing-night__heading">{{ heading }}</h2>
+    <div class="s-closing-night__group">
+      {% for link in links %}
+        <a href="{{ link.url }}" class="ib-btn ib-btn--lg {{ loop.first ? 'ib-btn--primary' : '' }} s-closing-night__link">{{ link.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+  {{ art(art, 'street') }}
+</section>

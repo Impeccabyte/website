@@ -1,0 +1,19 @@
+uuid: 19ad1437-ca31-4e09-a692-56a9b8b240cd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_bank_price
+    - paragraphs.paragraphs_type.deposit_match
+id: paragraph.deposit_match.field_bank_price
+field_name: field_bank_price
+entity_type: paragraph
+bundle: deposit_match
+label: 'Bank card: amount'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

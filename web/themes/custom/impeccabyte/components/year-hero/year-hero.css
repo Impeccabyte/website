@@ -1,0 +1,180 @@
+@layer section {
+  .s-year-hero {
+    .plan {
+      display: grid;
+      grid-template-columns: minmax(0,1.7fr) minmax(0,1fr);
+      gap: clamp(20px,3vw,44px);
+      align-items: stretch;
+    }
+    .mos {
+      display: grid;
+      grid-template-columns: repeat(4,minmax(0,1fr));
+      gap: 10px;
+      padding: clamp(16px,2vw,28px);
+      border-radius: 24px;
+      background: var(--white);
+    }
+    .mo {
+      position: relative;
+      min-height: 104px;
+      box-sizing: border-box;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: flex-start;
+      border: 2px solid transparent;
+      border-radius: 14px;
+      background: var(--surface-sunken);
+      font: 500 17px/1.2 var(--font-sans);
+      color: var(--ink-900);
+      text-align: left;
+      cursor: pointer;
+    }
+    .mo:hover {
+      border-color: var(--ink-400);
+    }
+    .mo[aria-pressed=true] {
+      background: var(--ink-900);
+      color: var(--white);
+    }
+    .mo small {
+      font-size: 14px;
+      font-weight: 400;
+    }
+    .page1 {
+      position: relative;
+      box-sizing: border-box;
+      min-height: 380px;
+      padding: 84px 28px 32px;
+      border-radius: 10px 10px 24px 24px;
+      background: var(--white);
+      overflow: hidden;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .page1:before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 60px;
+      background: var(--brand);
+    }
+    .page1:after {
+      content: "";
+      position: absolute;
+      left: 22%;
+      right: 22%;
+      top: 20px;
+      height: 20px;
+      background: radial-gradient(circle 9px at 9px 10px,#101A20 98%,#0000) 0 0/100% 100% no-repeat,radial-gradient(circle 9px at calc(100% - 9px) 10px,#101A20 98%,#0000) 0 0/100% 100% no-repeat;
+    }
+    @media (max-width: 960px) {
+      .plan {
+        grid-template-columns: minmax(0,1fr);
+      }
+      .mos {
+        grid-template-columns: repeat(3,minmax(0,1fr));
+        gap: 8px;
+        padding: 12px;
+      }
+      .mo {
+        min-height: 76px;
+        padding: 10px 12px;
+        font-size: 15px;
+      }
+      .page1 {
+        min-height: 330px;
+      }
+    }
+    @media (max-width: 360px) {
+      .mo {
+        padding: 10px 8px;
+        font-size: 14px;
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-year-hero {
+    background: #C9DDE6;
+    overflow: hidden;
+    .s-year-hero__inner {
+      padding-block: clamp(40px, 5vw, 76px) 0;
+    }
+    .s-year-hero__group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .s-year-hero__heading {
+      max-width: 8.5em;
+      font-size: clamp(46px, 6vw, 92px);
+    }
+    .s-year-hero__group-2 {
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .s-year-hero__lead,
+    .s-year-hero__text-2 {
+      margin: 0;
+      color: var(--ink-900);
+    }
+    .s-year-hero__group-3 {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .s-year-hero__link {
+      text-decoration: none;
+      color: var(--on-brand);
+    }
+    .s-year-hero__link:nth-child(n + 2) {
+      text-decoration: none;
+      background: var(--white);
+      color: var(--ink-900);
+    }
+    .s-year-hero__plan {
+      margin-top: clamp(32px, 4vw, 56px);
+    }
+    .s-year-hero__text {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .s-year-hero__mark-current {
+      width: 24px;
+      height: 18px;
+      flex: 0 0 auto;
+    }
+    .s-year-hero__text-3 {
+      margin: 8px 0 12px;
+      font-size: clamp(88px, 11vw, 164px);
+      line-height: .9;
+      letter-spacing: -.05em;
+      color: var(--ink-900);
+    }
+    .s-year-hero__text-4 {
+      margin: 8px 0 0;
+      max-width: 30ch;
+      color: var(--ink-700);
+    }
+    .s-year-hero__caption {
+      margin: 16px 0 0;
+      color: var(--ink-900);
+    }
+    .s-year-hero__art {
+      height: clamp(200px, 19vw, 400px);
+    }
+  }
+}

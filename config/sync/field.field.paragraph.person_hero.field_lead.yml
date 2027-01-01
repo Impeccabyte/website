@@ -1,0 +1,19 @@
+uuid: 35db0586-fcf2-4467-bf8d-0c5f1f7128c1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lead
+    - paragraphs.paragraphs_type.person_hero
+id: paragraph.person_hero.field_lead
+field_name: field_lead
+entity_type: paragraph
+bundle: person_hero
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

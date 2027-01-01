@@ -1,0 +1,54 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-billing-calendar">
+  <div class="wrap s-billing-calendar__inner">
+    <div class="s-billing-calendar__group">
+      <h2 class="big s-billing-calendar__heading">{{ heading }}</h2>
+      {% if lead %}
+        <p class="lead s-billing-calendar__lead">{{ lead }}</p>
+      {% endif %}
+    </div>
+    <div class="bill">
+      <div>
+        {# An example month that starts on a Friday and has 31 days. #}
+        {% set charges = {} %}
+        {% for item in items %}
+          {% set charges = charges|merge({('d' ~ item.day): {n: loop.index, amount: item.amount, background: item.background}}) %}
+        {% endfor %}
+        <div class="cal" aria-hidden="true">
+          <div class="s-billing-calendar__group-2">{{ 'January'|t }}</div>
+          <div class="g">
+            {% for day in ['S', 'M', 'T', 'W', 'T', 'F', 'S'] %}
+              <div class="w">{{ day }}</div>
+            {% endfor %}
+            {% for blank in 1..5 %}
+              <div></div>
+            {% endfor %}
+            {% for day in 1..31 %}
+              {% set charge = charges['d' ~ day]|default(null) %}
+              {% if charge %}
+                <div class="d on {{ bg(charge.background) }}" data-n="{{ charge.n }}"><span>{{ day }}</span><span class="k">{{ charge.amount }}</span></div>
+              {% else %}
+                <div class="d"><span>{{ day }}</span></div>
+              {% endif %}
+            {% endfor %}
+          </div>
+        </div>
+        {% if caption %}
+          <p class="body s-billing-calendar__caption">{{ caption }}</p>
+        {% endif %}
+      </div>
+      <ol class="list key s-billing-calendar__key">
+        {% for item in items %}
+          <li>
+            <span class="n {{ bg(item.background) }}">{{ loop.index }}</span>
+            <div>
+              <h3 class="title-lg s-billing-calendar__item-heading">{{ item.heading }}</h3>
+              {% if item.text %}
+                <p class="body s-billing-calendar__item-text">{{ item.text }}</p>
+              {% endif %}
+            </div>
+          </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
+</section>

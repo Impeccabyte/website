@@ -1,0 +1,19 @@
+uuid: ac25fad4-ffd2-4a0e-ac25-724c3882d074
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_fee_row.field_heading
+    - field.field.paragraph.item_fee_row.field_monthly
+    - field.field.paragraph.item_fee_row.field_price
+    - paragraphs.paragraphs_type.item_fee_row
+id: paragraph.item_fee_row.default
+targetEntityType: paragraph
+bundle: item_fee_row
+mode: default
+content: {  }
+hidden:
+  field_heading: true
+  field_monthly: true
+  field_price: true
+  search_api_excerpt: true

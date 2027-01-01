@@ -1,0 +1,23 @@
+uuid: 3d39167b-6555-4b49-865a-1f28f30c190c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_back
+    - paragraphs.paragraphs_type.device_catalog
+  module:
+    - link
+id: paragraph.device_catalog.field_back
+field_name: field_back
+entity_type: paragraph
+bundle: device_catalog
+label: 'Link back'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 17
+field_type: link

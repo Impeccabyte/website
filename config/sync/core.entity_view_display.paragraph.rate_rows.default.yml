@@ -1,0 +1,23 @@
+uuid: 28c1bf5c-af50-440a-8e77-40ab908b6906
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.rate_rows.field_anchor
+    - field.field.paragraph.rate_rows.field_heading
+    - field.field.paragraph.rate_rows.field_items
+    - field.field.paragraph.rate_rows.field_link
+    - field.field.paragraph.rate_rows.field_note
+    - paragraphs.paragraphs_type.rate_rows
+id: paragraph.rate_rows.default
+targetEntityType: paragraph
+bundle: rate_rows
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_link: true
+  field_note: true
+  search_api_excerpt: true

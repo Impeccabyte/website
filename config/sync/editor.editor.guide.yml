@@ -1,0 +1,43 @@
+uuid: bdfca2a4-6098-43d0-9653-e67d7e9c0667
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.guide
+  module:
+    - ckeditor5
+format: guide
+editor: ckeditor5
+settings:
+  toolbar:
+    items:
+      - heading
+      - '|'
+      - bold
+      - italic
+      - link
+      - '|'
+      - bulletedList
+      - numberedList
+      - blockQuote
+      - insertTable
+      - '|'
+      - sourceEditing
+  plugins:
+    ckeditor5_heading:
+      enabled_headings:
+        - heading2
+        - heading3
+    ckeditor5_list:
+      properties:
+        reversed: false
+        startIndex: true
+        styles: true
+      multiBlock: true
+    ckeditor5_sourceEditing:
+      allowed_tags:
+        - '<a hreflang>'
+        - '<h2 id>'
+        - '<h3 id>'
+image_upload:
+  status: false

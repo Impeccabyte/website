@@ -1,0 +1,31 @@
+uuid: efe15415-88bb-41e6-a17e-ee86c94043da
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_offers
+    - paragraphs.paragraphs_type.item_offer
+    - taxonomy.vocabulary.guide_topic
+  module:
+    - entity_reference_revisions
+id: taxonomy_term.guide_topic.field_offers
+field_name: field_offers
+entity_type: taxonomy_term
+bundle: guide_topic
+label: 'Ready to set it up?'
+description: 'Three cards that link to what we sell.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_offer: item_offer
+    negate: 0
+    target_bundles_drag_drop:
+      item_offer:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

@@ -1,0 +1,21 @@
+uuid: 87b0793a-44f3-4c34-aec7-2cf5cee6889d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.visit_zones
+  module:
+    - options
+id: paragraph.visit_zones.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: visit_zones
+label: Drawing
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

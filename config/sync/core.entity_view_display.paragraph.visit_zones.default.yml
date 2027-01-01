@@ -1,0 +1,23 @@
+uuid: 4e38228f-d784-4f20-8b9d-1f406b34e4e2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.visit_zones.field_anchor
+    - field.field.paragraph.visit_zones.field_art
+    - field.field.paragraph.visit_zones.field_heading
+    - field.field.paragraph.visit_zones.field_items
+    - field.field.paragraph.visit_zones.field_lead
+    - paragraphs.paragraphs_type.visit_zones
+id: paragraph.visit_zones.default
+targetEntityType: paragraph
+bundle: visit_zones
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_art: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  search_api_excerpt: true

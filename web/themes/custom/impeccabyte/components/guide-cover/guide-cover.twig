@@ -1,0 +1,7 @@
+<span class="s-guide-cover{{ fill ? ' s-guide-cover--fill' }} {{ guide.photo ? '' : bg(guide.background) }}">
+  {%- if guide.photo -%}
+    <img src="{{ guide.photo.url }}" width="{{ guide.photo.width }}" height="{{ guide.photo.height }}" alt="" loading="lazy">
+  {%- else -%}
+    {{ art(guide.art) }}
+  {%- endif -%}
+</span>

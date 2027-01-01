@@ -1,0 +1,31 @@
+uuid: 391d741c-9233-4193-8074-89ec58d8bf26
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.item_program
+    - paragraphs.paragraphs_type.rate_rows
+  module:
+    - entity_reference_revisions
+id: paragraph.rate_rows.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: rate_rows
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_program: item_program
+    negate: 0
+    target_bundles_drag_drop:
+      item_program:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

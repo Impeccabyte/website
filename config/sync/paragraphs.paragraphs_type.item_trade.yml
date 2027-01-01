@@ -1,0 +1,10 @@
+uuid: efdb566d-3d9d-4abd-8bff-2d9faab4b6f4
+langcode: en
+status: true
+dependencies: {  }
+id: item_trade
+label: Trade
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

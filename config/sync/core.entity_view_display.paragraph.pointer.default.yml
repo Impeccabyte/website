@@ -1,0 +1,23 @@
+uuid: 0788781d-ace6-41a2-bcd2-093d1055db5c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.pointer.field_anchor
+    - field.field.paragraph.pointer.field_art
+    - field.field.paragraph.pointer.field_heading
+    - field.field.paragraph.pointer.field_lead
+    - field.field.paragraph.pointer.field_link
+    - paragraphs.paragraphs_type.pointer
+id: paragraph.pointer.default
+targetEntityType: paragraph
+bundle: pointer
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_art: true
+  field_heading: true
+  field_lead: true
+  field_link: true
+  search_api_excerpt: true

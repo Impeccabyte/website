@@ -1,0 +1,27 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-ways-to-sell">
+  <h2 class="big s-ways-to-sell__heading">{{ heading }}</h2>
+  <div class="ways">
+    {% for item in items %}
+      <article class="way {{ loop.first ? 'bigw' : 'sm' }} whole {{ bg(item.background) }} s-ways-to-sell__item">
+        <div class="tx">
+          <h3 class="h3 s-ways-to-sell__item-heading">{{ item.heading }}</h3>
+          {% if item.text %}
+            <p class="body s-ways-to-sell__item-text">{{ item.text }}</p>
+          {% endif %}
+          {% if item.price %}
+            <p class="s-ways-to-sell__text">
+              <span class="s-ways-to-sell__item-price">{{ item.price }}</span>
+              {% if item.price_note %}
+                <span class="body s-ways-to-sell__item-price-note">{{ item.price_note }}</span>
+              {% endif %}
+            </p>
+          {% endif %}
+          {% if item.link %}
+            <a href="{{ item.link.url }}" class="label s-ways-to-sell__item-link">{{ item.link.title }}{{ art('icon-arrow-right', 's-ways-to-sell__iconarrow-right') }}</a>
+          {% endif %}
+        </div>
+        {{ art(item.art, 's-ways-to-sell__item-art') }}
+      </article>
+    {% endfor %}
+  </div>
+</section>

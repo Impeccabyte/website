@@ -1,0 +1,10 @@
+uuid: f8f50299-4a13-4da7-a412-8929af82c88a
+langcode: en
+status: true
+dependencies: {  }
+id: guides_hero
+label: 'Guides: newsstand at the top'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

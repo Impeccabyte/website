@@ -1,0 +1,10 @@
+{#
+  Someone who writes guides.
+#}
+{% if view_mode == 'full' %}
+  {{ include('impeccabyte:guide-author', data, with_context = false) }}
+{% else %}
+  <article{{ attributes.addClass('teaser') }}>
+    <h2 class="title-lg"><a href="{{ url }}">{{ label }}</a></h2>
+  </article>
+{% endif %}

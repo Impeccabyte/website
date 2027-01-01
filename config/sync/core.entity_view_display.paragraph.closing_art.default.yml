@@ -1,0 +1,21 @@
+uuid: 0d9951fa-8c7b-4a3a-90ad-a9ecf9657724
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.closing_art.field_anchor
+    - field.field.paragraph.closing_art.field_art
+    - field.field.paragraph.closing_art.field_heading
+    - field.field.paragraph.closing_art.field_links
+    - paragraphs.paragraphs_type.closing_art
+id: paragraph.closing_art.default
+targetEntityType: paragraph
+bundle: closing_art
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_art: true
+  field_heading: true
+  field_links: true
+  search_api_excerpt: true

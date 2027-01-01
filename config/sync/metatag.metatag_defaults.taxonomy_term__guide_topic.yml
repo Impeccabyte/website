@@ -1,0 +1,8 @@
+uuid: b2421dd2-f38e-4b51-a78b-0e0e949871c7
+langcode: en
+status: true
+dependencies: {  }
+id: taxonomy_term__guide_topic
+label: 'Taxonomy term: Guide topics'
+tags:
+  description: '[term:field_lead]'

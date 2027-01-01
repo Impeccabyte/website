@@ -1,0 +1,19 @@
+uuid: 3f34a8aa-239d-4fa9-9222-e83da4ed8391
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_price_note
+    - paragraphs.paragraphs_type.item_way
+id: paragraph.item_way.field_price_note
+field_name: field_price_note
+entity_type: paragraph
+bundle: item_way
+label: 'Words after the price'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,17 @@
+uuid: 1c046fa7-67cd-422b-95a1-6b71ad9ba4da
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: 'main:'
+name: Guide
+type: guide
+description: 'An article, how-to, explainer or checklist for shop owners.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

@@ -1,0 +1,13 @@
+{#
+  An account form next to its drawing.
+#}
+{% set page = form['#page'] %}
+{{ include('impeccabyte:account-page', {
+  heading: page.heading,
+  lead: page.lead,
+  art: page.art,
+  background: page.background,
+  after: page.after,
+  messages: {'#type': 'status_messages'},
+  content: form,
+}, with_context = false) }}

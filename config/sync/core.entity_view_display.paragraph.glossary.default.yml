@@ -1,0 +1,19 @@
+uuid: eb0299a3-e69f-4c95-82f2-99cf0c171e99
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.glossary.field_anchor
+    - field.field.paragraph.glossary.field_heading
+    - field.field.paragraph.glossary.field_lead
+    - paragraphs.paragraphs_type.glossary
+id: paragraph.glossary.default
+targetEntityType: paragraph
+bundle: glossary
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_lead: true
+  search_api_excerpt: true

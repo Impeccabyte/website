@@ -1,0 +1,10 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Hero: pick a place"
+description: "The drawing changes with the button you choose."
+group: Heroes
+status: stable
+libraryOverrides:
+  dependencies:
+    - core/drupal
+    - core/once
+    - impeccabyte/motion

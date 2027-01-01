@@ -1,0 +1,33 @@
+uuid: 4d19acfb-78b9-44ae-b87e-4755124b9f09
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.year_hero.field_anchor
+    - field.field.paragraph.year_hero.field_caption
+    - field.field.paragraph.year_hero.field_empty_text
+    - field.field.paragraph.year_hero.field_heading
+    - field.field.paragraph.year_hero.field_items
+    - field.field.paragraph.year_hero.field_label
+    - field.field.paragraph.year_hero.field_lead
+    - field.field.paragraph.year_hero.field_links
+    - field.field.paragraph.year_hero.field_start_month
+    - field.field.paragraph.year_hero.field_year
+    - paragraphs.paragraphs_type.year_hero
+id: paragraph.year_hero.default
+targetEntityType: paragraph
+bundle: year_hero
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_caption: true
+  field_empty_text: true
+  field_heading: true
+  field_items: true
+  field_label: true
+  field_lead: true
+  field_links: true
+  field_start_month: true
+  field_year: true
+  search_api_excerpt: true

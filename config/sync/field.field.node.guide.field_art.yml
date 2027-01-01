@@ -1,0 +1,21 @@
+uuid: a32b711e-98c1-4756-a7fa-2e8ee01990c4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_art
+    - node.type.guide
+  module:
+    - options
+id: node.guide.field_art
+field_name: field_art
+entity_type: node
+bundle: guide
+label: 'Cover drawing'
+description: 'From "Guide covers". See all of them under Content, Drawings.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

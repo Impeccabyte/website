@@ -1,0 +1,10 @@
+uuid: b3ebc1c2-8ebf-44f2-ad3c-de83f2aecb26
+langcode: en
+status: true
+dependencies: {  }
+id: small_print
+label: 'Small print'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

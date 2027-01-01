@@ -1,0 +1,10 @@
+uuid: 9c6fc2ff-e3e2-4c33-a9fb-a25709ab5227
+langcode: en
+status: true
+dependencies: {  }
+id: dispute_path
+label: 'Steps along a road'
+icon_uuid: null
+icon_default: null
+description: 'Works best with three.'
+behavior_plugins: {  }

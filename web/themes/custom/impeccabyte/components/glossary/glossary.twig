@@ -1,0 +1,18 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="bg-butter s-glossary">
+  <div class="wrap s-glossary__inner">
+    <div>
+      <h2 class="big s-glossary__heading">{{ heading }}</h2>
+      {% if lead %}
+        <p class="lead s-glossary__lead">{{ lead }}</p>
+      {% endif %}
+    </div>
+    <div>
+      {% for word in words %}
+        <details{{ loop.first ? ' open' }}>
+          <summary>{{ word.title }}{{ art('icon-plus') }}</summary>
+          <p class="body s-glossary__text">{{ word.definition }}</p>
+        </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>

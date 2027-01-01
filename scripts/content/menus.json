@@ -1,0 +1,473 @@
+{
+  "main": [
+    {
+      "title": "Business",
+      "uri": "route:<nolink>",
+      "links": [
+        {
+          "title": "Start a business",
+          "uri": "internal:/start",
+          "links": [
+            {
+              "title": "Form a company",
+              "uri": "route:<nolink>",
+              "links": [
+                {
+                  "title": "LLC",
+                  "uri": "internal:/services/llc"
+                },
+                {
+                  "title": "Corporation",
+                  "uri": "internal:/services/corporation"
+                },
+                {
+                  "title": "Nonprofit",
+                  "uri": "internal:/services/nonprofit"
+                }
+              ]
+            },
+            {
+              "title": "Set it up",
+              "uri": "route:<nolink>",
+              "links": [
+                {
+                  "title": "Tax ID",
+                  "uri": "internal:/services/tax-id"
+                },
+                {
+                  "title": "Operating agreement",
+                  "uri": "internal:/services/operating-agreement"
+                },
+                {
+                  "title": "S corp election",
+                  "uri": "internal:/services/s-corp-election"
+                }
+              ]
+            },
+            {
+              "title": "Get ready to open",
+              "uri": "route:<nolink>",
+              "links": [
+                {
+                  "title": "Business name (DBA)",
+                  "uri": "internal:/services/business-name"
+                },
+                {
+                  "title": "License research",
+                  "uri": "internal:/services/license-research"
+                },
+                {
+                  "title": "Business address",
+                  "uri": "internal:/services/business-address"
+                },
+                {
+                  "title": "Trademark",
+                  "uri": "internal:/services/trademark"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Run a business",
+          "uri": "internal:/manage",
+          "links": [
+            {
+              "title": "Every year",
+              "uri": "route:<nolink>",
+              "links": [
+                {
+                  "title": "Annual report",
+                  "uri": "internal:/services/annual-report"
+                },
+                {
+                  "title": "Registered agent",
+                  "uri": "internal:/services/registered-agent"
+                },
+                {
+                  "title": "Good standing",
+                  "uri": "internal:/services/certificate-of-good-standing"
+                }
+              ]
+            },
+            {
+              "title": "Change or close",
+              "uri": "route:<nolink>",
+              "links": [
+                {
+                  "title": "Amend your filing",
+                  "uri": "internal:/services/amendment"
+                },
+                {
+                  "title": "Work in another state",
+                  "uri": "internal:/services/another-state"
+                },
+                {
+                  "title": "Switch agents",
+                  "uri": "internal:/services/switch-registered-agent"
+                },
+                {
+                  "title": "Reinstate a company",
+                  "uri": "internal:/services/reinstatement"
+                },
+                {
+                  "title": "Close a company",
+                  "uri": "internal:/services/close-a-company"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Payments",
+      "uri": "route:<nolink>",
+      "links": [
+        {
+          "title": "Take payments",
+          "uri": "internal:/payments",
+          "links": [
+            {
+              "title": "Ways to get paid",
+              "uri": "route:<nolink>",
+              "links": [
+                {
+                  "title": "In person",
+                  "uri": "internal:/payments/in-person",
+                  "description": "Terminals, handhelds and readers"
+                },
+                {
+                  "title": "Online",
+                  "uri": "internal:/payments/online",
+                  "description": "Links, checkout and subscriptions"
+                },
+                {
+                  "title": "Simple",
+                  "uri": "internal:/payments/simple",
+                  "description": "A starter setup for new businesses"
+                }
+              ]
+            },
+            {
+              "title": "Costs and money",
+              "uri": "route:<nolink>",
+              "links": [
+                {
+                  "title": "Card rates",
+                  "uri": "internal:/payments/rates",
+                  "description": "Three programs, plus a free review"
+                },
+                {
+                  "title": "Deposits and disputes",
+                  "uri": "internal:/payments/deposits-and-disputes",
+                  "description": "When money lands, and what can hold it up"
+                }
+              ]
+            },
+            {
+              "title": "Equipment and tools",
+              "uri": "route:<nolink>",
+              "links": [
+                {
+                  "title": "Equipment",
+                  "uri": "internal:/payments/equipment",
+                  "description": "28 devices to buy or lease"
+                },
+                {
+                  "title": "Works with your software",
+                  "uri": "internal:/payments/software",
+                  "description": "DoorDash, Shopify, QuickBooks and more"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "By industry",
+          "uri": "internal:/payments/industries",
+          "links": [
+            {
+              "title": "Restaurants and bars",
+              "uri": "internal:/payments/industries#restaurants"
+            },
+            {
+              "title": "Food trucks",
+              "uri": "internal:/payments/industries#food-trucks"
+            },
+            {
+              "title": "Retail",
+              "uri": "internal:/payments/industries#retail"
+            },
+            {
+              "title": "Salons and spas",
+              "uri": "internal:/payments/industries#salons"
+            },
+            {
+              "title": "Home services",
+              "uri": "internal:/payments/industries#home-services"
+            },
+            {
+              "title": "Healthcare and dental",
+              "uri": "internal:/payments/industries#healthcare"
+            },
+            {
+              "title": "Auto repair",
+              "uri": "internal:/payments/industries#auto-repair"
+            },
+            {
+              "title": "Professional services",
+              "uri": "internal:/payments/industries#professional"
+            },
+            {
+              "title": "Nonprofits",
+              "uri": "internal:/payments/industries#nonprofits"
+            },
+            {
+              "title": "Specialty industries",
+              "hidden": true,
+              "uri": "internal:/payments/specialty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Guides",
+      "uri": "internal:/guides"
+    }
+  ],
+  "header-strip": [
+    {
+      "title": "Business",
+      "uri": "route:<nolink>",
+      "links": [
+        {
+          "title": "Compare types",
+          "uri": "internal:/start#compare",
+          "description": "Not sure what to form?"
+        },
+        {
+          "title": "Add your company for free",
+          "uri": "internal:/#begin",
+          "description": "Formed somewhere else?"
+        }
+      ]
+    },
+    {
+      "title": "Payments",
+      "uri": "route:<nolink>",
+      "links": [
+        {
+          "title": "Get a free review",
+          "uri": "https://impeccabyte.com/pricing#statement",
+          "description": "Have a recent statement?"
+        },
+        {
+          "title": "Get a quote",
+          "uri": "https://impeccabyte.com/get-a-quote",
+          "description": "Ready to start?"
+        }
+      ]
+    }
+  ],
+  "header-buttons": [
+    {
+      "title": "Log in",
+      "uri": "internal:/dashboard"
+    },
+    {
+      "title": "Get started",
+      "uri": "internal:/start"
+    }
+  ],
+  "footer": [
+    {
+      "title": "Form a company",
+      "uri": "route:<nolink>",
+      "links": [
+        {
+          "title": "LLC",
+          "uri": "internal:/services/llc"
+        },
+        {
+          "title": "Corporation",
+          "uri": "internal:/services/corporation"
+        },
+        {
+          "title": "Nonprofit",
+          "uri": "internal:/services/nonprofit"
+        },
+        {
+          "title": "Compare types",
+          "uri": "internal:/start#compare"
+        }
+      ]
+    },
+    {
+      "title": "Set it up",
+      "uri": "route:<nolink>",
+      "links": [
+        {
+          "title": "Tax ID",
+          "uri": "internal:/services/tax-id"
+        },
+        {
+          "title": "Operating agreement",
+          "uri": "internal:/services/operating-agreement"
+        },
+        {
+          "title": "S corp election",
+          "uri": "internal:/services/s-corp-election"
+        }
+      ]
+    },
+    {
+      "title": "Get ready to open",
+      "uri": "route:<nolink>",
+      "links": [
+        {
+          "title": "Business name (DBA)",
+          "uri": "internal:/services/business-name"
+        },
+        {
+          "title": "License research",
+          "uri": "internal:/services/license-research"
+        },
+        {
+          "title": "Business address",
+          "uri": "internal:/services/business-address"
+        },
+        {
+          "title": "Trademark",
+          "uri": "internal:/services/trademark"
+        }
+      ]
+    },
+    {
+      "title": "Every year",
+      "uri": "route:<nolink>",
+      "links": [
+        {
+          "title": "Annual report",
+          "uri": "internal:/services/annual-report"
+        },
+        {
+          "title": "Registered agent",
+          "uri": "internal:/services/registered-agent"
+        },
+        {
+          "title": "Good standing",
+          "uri": "internal:/services/certificate-of-good-standing"
+        }
+      ]
+    },
+    {
+      "title": "Change or close",
+      "uri": "route:<nolink>",
+      "links": [
+        {
+          "title": "Amend your filing",
+          "uri": "internal:/services/amendment"
+        },
+        {
+          "title": "Work in another state",
+          "uri": "internal:/services/another-state"
+        },
+        {
+          "title": "Switch agents",
+          "uri": "internal:/services/switch-registered-agent"
+        },
+        {
+          "title": "Reinstate a company",
+          "uri": "internal:/services/reinstatement"
+        },
+        {
+          "title": "Close a company",
+          "uri": "internal:/services/close-a-company"
+        }
+      ]
+    },
+    {
+      "title": "Take payments",
+      "uri": "route:<nolink>",
+      "links": [
+        {
+          "title": "In person",
+          "uri": "internal:/payments/in-person"
+        },
+        {
+          "title": "Online",
+          "uri": "internal:/payments/online"
+        },
+        {
+          "title": "Simple",
+          "uri": "internal:/payments/simple"
+        },
+        {
+          "title": "Card rates",
+          "uri": "internal:/payments/rates"
+        },
+        {
+          "title": "Deposits and disputes",
+          "uri": "internal:/payments/deposits-and-disputes"
+        }
+      ]
+    },
+    {
+      "title": "Equipment and fit",
+      "uri": "route:<nolink>",
+      "links": [
+        {
+          "title": "Equipment",
+          "uri": "internal:/payments/equipment"
+        },
+        {
+          "title": "Works with your software",
+          "uri": "internal:/payments/software"
+        },
+        {
+          "title": "By industry",
+          "uri": "internal:/payments/industries"
+        },
+        {
+          "title": "Specialty industries",
+          "hidden": true,
+          "uri": "internal:/payments/specialty"
+        }
+      ]
+    },
+    {
+      "title": "Impeccabyte",
+      "uri": "route:<nolink>",
+      "links": [
+        {
+          "title": "Guides",
+          "uri": "internal:/guides"
+        },
+        {
+          "title": "About",
+          "uri": "internal:/about"
+        },
+        {
+          "title": "Log in",
+          "uri": "internal:/dashboard"
+        }
+      ]
+    }
+  ],
+  "footer-legal": [
+    {
+      "title": "Privacy",
+      "uri": "internal:/privacy"
+    },
+    {
+      "title": "Terms",
+      "uri": "internal:/terms"
+    },
+    {
+      "title": "Cookies",
+      "uri": "internal:/cookies"
+    }
+  ]
+}

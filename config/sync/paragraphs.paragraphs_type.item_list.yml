@@ -1,0 +1,10 @@
+uuid: f03b0f4c-c119-40a5-a999-27ff0381f14a
+langcode: en
+status: true
+dependencies: {  }
+id: item_list
+label: 'Heading with a list'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

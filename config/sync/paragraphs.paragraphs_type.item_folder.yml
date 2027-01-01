@@ -1,0 +1,10 @@
+uuid: 478ba469-f1d0-4ad7-a2ab-6d10162d00af
+langcode: en
+status: true
+dependencies: {  }
+id: item_folder
+label: Folder
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

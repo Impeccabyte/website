@@ -1,0 +1,21 @@
+{{ page.header }}
+<main id="main" class="home{{ is_front ? ' is-front' }}" tabindex="-1">
+  {% if not is_account %}
+    {% set above = page.above|render %}
+    {% if above|striptags('<img><input>')|trim %}
+      <div class="wrap above">{{ above }}</div>
+    {% endif %}
+  {% endif %}
+  {% if is_sections %}
+    {% if plain_title %}
+      <div class="wrap plain-top"><h1 class="big">{{ plain_title }}</h1></div>
+    {% endif %}
+    {{ page.content }}
+  {% else %}
+    <div class="wrap plain">
+      {{ page.title }}
+      {{ page.content }}
+    </div>
+  {% endif %}
+</main>
+{{ page.footer }}

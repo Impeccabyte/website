@@ -1,0 +1,10 @@
+uuid: b21356db-23f8-4d3e-8377-a370beaf449f
+langcode: en
+status: true
+dependencies: {  }
+id: keep_gateway
+label: 'Keep what you have'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

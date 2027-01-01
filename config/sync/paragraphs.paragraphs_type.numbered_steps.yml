@@ -1,0 +1,10 @@
+uuid: 37ef30be-246f-42d6-bf83-db3f04da5fd6
+langcode: en
+status: true
+dependencies: {  }
+id: numbered_steps
+label: 'Numbered steps'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

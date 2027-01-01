@@ -1,0 +1,24 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-fork">
+  <div class="fork">
+    <div class="card s-fork__group">
+      <h2 class="big s-fork__heading">{{ heading }}</h2>
+      {% if lead %}
+        <p class="lead s-fork__lead">{{ lead }}</p>
+      {% endif %}
+      <div class="s-fork__group-2">
+        {{ art('fork-terminal', 's-fork__art') }}
+      </div>
+    </div>
+    {{ art('fork-wires', 'wire') }}
+    <ul class="list ou">
+      {% for item in items %}
+        <li class="{{ bg(item.background) }}">
+          <h3 class="h3 s-fork__item-heading">{{ item.heading }}</h3>
+          {% if item.text %}
+            <p class="body s-fork__item-text">{{ item.text }}</p>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

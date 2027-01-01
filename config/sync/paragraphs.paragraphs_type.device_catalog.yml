@@ -1,0 +1,10 @@
+uuid: 821622e7-2700-4620-91ec-e1b8e8f00018
+langcode: en
+status: true
+dependencies: {  }
+id: device_catalog
+label: 'Hero: equipment catalog'
+icon_uuid: null
+icon_default: null
+description: 'Lists every published device, with filters by type and brand.'
+behavior_plugins: {  }

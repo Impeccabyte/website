@@ -1,0 +1,9 @@
+uuid: 8b7b58f2-c1f9-4aef-9413-0b0285bd5fd3
+langcode: en
+status: true
+dependencies: {  }
+name: 'Device types'
+vid: device_type
+description: 'The shelf at the top of the equipment page. Drag to change the order.'
+weight: 0
+new_revision: false

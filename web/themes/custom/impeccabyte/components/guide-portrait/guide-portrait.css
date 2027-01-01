@@ -1,0 +1,16 @@
+@layer detail {
+  .s-guide-portrait {
+    flex: none;
+    display: block;
+    width: var(--size);
+    height: var(--size);
+    overflow: hidden;
+    border-radius: 50%;
+    > :is(svg, img) {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}

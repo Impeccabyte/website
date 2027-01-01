@@ -1,0 +1,19 @@
+uuid: 16884404-b629-44db-9666-455b19e4f345
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_text
+    - paragraphs.paragraphs_type.item_tool_kind
+id: paragraph.item_tool_kind.field_text
+field_name: field_text
+entity_type: paragraph
+bundle: item_tool_kind
+label: Text
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

@@ -1,0 +1,8 @@
+uuid: 656f16f6-0923-4bcb-9bd4-93c5b7c1550b
+langcode: en
+status: true
+dependencies: {  }
+id: node__author
+label: 'Content: Guide author'
+tags:
+  description: '[node:field_lead]'

@@ -1,0 +1,21 @@
+uuid: 0fe71b97-a867-4054-8b99-a79cc6be7ae6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_small_photo
+    - taxonomy.vocabulary.device_type
+id: taxonomy_term.device_type.field_small_photo
+field_name: field_small_photo
+entity_type: taxonomy_term
+bundle: device_type
+label: 'Show the photos smaller'
+description: 'For small devices, such as phone readers.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

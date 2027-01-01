@@ -1,0 +1,19 @@
+uuid: 26c311e0-0c11-4361-a7f2-2a09d1752a30
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.faq
+id: paragraph.faq.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: faq
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

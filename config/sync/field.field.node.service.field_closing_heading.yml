@@ -1,0 +1,19 @@
+uuid: e577809c-38d6-402d-b925-527fd9927fc2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_closing_heading
+    - node.type.service
+id: node.service.field_closing_heading
+field_name: field_closing_heading
+entity_type: node
+bundle: service
+label: Heading
+description: 'Leave these empty to use the heading and buttons under Content, Site wording.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

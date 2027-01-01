@@ -1,0 +1,19 @@
+uuid: e22f0172-42c0-40f2-ae55-048a95559521
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_check.field_confirmed
+    - field.field.paragraph.item_check.field_heading
+    - field.field.paragraph.item_check.field_text
+    - paragraphs.paragraphs_type.item_check
+id: paragraph.item_check.default
+targetEntityType: paragraph
+bundle: item_check
+mode: default
+content: {  }
+hidden:
+  field_confirmed: true
+  field_heading: true
+  field_text: true
+  search_api_excerpt: true

@@ -1,0 +1,10 @@
+uuid: 14b0da8a-2a75-4c1f-8bca-59c934be8cf3
+langcode: en
+status: true
+dependencies: {  }
+id: part_checklist
+label: Checklist
+icon_uuid: null
+icon_default: null
+description: 'Visitors can tick the boxes. Nothing is saved.'
+behavior_plugins: {  }

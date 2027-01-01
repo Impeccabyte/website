@@ -1,0 +1,21 @@
+uuid: 408cd19d-0e38-4875-bca1-f443331d2741
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_scene
+    - node.type.guide
+  module:
+    - options
+id: node.guide.field_scene
+field_name: field_scene
+entity_type: node
+bundle: guide
+label: 'Wide drawing at the top of the page'
+description: 'From "Message scenes". Leave it empty to show the cover.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

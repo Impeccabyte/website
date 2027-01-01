@@ -1,0 +1,5 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Guides: newsstand at the top"
+description: "A newsstand with five guides and a search field."
+group: Sections
+status: stable

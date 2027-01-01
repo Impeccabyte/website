@@ -1,0 +1,13 @@
+uuid: d486a19d-14da-4395-b9dc-42224884a462
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 1noCXlegCr5HFehQRF1ViXy1jhU1jZ_sNN99a8Sj5jo
+id: front
+label: 'Front page'
+tags:
+  canonical_url: '[site:url]'
+  shortlink: '[site:url]'
+  title: '[site:name] | The hard parts of business, handled'
+  description: '[node:field_summary]'

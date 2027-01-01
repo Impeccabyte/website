@@ -1,0 +1,25 @@
+uuid: 13b93273-89cb-4139-a4df-ffd74beab52e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_brand
+    - node.type.device
+    - taxonomy.vocabulary.device_brand
+id: node.device.field_brand
+field_name: field_brand
+entity_type: node
+bundle: device
+label: Brand
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      device_brand: device_brand
+    auto_create: false
+field_type: entity_reference

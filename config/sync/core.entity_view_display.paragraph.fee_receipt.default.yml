@@ -1,0 +1,31 @@
+uuid: 60c465af-899f-4149-92d4-9127ed158dca
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.fee_receipt.field_anchor
+    - field.field.paragraph.fee_receipt.field_heading
+    - field.field.paragraph.fee_receipt.field_items
+    - field.field.paragraph.fee_receipt.field_note
+    - field.field.paragraph.fee_receipt.field_receipt_caption
+    - field.field.paragraph.fee_receipt.field_receipt_heading
+    - field.field.paragraph.fee_receipt.field_receipt_note
+    - field.field.paragraph.fee_receipt.field_total_label
+    - field.field.paragraph.fee_receipt.field_total_value
+    - paragraphs.paragraphs_type.fee_receipt
+id: paragraph.fee_receipt.default
+targetEntityType: paragraph
+bundle: fee_receipt
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_note: true
+  field_receipt_caption: true
+  field_receipt_heading: true
+  field_receipt_note: true
+  field_total_label: true
+  field_total_value: true
+  search_api_excerpt: true

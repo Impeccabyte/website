@@ -1,0 +1,34 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="dark s-prevent">
+  <div class="wrap s-prevent__inner">
+    <h2 class="big s-prevent__heading">{{ heading }}</h2>
+    {% set half = (items|length / 2)|round(0, 'ceil') %}
+    <div class="pv">
+      <div>
+        {% for item in items|slice(0, half) %}
+          <div>
+            <h3 class="title-lg s-prevent__item-heading">{{ item.heading }}</h3>
+            {% if item.text %}
+              <p class="body s-prevent__item-text">{{ item.text }}</p>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+      <div class="s-prevent__group">
+        {{ art('statement-names', 's-prevent__art') }}
+        {% if caption %}
+          <p class="body-sm s-prevent__caption">{{ caption }}</p>
+        {% endif %}
+      </div>
+      <div>
+        {% for item in items|slice(half) %}
+          <div>
+            <h3 class="title-lg s-prevent__item-heading">{{ item.heading }}</h3>
+            {% if item.text %}
+              <p class="body s-prevent__item-text">{{ item.text }}</p>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>

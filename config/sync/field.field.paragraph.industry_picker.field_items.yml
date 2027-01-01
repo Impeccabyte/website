@@ -1,0 +1,31 @@
+uuid: b8bc2df1-dcb6-4111-b8d9-e0586dd13f3c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.industry_picker
+    - paragraphs.paragraphs_type.item_industry
+  module:
+    - entity_reference_revisions
+id: paragraph.industry_picker.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: industry_picker
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_industry: item_industry
+    negate: 0
+    target_bundles_drag_drop:
+      item_industry:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

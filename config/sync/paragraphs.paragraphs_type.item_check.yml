@@ -1,0 +1,10 @@
+uuid: a6d4308f-36a1-41d8-aac0-8ab508930719
+langcode: en
+status: true
+dependencies: {  }
+id: item_check
+label: 'Checked point'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,20 @@
+uuid: 96c68ea8-0a51-403b-bd58-f1fd9078c0a7
+langcode: en
+status: true
+dependencies:
+  module:
+    - impeccabyte_site
+  theme:
+    - impeccabyte
+id: impeccabyte_footer
+theme: impeccabyte
+region: footer
+weight: 0
+provider: null
+plugin: impeccabyte_footer
+settings:
+  id: impeccabyte_footer
+  label: 'Site footer'
+  label_display: '0'
+  provider: impeccabyte_site
+visibility: {  }

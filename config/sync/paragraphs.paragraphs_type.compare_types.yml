@@ -1,0 +1,10 @@
+uuid: c4b1f217-1ee5-4be4-96ad-1aff75132a21
+langcode: en
+status: true
+dependencies: {  }
+id: compare_types
+label: 'Compare company types'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

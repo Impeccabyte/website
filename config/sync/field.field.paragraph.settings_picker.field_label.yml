@@ -1,0 +1,19 @@
+uuid: f6bb0d5c-8d29-4348-9780-e2e4ddf3a666
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_label
+    - paragraphs.paragraphs_type.settings_picker
+id: paragraph.settings_picker.field_label
+field_name: field_label
+entity_type: paragraph
+bundle: settings_picker
+label: 'What the buttons choose, for screen readers'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

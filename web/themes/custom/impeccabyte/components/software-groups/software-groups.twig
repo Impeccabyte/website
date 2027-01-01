@@ -1,0 +1,30 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-software-groups">
+  <h2 class="big s-software-groups__heading">{{ heading }}</h2>
+  <div class="pn">
+    {% for item in items %}
+      <article class="p{{ loop.index0 % 4 }} {{ bg(item.background) }} s-software-groups__item">
+        <div class="s-software-groups__group">
+          <div class="s-software-groups__group-2">
+            <h3>{{ item.heading }}</h3>
+            {% if item.lead %}
+              <p class="lead s-software-groups__item-lead">{{ item.lead }}</p>
+            {% endif %}
+          </div>
+          <div class="s-software-groups__group-3">
+            {{ art(item.art, 's-software-groups__item-art') }}
+          </div>
+        </div>
+        <ul class="list">
+          {% for tool in item.items %}
+            <li{{ loop.parent.loop.index0 % 4 < 2 ? ' class="tl"' }}>
+              <span class="title-md s-software-groups__tool-heading">{{ tool.heading }}</span>
+              {% if tool.text %}
+                <span class="body s-software-groups__tool-text">{{ tool.text }}</span>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+      </article>
+    {% endfor %}
+  </div>
+</section>

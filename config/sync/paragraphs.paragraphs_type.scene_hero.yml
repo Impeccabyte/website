@@ -1,0 +1,10 @@
+uuid: 8594597d-a6a7-473b-8728-e4616f43691d
+langcode: en
+status: true
+dependencies: {  }
+id: scene_hero
+label: 'Hero: heading and drawing'
+icon_uuid: null
+icon_default: null
+description: 'Large centered headline above a wide drawing.'
+behavior_plugins: {  }

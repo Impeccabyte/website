@@ -1,0 +1,21 @@
+uuid: 28a79907-7342-4204-8664-c62c71c0c082
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background
+    - paragraphs.paragraphs_type.item_picture_card
+  module:
+    - options
+id: paragraph.item_picture_card.field_background
+field_name: field_background
+entity_type: paragraph
+bundle: item_picture_card
+label: 'Background color'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

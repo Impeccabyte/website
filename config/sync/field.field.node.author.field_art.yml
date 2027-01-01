@@ -1,0 +1,21 @@
+uuid: 5ea3e2ac-28a9-4b93-81f2-0b9eecd73b91
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_art
+    - node.type.author
+  module:
+    - options
+id: node.author.field_art
+field_name: field_art
+entity_type: node
+bundle: author
+label: 'Portrait, as a drawing'
+description: 'From "Guide details".'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

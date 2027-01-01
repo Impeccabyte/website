@@ -1,0 +1,21 @@
+uuid: aece570b-301e-4bf5-acca-f1f6406b2278
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_band_background
+    - node.type.service
+  module:
+    - options
+id: node.service.field_band_background
+field_name: field_band_background
+entity_type: node
+bundle: service
+label: 'Background color'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

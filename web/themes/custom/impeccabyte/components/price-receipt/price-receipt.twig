@@ -1,0 +1,39 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-price-receipt">
+  <div class="wrap s-price-receipt__inner">
+    <div class="s-price-receipt__group">
+      <h2 class="big s-price-receipt__heading">{{ heading }}</h2>
+      {% if lead %}
+        <p class="lead s-price-receipt__lead">{{ lead }}</p>
+      {% endif %}
+      {% if link %}
+        <a href="{{ link.url }}" class="ib-btn ib-btn--lg s-price-receipt__link">{{ link.title }}</a>
+      {% endif %}
+    </div>
+    <div class="prn s-price-receipt__prn" data-in>
+      <div class="slot"></div>
+      <div class="feed">
+        <div class="rec">
+          {% if receipt_heading %}
+            <p class="title-lg s-price-receipt__receipt-heading">{{ receipt_heading }}</p>
+          {% endif %}
+          {% if receipt_caption %}
+            <p class="body-sm s-price-receipt__receipt-caption">{{ receipt_caption }}</p>
+          {% endif %}
+          <dl class="s-price-receipt__list">
+            {% for item in items %}
+              <div class="body s-price-receipt__item">
+                <dt class="s-price-receipt__item-label">{{ item.label }}</dt>
+                {% if item.value %}
+                  <dd class="s-price-receipt__item-value">{{ item.value }}</dd>
+                {% endif %}
+              </div>
+            {% endfor %}
+          </dl>
+          {% if receipt_note %}
+            <p class="body-sm s-price-receipt__receipt-note">{{ receipt_note }}</p>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,21 @@
+uuid: a3b57d83-0a47-4192-a5b1-a15b413a0424
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_scene
+    - taxonomy.vocabulary.guide_topic
+  module:
+    - options
+id: taxonomy_term.guide_topic.field_scene
+field_name: field_scene
+entity_type: taxonomy_term
+bundle: guide_topic
+label: 'Large drawing on its page'
+description: 'Leave it empty to use the small one.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

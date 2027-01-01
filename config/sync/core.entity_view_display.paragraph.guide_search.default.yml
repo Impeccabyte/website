@@ -1,0 +1,17 @@
+uuid: cc85bb8d-4bd3-4305-8feb-73ca224628cd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.guide_search.field_anchor
+    - field.field.paragraph.guide_search.field_heading
+    - paragraphs.paragraphs_type.guide_search
+id: paragraph.guide_search.default
+targetEntityType: paragraph
+bundle: guide_search
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  search_api_excerpt: true

@@ -1,0 +1,10 @@
+uuid: 486be137-48de-4ae8-9bb6-8c8bd73d3ef7
+langcode: en
+status: true
+dependencies: {  }
+id: timing
+label: 'What changes the timing'
+icon_uuid: null
+icon_default: null
+description: 'The first card is tall and dark, the second shows a week.'
+behavior_plugins: {  }

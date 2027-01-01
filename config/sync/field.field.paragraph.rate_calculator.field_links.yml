@@ -1,0 +1,23 @@
+uuid: 8d4d6718-0254-4789-804d-30b8292de986
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_links
+    - paragraphs.paragraphs_type.rate_calculator
+  module:
+    - link
+id: paragraph.rate_calculator.field_links
+field_name: field_links
+entity_type: paragraph
+bundle: rate_calculator
+label: Buttons
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 17
+field_type: link

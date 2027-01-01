@@ -1,0 +1,19 @@
+uuid: 4ccdc8d7-f16e-4adf-b8c6-b37e7a731d21
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.timing.field_anchor
+    - field.field.paragraph.timing.field_heading
+    - field.field.paragraph.timing.field_items
+    - paragraphs.paragraphs_type.timing
+id: paragraph.timing.default
+targetEntityType: paragraph
+bundle: timing
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  search_api_excerpt: true

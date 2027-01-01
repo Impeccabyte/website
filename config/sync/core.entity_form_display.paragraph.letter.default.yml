@@ -1,0 +1,59 @@
+uuid: d2bb8892-d4e4-4a49-9821-aac65d8ba3f2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.letter.field_anchor
+    - field.field.paragraph.letter.field_caption
+    - field.field.paragraph.letter.field_heading
+    - field.field.paragraph.letter.field_lines
+    - field.field.paragraph.letter.field_value
+    - paragraphs.paragraphs_type.letter
+id: paragraph.letter.default
+targetEntityType: paragraph
+bundle: letter
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_caption:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_lines:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 1
+      placeholder: ''
+    third_party_settings: {  }
+  field_value:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

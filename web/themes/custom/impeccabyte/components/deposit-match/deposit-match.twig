@@ -1,0 +1,62 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-deposit-match">
+  <div class="s-deposit-match__group">
+    <h2 class="big s-deposit-match__heading">{{ heading }}</h2>
+    {% if lead %}
+      <p class="lead s-deposit-match__lead">{{ lead }}</p>
+    {% endif %}
+  </div>
+  <div class="mt s-deposit-match__mt">
+    <div class="prn s-deposit-match__prn" data-in>
+      <div class="slot"></div>
+      <div class="feed">
+        <div class="rec s-deposit-match__rec">
+          {% if receipt_heading %}
+            <h2 class="title-lg s-deposit-match__receipt-heading">{{ receipt_heading }}</h2>
+          {% endif %}
+          {% if receipt_caption %}
+            <p class="body-sm s-deposit-match__receipt-caption">{{ receipt_caption }}</p>
+          {% endif %}
+          {% for item in items %}
+            <div class="body s-deposit-match__item">
+              <span class="s-deposit-match__item-label">{{ item.label }}</span>
+              {% if item.value %}
+                <span class="s-deposit-match__item-value">{{ item.value }}</span>
+              {% endif %}
+            </div>
+          {% endfor %}
+          <div class="s-deposit-match__group-2">
+            <div class="body s-deposit-match__group-3">
+              {% if total_label %}
+                <span class="s-deposit-match__total-label">{{ total_label }}</span>
+              {% endif %}
+              {% if total_value %}
+                <span class="s-deposit-match__total-value">{{ total_value }}</span>
+              {% endif %}
+            </div>
+          </div>
+          {% if receipt_note %}
+            <p class="body-sm s-deposit-match__receipt-note">{{ receipt_note }}</p>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+    <div class="eq">
+      {{ art('equals', 's-deposit-match__art') }}
+      <span class="sr">{{ 'is the same amount as'|t }}</span>
+    </div>
+    <div class="card s-deposit-match__group-4">
+      <div class="s-deposit-match__group-5">
+        {{ art('bank', 's-deposit-match__art-2') }}
+        {% if bank_heading %}
+          <h2 class="title-lg s-deposit-match__bank-heading">{{ bank_heading }}</h2>
+        {% endif %}
+      </div>
+      {% if bank_price %}
+        <p class="s-deposit-match__bank-price">{{ bank_price }}</p>
+      {% endif %}
+      {% if bank_text %}
+        <p class="body s-deposit-match__bank-text">{{ bank_text }}</p>
+      {% endif %}
+    </div>
+  </div>
+</section>

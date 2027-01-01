@@ -1,0 +1,19 @@
+uuid: 5d0112e1-4c1e-4bcf-8112-c13f0e250ec7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lead
+    - paragraphs.paragraphs_type.year_hero
+id: paragraph.year_hero.field_lead
+field_name: field_lead
+entity_type: paragraph
+bundle: year_hero
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

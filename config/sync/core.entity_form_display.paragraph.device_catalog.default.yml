@@ -1,0 +1,91 @@
+uuid: 9abea119-38b9-4210-9153-8fb88ed388ab
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.device_catalog.field_anchor
+    - field.field.paragraph.device_catalog.field_back
+    - field.field.paragraph.device_catalog.field_heading
+    - field.field.paragraph.device_catalog.field_items
+    - field.field.paragraph.device_catalog.field_lead
+    - field.field.paragraph.device_catalog.field_note
+    - field.field.paragraph.device_catalog.field_suggestions_heading
+    - paragraphs.paragraphs_type.device_catalog
+  module:
+    - link
+    - paragraphs
+    - text
+id: paragraph.device_catalog.default
+targetEntityType: paragraph
+bundle: device_catalog
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_back:
+    type: link_default
+    weight: 0
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_items:
+    type: paragraphs
+    weight: 4
+    region: content
+    settings:
+      title: Item
+      title_plural: Items
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: button
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_lead:
+    type: string_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_note:
+    type: text_textarea
+    weight: 5
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_suggestions_heading:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

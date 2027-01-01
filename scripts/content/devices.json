@@ -1,0 +1,198 @@
+[
+  {
+    "title": "Clover Mini",
+    "brand": "Clover",
+    "type": "Full systems",
+    "text": "All-in-one counter system with an 8-inch screen",
+    "photo": "clover-mini.webp"
+  },
+  {
+    "title": "Clover Flex",
+    "brand": "Clover",
+    "type": "Handheld",
+    "text": "Handheld with a built-in printer",
+    "photo": "clover-flex.webp"
+  },
+  {
+    "title": "Clover Station Duo",
+    "brand": "Clover",
+    "type": "Full systems",
+    "text": "Two screens for a busy counter",
+    "photo": "clover-station-duo.webp"
+  },
+  {
+    "title": "Clover Station Solo",
+    "brand": "Clover",
+    "type": "Full systems",
+    "text": "Large screen and printer for full service",
+    "photo": "clover-station-solo.webp"
+  },
+  {
+    "title": "Clover Compact",
+    "brand": "Clover",
+    "type": "Counter",
+    "text": "Small terminal for a tight counter",
+    "photo": "clover-compact.webp"
+  },
+  {
+    "title": "Clover Go",
+    "brand": "Clover",
+    "type": "Phone readers",
+    "text": "Pocket reader that pairs with your phone",
+    "photo": "clover-go.webp"
+  },
+  {
+    "title": "Clover Flex Pocket",
+    "brand": "Clover",
+    "type": "Handheld",
+    "text": "Lighter handheld, no printer",
+    "photo": "clover-flex-pocket.webp"
+  },
+  {
+    "title": "Clover Kiosk",
+    "brand": "Clover",
+    "type": "Kiosks",
+    "text": "24-inch screen where customers order",
+    "photo": "clover-kiosk.webp"
+  },
+  {
+    "title": "Clover Kitchen Display, 14-inch",
+    "brand": "Clover",
+    "type": "Kitchen screens",
+    "text": "Kitchen screen for a counter or wall",
+    "photo": "clover-kitchen-display-14-inch.webp"
+  },
+  {
+    "title": "Clover Kitchen Display, 24-inch",
+    "brand": "Clover",
+    "type": "Kitchen screens",
+    "text": "Large overhead kitchen screen",
+    "photo": "clover-kitchen-display-24-inch.webp"
+  },
+  {
+    "title": "Dejavoo Z8",
+    "brand": "Dejavoo",
+    "type": "Counter",
+    "text": "Budget Wi-Fi terminal",
+    "photo": "dejavoo-z8.webp"
+  },
+  {
+    "title": "Dejavoo QD4",
+    "brand": "Dejavoo",
+    "type": "Counter",
+    "text": "Android terminal with a large touchscreen",
+    "photo": "dejavoo-qd4.webp"
+  },
+  {
+    "title": "Dejavoo QD2",
+    "brand": "Dejavoo",
+    "type": "Handheld",
+    "text": "Wireless handheld for tables",
+    "photo": "dejavoo-qd2.webp"
+  },
+  {
+    "title": "Dejavoo QD3",
+    "brand": "Dejavoo",
+    "type": "Handheld",
+    "text": "Compact Android handheld",
+    "photo": "dejavoo-qd3.webp"
+  },
+  {
+    "title": "Dejavoo P1",
+    "brand": "Dejavoo",
+    "type": "Counter",
+    "text": "Simple, fast countertop terminal",
+    "photo": "dejavoo-p1.webp"
+  },
+  {
+    "title": "Dejavoo P3",
+    "brand": "Dejavoo",
+    "type": "Handheld",
+    "text": "Rugged wireless handheld",
+    "photo": "dejavoo-p3.webp"
+  },
+  {
+    "title": "Dejavoo P5",
+    "brand": "Dejavoo",
+    "type": "Handheld",
+    "text": "Compact wireless handheld",
+    "photo": "dejavoo-p5.webp"
+  },
+  {
+    "title": "Dejavoo P8",
+    "brand": "Dejavoo",
+    "type": "Handheld",
+    "text": "Lightweight touchscreen handheld",
+    "photo": "dejavoo-p8.webp"
+  },
+  {
+    "title": "Dejavoo P18",
+    "brand": "Dejavoo",
+    "type": "Counter",
+    "text": "Tablet that lifts off its base",
+    "photo": "dejavoo-p18.webp"
+  },
+  {
+    "title": "PAX A920 Pro",
+    "brand": "PAX",
+    "type": "Handheld",
+    "text": "Handheld for tables and delivery",
+    "photo": "pax-a920-pro.webp"
+  },
+  {
+    "title": "PAX A80",
+    "brand": "PAX",
+    "type": "Counter",
+    "text": "Works alone or with your register",
+    "photo": "pax-a80.webp"
+  },
+  {
+    "title": "PAX A35",
+    "brand": "PAX",
+    "type": "Counter",
+    "text": "Customer-facing PIN pad",
+    "photo": "pax-a35.webp"
+  },
+  {
+    "title": "Valor VP550",
+    "brand": "Valor",
+    "type": "Handheld",
+    "text": "Android handheld",
+    "photo": "valor-vp550.webp"
+  },
+  {
+    "title": "Valor VP100",
+    "brand": "Valor",
+    "type": "Counter",
+    "text": "Everyday countertop terminal",
+    "photo": "valor-vp100.webp"
+  },
+  {
+    "title": "Valor VP800",
+    "brand": "Valor",
+    "type": "Counter",
+    "text": "Two screens, works as a simple register",
+    "photo": "valor-vp800.webp"
+  },
+  {
+    "title": "Valor VL550",
+    "brand": "Valor",
+    "type": "Handheld",
+    "text": "Handheld that also takes fleet cards",
+    "photo": "valor-vl550.webp"
+  },
+  {
+    "title": "SwipeSimple B350",
+    "brand": "SwipeSimple",
+    "type": "Phone readers",
+    "text": "Lowest-cost reader for phones and tablets",
+    "photo": "swipesimple-b350.webp"
+  },
+  {
+    "title": "Fiserv FD150",
+    "brand": "Fiserv",
+    "type": "Counter",
+    "text": "Countertop that suits hotels and fuel",
+    "photo": "fiserv-fd150.webp"
+  }
+]

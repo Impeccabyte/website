@@ -1,0 +1,50 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-service-receipt">
+  <div class="wrap s-service-receipt__inner">
+    <div class="rece">
+      <div class="prn s-service-receipt__prn" data-in>
+        <div class="slot"></div>
+        <div class="feed">
+          <div class="rec s-service-receipt__rec">
+            {% if receipt_heading %}
+              <h2 class="title-lg s-service-receipt__receipt-heading">{{ receipt_heading }}</h2>
+            {% endif %}
+            {% if title %}
+              <p class="body-sm s-service-receipt__title">{{ title }}</p>
+            {% endif %}
+            {% for line in includes %}
+              <div class="body s-service-receipt__group">{{ line }}</div>
+            {% endfor %}
+            <div class="s-service-receipt__group-2">
+              {% for item in totals %}
+                <div class="body s-service-receipt__total">
+                  <span class="s-service-receipt__total-label">{{ item.label }}</span>
+                  {% if item.value %}
+                    <span class="s-service-receipt__total-value">{{ item.value }}</span>
+                  {% endif %}
+                </div>
+              {% endfor %}
+            </div>
+            {% if receipt_note %}
+              <p class="body-sm s-service-receipt__receipt-note">{{ receipt_note }}</p>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+      <div class="s-service-receipt__group-3">
+        {% if needs_heading %}
+          <h2 class="big s-service-receipt__needs-heading">{{ needs_heading }}</h2>
+        {% endif %}
+        <ul class="list need">
+          {% for item in needs %}
+            <li class="body s-service-receipt__need">
+              {{ art(item.art) }}
+              {% if item.text %}
+                <span>{{ item.text }}</span>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

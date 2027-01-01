@@ -1,0 +1,10 @@
+uuid: d071f5c5-b601-467a-8598-364914233d2e
+langcode: en
+status: true
+dependencies: {  }
+id: prevent
+label: 'Four tips around a drawing'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

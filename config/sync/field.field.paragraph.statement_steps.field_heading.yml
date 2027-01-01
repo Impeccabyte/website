@@ -1,0 +1,19 @@
+uuid: 037989f1-a592-4f10-9b1e-7d8124b006bc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.statement_steps
+id: paragraph.statement_steps.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: statement_steps
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

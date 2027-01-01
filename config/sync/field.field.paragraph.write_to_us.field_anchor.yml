@@ -1,0 +1,19 @@
+uuid: 57dbf270-f72d-4c93-a46a-c211c30bfc05
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_anchor
+    - paragraphs.paragraphs_type.write_to_us
+id: paragraph.write_to_us.field_anchor
+field_name: field_anchor
+entity_type: paragraph
+bundle: write_to_us
+label: 'Link name'
+description: 'Lets a link jump to this section. With the name "compare" the link ends in #compare. Leave it empty if you do not need it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

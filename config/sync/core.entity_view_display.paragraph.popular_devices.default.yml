@@ -1,0 +1,23 @@
+uuid: 1e2cb606-611d-4091-89c3-ca80d21223c7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.popular_devices.field_anchor
+    - field.field.paragraph.popular_devices.field_devices
+    - field.field.paragraph.popular_devices.field_heading
+    - field.field.paragraph.popular_devices.field_link
+    - field.field.paragraph.popular_devices.field_note
+    - paragraphs.paragraphs_type.popular_devices
+id: paragraph.popular_devices.default
+targetEntityType: paragraph
+bundle: popular_devices
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_devices: true
+  field_heading: true
+  field_link: true
+  field_note: true
+  search_api_excerpt: true

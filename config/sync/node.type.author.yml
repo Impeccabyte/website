@@ -1,0 +1,17 @@
+uuid: 575f2efc-2f6f-4026-be07-6810b2f0d2e0
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: 'main:'
+name: 'Guide author'
+type: author
+description: 'Someone who writes or checks guides. They do not need an account on the website.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

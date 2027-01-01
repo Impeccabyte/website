@@ -1,0 +1,160 @@
+@layer section {
+  .s-deposit-match {
+    .sr {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    .mt {
+      display: grid;
+      grid-template-columns: minmax(0,460px) 72px minmax(0,1fr);
+      gap: clamp(20px,3vw,48px);
+      align-items: center;
+    }
+    .eq {
+      width: 72px;
+      height: 72px;
+      display: grid;
+      place-items: center;
+      border-radius: 20px;
+      background: var(--brand);
+      color: var(--white);
+    }
+    @media (max-width: 900px) {
+      .mt {
+        grid-template-columns: minmax(0,1fr);
+        justify-items: center;
+      }
+      .mt>*:not(.eq) {
+        width: 100%;
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-deposit-match {
+    padding-block: clamp(72px, 8vw, 128px);
+    display: flex;
+    flex-direction: column;
+    gap: clamp(40px, 5vw, 72px);
+    .s-deposit-match__group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      text-align: center;
+    }
+    .s-deposit-match__heading {
+      font-size: clamp(38px, 5.4vw, 84px);
+      max-width: 12em;
+    }
+    .s-deposit-match__lead {
+      margin: 0;
+      max-width: 46ch;
+    }
+    .s-deposit-match__mt {
+      padding: clamp(28px, 5vw, 72px) clamp(20px, 5vw, 72px);
+      border-radius: 36px;
+      background: #DCEAF0;
+    }
+    .s-deposit-match__prn {
+      transform: none;
+    }
+    .s-deposit-match__rec {
+      width: 100%;
+    }
+    .s-deposit-match__receipt-heading {
+      margin: 0;
+      text-align: center;
+      color: var(--text-strong);
+    }
+    .s-deposit-match__receipt-caption {
+      margin: 4px 0 24px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+    .s-deposit-match__item {
+      padding: 12px 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      border-top: 2px dashed var(--ink-200);
+    }
+    .s-deposit-match__item-label {
+      font-weight: 400;
+      color: var(--text-strong);
+    }
+    .s-deposit-match__item-value {
+      flex: 0 0 auto;
+      text-align: right;
+      font-weight: 400;
+      color: var(--text-strong);
+    }
+    .s-deposit-match__group-2 {
+      margin-top: 12px;
+      padding: 18px 0;
+      border-top: 3px solid var(--ink-900);
+    }
+    .s-deposit-match__group-3 {
+      padding: 12px 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      border-top: 0;
+    }
+    .s-deposit-match__total-label {
+      font-weight: 500;
+      color: var(--text-strong);
+    }
+    .s-deposit-match__total-value {
+      flex: 0 0 auto;
+      text-align: right;
+      font-weight: 500;
+      color: var(--text-strong);
+    }
+    .s-deposit-match__receipt-note {
+      margin: 0;
+      padding-top: 16px;
+      text-align: center;
+      border-top: 2px dashed var(--ink-200);
+      color: var(--ink-600);
+    }
+    .s-deposit-match__art {
+      display: block;
+      width: 40px;
+      height: 40px;
+    }
+    .s-deposit-match__group-4 {
+      padding: clamp(24px, 3vw, 44px);
+    }
+    .s-deposit-match__group-5 {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .s-deposit-match__art-2 {
+      display: block;
+      width: 72px;
+      flex: 0 0 auto;
+    }
+    .s-deposit-match__bank-heading {
+      margin: 0;
+      color: var(--text-strong);
+    }
+    .s-deposit-match__bank-price {
+      margin: 32px 0 6px;
+      font-size: clamp(44px, 5.6vw, 84px);
+      line-height: 1;
+      letter-spacing: -.045em;
+      color: var(--text-strong);
+    }
+    .s-deposit-match__bank-text {
+      margin: 0;
+      color: var(--ink-700);
+    }
+  }
+}

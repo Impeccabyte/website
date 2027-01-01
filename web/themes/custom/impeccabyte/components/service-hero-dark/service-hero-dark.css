@@ -1,0 +1,77 @@
+@layer section {
+  .s-service-hero-dark {
+    &.hero2 .art {
+      min-height: clamp(300px,40vw,620px);
+    }
+  }
+}
+
+@layer detail {
+  .s-service-hero-dark {
+    background: var(--ink-900);
+    overflow: hidden;
+    .s-service-hero-dark__inner {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+      gap: 0 clamp(32px, 5vw, 88px);
+      align-items: end;
+    }
+    .s-service-hero-dark__group {
+      align-self: center;
+      padding-block: clamp(28px, 4vw, 64px);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 26px;
+    }
+    .s-service-hero-dark__back {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--white);
+    }
+    .s-service-hero-dark__iconback {
+      width: 16px;
+      height: 16px;
+      flex: 0 0 auto;
+    }
+    .s-service-hero-dark__heading {
+      font-size: clamp(44px, 5.6vw, 88px);
+      color: var(--white);
+    }
+    .s-service-hero-dark__lead {
+      margin: 0;
+      max-width: 40ch;
+      color: #D9E0E4;
+    }
+    .s-service-hero-dark__text {
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: flex-start;
+      gap: 4px 12px;
+    }
+    .s-service-hero-dark__price {
+      font-size: 44px;
+      line-height: 1;
+      letter-spacing: -.03em;
+      color: var(--white);
+    }
+    .s-service-hero-dark__price-note {
+      color: #D9E0E4;
+    }
+    .s-service-hero-dark__link {
+      text-decoration: none;
+      color: var(--on-brand);
+    }
+    .s-service-hero-dark__art {
+      align-self: end;
+    }
+    .s-service-hero-dark__art-2 {
+      height: clamp(300px, 40vw, 620px);
+      overflow: visible;
+    }
+  }
+}

@@ -1,0 +1,30 @@
+uuid: b1ad2ece-b407-401e-8be6-40f6ab263c8a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.device.field_brand
+    - field.field.node.device.field_photo
+    - field.field.node.device.field_text
+    - field.field.node.device.field_type
+    - field.field.node.device.field_weight
+    - node.type.device
+  module:
+    - user
+id: node.device.default
+targetEntityType: node
+bundle: device
+mode: default
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_brand: true
+  field_photo: true
+  field_text: true
+  field_type: true
+  field_weight: true
+  search_api_excerpt: true

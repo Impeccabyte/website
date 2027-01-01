@@ -1,0 +1,5 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Three large cards"
+description: "One large card and two small ones, each with a drawing and a link."
+group: Sections
+status: stable

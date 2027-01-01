@@ -1,0 +1,42 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-checkerboard">
+  <div class="chk" data-in>
+    <div class="hd s-checkerboard__hd">
+      {{ art('checklist', 'todo') }}
+      <h2 class="big s-checkerboard__heading">{{ heading }}</h2>
+    </div>
+    {% for item in items %}
+      <a class="sq s{{ loop.index }} s-checkerboard__item" href="{{ item.link.url }}" style="--i: {{ loop.index0 }}">
+        <span class="s-checkerboard__text">
+          {{ art(item.art, 's-checkerboard__item-art') }}
+          {{ art('icon-corner', 's-checkerboard__art') }}
+        </span>
+        <span>
+          <h3>{{ item.heading }}</h3>
+          {% if item.text %}
+            <p class="body-sm">{{ item.text }}</p>
+          {% endif %}
+        </span>
+      </a>
+    {% endfor %}
+    <div class="chk-art s-checkerboard__chk-art" aria-hidden="true">
+      {{ art('tile-sign') }}
+    </div>
+    <div class="chk-art s-checkerboard__chk-art-2" aria-hidden="true">
+      {{ art('tile') }}
+    </div>
+    <div class="chk-art s-checkerboard__chk-art-3" aria-hidden="true">
+      {{ art('tile-2') }}
+    </div>
+    <div class="ft s-checkerboard__ft">
+      {% if text_heading %}
+        <p class="title-lg s-checkerboard__text-heading">{{ text_heading }}</p>
+      {% endif %}
+      {% if text %}
+        <p class="body s-checkerboard__text-2">{{ text }}</p>
+      {% endif %}
+      {% if caption %}
+        <p class="caption s-checkerboard__caption">{{ caption }}</p>
+      {% endif %}
+    </div>
+  </div>
+</section>

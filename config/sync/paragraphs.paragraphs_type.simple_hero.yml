@@ -1,0 +1,10 @@
+uuid: 3476e3e3-0367-4f5b-ac5f-530051b62cbf
+langcode: en
+status: true
+dependencies: {  }
+id: simple_hero
+label: 'Hero: new shop'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

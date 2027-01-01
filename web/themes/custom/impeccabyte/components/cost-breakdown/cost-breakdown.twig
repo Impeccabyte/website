@@ -1,0 +1,49 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-cost-breakdown">
+  <div class="wrap cst s-cost-breakdown__cst">
+    <div>
+      <h2 class="big s-cost-breakdown__heading">{{ heading }}</h2>
+      {% for item in items %}
+        <div class="s-cost-breakdown__item">
+          <p class="title-md s-cost-breakdown__item-label">{{ item.label }}</p>
+          {% if item.price %}
+            <p class="s-cost-breakdown__item-price">{{ item.price }}</p>
+          {% endif %}
+        </div>
+      {% endfor %}
+      {% if text %}
+        <p class="body s-cost-breakdown__text">{{ text }}</p>
+      {% endif %}
+    </div>
+    <div class="pan">
+      {% if table_heading %}
+        <h3 class="title-lg s-cost-breakdown__table-heading">{{ table_heading }}</h3>
+      {% endif %}
+      <table class="spl">
+        <thead>
+          <tr>
+            <td></td>
+            {% for line in columns %}
+              <th scope="col" class="body-sm">{{ line }}</th>
+            {% endfor %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for item in table %}
+            <tr>
+              <th scope="row" class="{{ loop.last ? 'title-md' : 'body' }} s-cost-breakdown__table-heading-2">{{ item.heading }}{% if item.caption %}<span class="body-sm s-cost-breakdown__table-caption">{{ item.caption }}</span>{% endif %}</th>
+              {% if item.value %}
+                <td class="{{ loop.last ? 'title-md' : 'body' }}">{{ item.value }}</td>
+              {% endif %}
+              {% if item.value_2 %}
+                <td class="{{ loop.last ? 'title-md' : 'body' }}">{{ item.value_2 }}</td>
+              {% endif %}
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% for line in lines %}
+        <p class="body-sm s-cost-breakdown__text-2">{{ line }}</p>
+      {% endfor %}
+    </div>
+  </div>
+</section>

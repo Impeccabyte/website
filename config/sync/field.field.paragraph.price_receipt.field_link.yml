@@ -1,0 +1,23 @@
+uuid: 3ab2e8e3-5439-4bc0-b0d1-8e1da2e96454
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_link
+    - paragraphs.paragraphs_type.price_receipt
+  module:
+    - link
+id: paragraph.price_receipt.field_link
+field_name: field_link
+entity_type: paragraph
+bundle: price_receipt
+label: Button
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 17
+field_type: link

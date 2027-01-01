@@ -1,0 +1,17 @@
+uuid: 1af3d65f-c512-4030-b3c9-937110ca131b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_step.field_label
+    - field.field.paragraph.item_step.field_text
+    - paragraphs.paragraphs_type.item_step
+id: paragraph.item_step.default
+targetEntityType: paragraph
+bundle: item_step
+mode: default
+content: {  }
+hidden:
+  field_label: true
+  field_text: true
+  search_api_excerpt: true

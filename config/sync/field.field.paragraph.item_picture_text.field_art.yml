@@ -1,0 +1,21 @@
+uuid: f7d1ce95-f9af-486f-8a3e-30437d7380a6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.item_picture_text
+  module:
+    - options
+id: paragraph.item_picture_text.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: item_picture_text
+label: Drawing
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

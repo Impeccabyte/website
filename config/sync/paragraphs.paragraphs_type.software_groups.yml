@@ -1,0 +1,10 @@
+uuid: dd7d8a5c-8f9f-4a83-a4c4-0737babee2d8
+langcode: en
+status: true
+dependencies: {  }
+id: software_groups
+label: 'Software, by kind'
+icon_uuid: null
+icon_default: null
+description: 'Four groups. The layout alternates.'
+behavior_plugins: {  }

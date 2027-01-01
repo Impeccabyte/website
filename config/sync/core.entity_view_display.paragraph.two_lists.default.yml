@@ -1,0 +1,17 @@
+uuid: f207e529-eba7-4c42-bb1b-88d655b3f63b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.two_lists.field_anchor
+    - field.field.paragraph.two_lists.field_items
+    - paragraphs.paragraphs_type.two_lists
+id: paragraph.two_lists.default
+targetEntityType: paragraph
+bundle: two_lists
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_items: true
+  search_api_excerpt: true

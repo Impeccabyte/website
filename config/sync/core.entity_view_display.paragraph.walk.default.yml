@@ -1,0 +1,19 @@
+uuid: 6fccf45a-fcbb-4534-94a7-72c7b130097e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.walk.field_anchor
+    - field.field.paragraph.walk.field_heading
+    - field.field.paragraph.walk.field_items
+    - paragraphs.paragraphs_type.walk
+id: paragraph.walk.default
+targetEntityType: paragraph
+bundle: walk
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  search_api_excerpt: true

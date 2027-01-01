@@ -1,0 +1,10 @@
+uuid: bc06489b-ba8b-4fe8-b09d-7ffd3ac463a8
+langcode: en
+status: true
+dependencies: {  }
+id: item_series_guide
+label: 'Guide in a series'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

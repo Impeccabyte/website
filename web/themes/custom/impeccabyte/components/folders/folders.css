@@ -1,0 +1,105 @@
+@layer section {
+  .s-folders {
+    .fl li {
+      position: relative;
+      padding-top: 46px;
+    }
+    .fl li+li {
+      margin-top: -46px;
+    }
+    .fl .tb {
+      position: absolute;
+      top: 0;
+      left: calc(var(--n)*21%);
+      min-width: 30%;
+      box-sizing: border-box;
+      height: 48px;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      border-radius: 14px 14px 0 0;
+      background: var(--c);
+    }
+    .fl .bdy {
+      box-sizing: border-box;
+      padding: clamp(24px,3vw,44px);
+      padding-bottom: clamp(68px,6vw,92px);
+      display: grid;
+      grid-template-columns: minmax(0,1fr) minmax(0,1.2fr);
+      gap: 12px 48px;
+      align-items: baseline;
+      border-radius: 16px;
+      background: var(--c);
+    }
+    .fl li:first-child .bdy {
+      border-top-left-radius: 0;
+    }
+    @media (max-width: 760px) {
+      .fl li:last-child .bdy {
+        padding-bottom: 32px;
+      }
+      .fl .tb {
+        left: calc(var(--n)*9%);
+        min-width: 46%;
+        padding: 0 18px;
+      }
+      .fl .bdy {
+        grid-template-columns: minmax(0,1fr);
+      }
+    }
+    [data-live] & .fl:not([data-seen]) li {
+      transform: translateY(30px);
+    }
+    [data-live] & .fl li {
+      transition: transform .6s cubic-bezier(.2,.8,.2,1) calc(var(--n)*.08s);
+    }
+  }
+}
+
+@layer detail {
+  .s-folders {
+    background: #EBEFF1;
+    .s-folders__inner {
+      padding-block: clamp(72px, 8vw, 128px);
+      display: flex;
+      flex-direction: column;
+      gap: clamp(36px, 4vw, 64px);
+    }
+    .s-folders__heading {
+      font-size: clamp(40px, 7vw, 108px);
+      text-align: right;
+    }
+    .s-folders__item:nth-child(1) {
+      --n: 0;
+    }
+    .s-folders__item:nth-child(2) {
+      --n: 1;
+    }
+    .s-folders__item:nth-child(3) {
+      --n: 2;
+    }
+    .s-folders__item:nth-child(4) {
+      --n: 3;
+    }
+    .s-folders__item-label {
+      color: #101A20;
+    }
+    .on-dark .s-folders__item-label,
+    .on-dark .s-folders__item-heading,
+    .on-dark .s-folders__item-text {
+      color: #fff;
+    }
+    .s-folders__item-heading {
+      margin: 0;
+      font-size: clamp(26px, 3vw, 44px);
+      font-weight: 400;
+      line-height: 1.05;
+      letter-spacing: -.03em;
+      color: #101A20;
+    }
+    .s-folders__item-text {
+      margin: 0;
+      color: #101A20;
+    }
+  }
+}

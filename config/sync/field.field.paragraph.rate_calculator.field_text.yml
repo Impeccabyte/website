@@ -1,0 +1,19 @@
+uuid: 33aa3c44-c80a-4977-9af9-3349fd4b4314
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_text
+    - paragraphs.paragraphs_type.rate_calculator
+id: paragraph.rate_calculator.field_text
+field_name: field_text
+entity_type: paragraph
+bundle: rate_calculator
+label: Text
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

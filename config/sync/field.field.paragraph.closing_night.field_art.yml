@@ -1,0 +1,21 @@
+uuid: 0f7dc0ef-cec5-4055-bb62-1a6d78feab4c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.closing_night
+  module:
+    - options
+id: paragraph.closing_night.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: closing_night
+label: Drawing
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

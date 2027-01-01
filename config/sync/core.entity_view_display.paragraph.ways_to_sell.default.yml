@@ -1,0 +1,19 @@
+uuid: 1171a834-2bc7-4f4c-8829-1369740dd823
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.ways_to_sell.field_anchor
+    - field.field.paragraph.ways_to_sell.field_heading
+    - field.field.paragraph.ways_to_sell.field_items
+    - paragraphs.paragraphs_type.ways_to_sell
+id: paragraph.ways_to_sell.default
+targetEntityType: paragraph
+bundle: ways_to_sell
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  search_api_excerpt: true

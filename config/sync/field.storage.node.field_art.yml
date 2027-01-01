@@ -1,0 +1,21 @@
+uuid: 21c27e94-e51c-497e-94a9-22086633c136
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_art
+field_name: field_art
+entity_type: node
+type: list_string
+settings:
+  allowed_values: {  }
+  allowed_values_function: impeccabyte_site_art_options
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

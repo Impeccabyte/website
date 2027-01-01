@@ -1,0 +1,922 @@
+# The page sections and the items inside them.
+#
+# scripts/setup/structure.php turns every entry into a paragraph type. The name
+# of a section is also the name of its component in the theme, with dashes in
+# place of underscores. To add a section, add it here, add the component and run
+# the script again. It never changes a field that already exists.
+
+items:
+  amount:
+    label: 'Line with an amount'
+    fields:
+      label: { type: string, label: 'Label', required: true }
+      value: { type: string, label: 'Amount' }
+  charge:
+    label: 'Charge on a day'
+    fields:
+      background: { type: background, label: 'Background color', required: true }
+      heading: { type: string, label: 'Heading', required: true }
+      day: { type: integer, label: 'Day', required: true }
+      amount: { type: string, label: 'Amount', required: true }
+      text: { type: string_long, label: 'Text' }
+  check:
+    label: 'Checked point'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      text: { type: string_long, label: 'Text' }
+      confirmed: { type: boolean, label: 'Confirmed' }
+  color_point:
+    label: 'Color card'
+    fields:
+      background: { type: background, label: 'Background color', required: true }
+      heading: { type: string, label: 'Heading', required: true }
+      text: { type: string_long, label: 'Text' }
+  column:
+    label: 'Comparison column'
+    fields:
+      art: { type: art, label: 'Drawing' }
+      heading: { type: string, label: 'Heading', required: true }
+      lines: { type: lines, label: 'Lines', required: true }
+  cost:
+    label: 'Cost'
+    fields:
+      label: { type: string, label: 'Label', required: true }
+      price: { type: string, label: 'Price' }
+  device_card:
+    label: 'Card with a footnote'
+    fields:
+      background: { type: background, label: 'Background color', required: true }
+      art: { type: art, label: 'Drawing' }
+      heading: { type: string, label: 'Heading', required: true }
+      text: { type: string_long, label: 'Text' }
+      caption: { type: string_long, label: 'Small text' }
+  door:
+    label: 'Door'
+    fields:
+      background: { type: background, label: 'Background color', required: true }
+      art: { type: art, label: 'Drawing' }
+      heading: { type: string, label: 'Heading', required: true }
+      link: { type: linkurl, label: 'Link' }
+      text: { type: string_long, label: 'Text' }
+  due_date:
+    label: 'Due date'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      month: { type: integer, label: 'Month', required: true }
+      day: { type: integer, label: 'Day', required: true }
+      text: { type: string_long, label: 'Text' }
+  fee_row:
+    label: 'Price row'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      price: { type: string, label: 'Price' }
+      monthly: { type: string, label: 'Monthly price' }
+  folder:
+    label: 'Folder'
+    fields:
+      background: { type: background, label: 'Background color', required: true }
+      label: { type: string, label: 'Label', required: true }
+      heading: { type: string, label: 'Heading', required: true }
+      text: { type: string_long, label: 'Text' }
+  guide_group:
+    label: 'Group of guides'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      guides: { type: nodes, label: 'Guides', target: guide, required: true }
+  home_choice:
+    label: 'Choice'
+    fields:
+      label: { type: string, label: 'Label', required: true }
+      field_label: { type: string, label: 'Label of the list to pick from', required: true }
+      text: { type: string_long, label: 'Text' }
+      lines: { type: lines, label: 'Lines', required: true }
+      button: { type: string, label: 'Button text', required: true }
+  industry:
+    label: 'Industry'
+    fields:
+      background: { type: background, label: 'Background color', required: true }
+      label: { type: string, label: 'Label', required: true }
+      anchor: { type: string, label: 'Anchor' }
+      heading: { type: string, label: 'Heading', required: true }
+      text: { type: string_long, label: 'Text' }
+  link_card:
+    label: 'Color card with a link'
+    fields:
+      background: { type: background, label: 'Background color', required: true }
+      link: { type: link, label: 'Link', required: true }
+  list:
+    label: 'Heading with a list'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lines: { type: lines, label: 'Lines', required: true }
+  offer:
+    label: 'Card that links to a service'
+    fields:
+      background: { type: background, label: 'Background color', required: true }
+      art: { type: art, label: 'Drawing', help: 'From "Guide details".' }
+      heading: { type: string, label: 'Heading', required: true }
+      link: { type: linkurl, label: 'Link', required: true }
+  paper:
+    label: 'Paper'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      status: { type: string, label: 'Status' }
+      text: { type: string_long, label: 'Text' }
+  picture_card:
+    label: 'Card with a drawing'
+    fields:
+      background: { type: background, label: 'Background color', required: true }
+      art: { type: art, label: 'Drawing' }
+      heading: { type: string, label: 'Heading', required: true }
+      text: { type: string_long, label: 'Text' }
+  picture_link:
+    label: 'Link with a drawing'
+    fields:
+      art: { type: art, label: 'Drawing' }
+      heading: { type: string, label: 'Heading', required: true }
+      link: { type: linkurl, label: 'Link' }
+      text: { type: string_long, label: 'Text' }
+  picture_point:
+    label: 'Point with a drawing'
+    fields:
+      art: { type: art, label: 'Drawing' }
+      heading: { type: string, label: 'Heading', required: true }
+      text: { type: string_long, label: 'Text' }
+  picture_text:
+    label: 'Drawing with text'
+    fields:
+      art: { type: art, label: 'Drawing' }
+      text: { type: string_long, label: 'Text' }
+  place:
+    label: 'Place'
+    fields:
+      label: { type: string, label: 'Label', required: true }
+      heading: { type: string, label: 'Heading', required: true }
+      text: { type: string_long, label: 'Text' }
+  point:
+    label: 'Point'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      text: { type: string_long, label: 'Text' }
+  price_side:
+    label: 'Side of the price tag'
+    fields:
+      background: { type: background, label: 'Background color', required: true }
+      heading: { type: string, label: 'Heading', required: true }
+      price: { type: string, label: 'Price' }
+      text: { type: string_long, label: 'Text' }
+      button: { type: string, label: 'Button text', required: true }
+  program:
+    label: 'Pricing program'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      price_label: { type: string, label: 'Words before the price' }
+      price: { type: string, label: 'Price' }
+      monthly_label: { type: string, label: 'Words before the monthly price' }
+      monthly: { type: string, label: 'Monthly price' }
+      text: { type: string_long, label: 'Text' }
+  series_guide:
+    label: 'Guide in a series'
+    fields:
+      label: { type: string, label: 'Short name', help: 'For example: Get a tax ID', required: true }
+      guide: { type: node, label: 'Guide', target: guide, required: true }
+  setting_choice:
+    label: 'Choice of settings'
+    fields:
+      label: { type: string, label: 'Label', required: true }
+      lines: { type: lines, label: 'Lines', required: true }
+  source:
+    label: 'Source'
+    fields:
+      link: { type: link, label: 'Page', required: true }
+      label: { type: string, label: 'Who published it', help: 'For example: Texas Comptroller' }
+  split_row:
+    label: 'Row with two amounts'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      value: { type: string, label: 'Amount' }
+      value_2: { type: string, label: 'Second amount' }
+      caption: { type: string_long, label: 'Small text' }
+  step:
+    label: 'Step'
+    fields:
+      label: { type: string, label: 'Label', required: true }
+      text: { type: string_long, label: 'Text' }
+  stop:
+    label: 'Stop'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      price: { type: string, label: 'Price' }
+      text: { type: string_long, label: 'Text' }
+      confirmed: { type: boolean, label: 'Confirmed' }
+  suggestion:
+    label: 'Suggestion'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      device_type: { type: term, label: 'Type of device' }
+      text: { type: string_long, label: 'Text' }
+  tool_group:
+    label: 'Group of tools'
+    fields:
+      background: { type: background, label: 'Background color', required: true }
+      art: { type: art, label: 'Drawing' }
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      items: { type: items, label: 'Items', item: point, required: true }
+  tool_kind:
+    label: 'Kind of tool'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      status: { type: string, label: 'Status' }
+      text: { type: string_long, label: 'Text' }
+      confirmed: { type: boolean, label: 'Confirmed' }
+  trade:
+    label: 'Trade'
+    fields:
+      background: { type: background, label: 'Background color', required: true }
+      label: { type: string, label: 'Label', required: true }
+      art: { type: art, label: 'Drawing' }
+      heading: { type: string, label: 'Heading', required: true }
+      lines: { type: lines, label: 'Lines', required: true }
+  type_column:
+    label: 'Company type'
+    fields:
+      art: { type: art, label: 'Drawing' }
+      heading: { type: string, label: 'Heading', required: true }
+      link: { type: link, label: 'Link' }
+      lines: { type: lines, label: 'Lines', required: true }
+  visit:
+    label: 'Visit plan'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      price: { type: string, label: 'Price' }
+      text: { type: string_long, label: 'Text' }
+      caption: { type: string_long, label: 'Small text' }
+  way:
+    label: 'Large card'
+    fields:
+      background: { type: background, label: 'Background color', required: true }
+      art: { type: art, label: 'Drawing' }
+      heading: { type: string, label: 'Heading', required: true }
+      link: { type: link, label: 'Link' }
+      price: { type: string, label: 'Price' }
+      price_note: { type: string, label: 'Words after the price' }
+      text: { type: string_long, label: 'Text' }
+
+# The pieces that make up the text of a guide. They have their own list, so
+# they do not show up among the sections of a page.
+parts:
+  text:
+    label: 'Text'
+    fields:
+      note: { type: html, label: 'Text', help: 'Every "Heading 2" shows up under "On this page". Tables are fine too.', format: guide, required: true }
+  tip:
+    label: 'Tip'
+    fields:
+      art: { type: art, label: 'Drawing', help: 'Leave it empty for the light bulb.' }
+      heading: { type: string, label: 'Heading', required: true }
+      note: { type: html, label: 'Text', format: guide, required: true }
+  checklist:
+    label: 'Checklist'
+    help: 'Visitors can tick the boxes. Nothing is saved.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lines: { type: lines, label: 'Lines', required: true }
+  picture:
+    label: 'Picture'
+    fields:
+      photo: { type: photo, label: 'Photo' }
+      art: { type: art, label: 'Or a drawing', help: 'From "Guide covers".' }
+      background: { type: background, label: 'Color behind the drawing' }
+      caption: { type: string_long, label: 'Caption' }
+  offer:
+    label: 'Our service'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      text: { type: string_long, label: 'Text', help: 'Write [price] where the price belongs. It comes from the service, so it is always current.', required: true }
+      service: { type: node, label: 'Service', target: service, required: true }
+      button: { type: string, label: 'Button text', required: true }
+      art: { type: art, label: 'Drawing', help: 'From "Guide details".' }
+
+sections:
+  account_flow:
+    label: 'How money moves'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      flow: { type: items, label: 'Steps', item: picture_point, required: true }
+      items: { type: items, label: 'Items', item: list, required: true }
+  billing_calendar:
+    label: 'Billing calendar'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      caption: { type: string_long, label: 'Small text' }
+      items: { type: items, label: 'Items', item: charge, required: true }
+  checked_list:
+    label: 'Checklist and three notes'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      label: { type: string, label: 'Label', required: true }
+      checks: { type: items, label: 'Checklist', item: check, required: true }
+      items: { type: items, label: 'Items', item: point, required: true }
+  checkerboard:
+    label: 'Checkerboard of services'
+    help: 'Works best with four.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: picture_link, required: true }
+      text_heading: { type: string, label: 'Text: heading' }
+      text: { type: string_long, label: 'Text' }
+      caption: { type: string_long, label: 'Small text' }
+  closing_art:
+    label: 'Closing: text and drawing'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      links: { type: links, label: 'Buttons' }
+      art: { type: art, label: 'Drawing' }
+  closing_night:
+    label: 'Closing: street at night'
+    help: 'A last call to action above a street at night.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      links: { type: links, label: 'Buttons' }
+      art: { type: art, label: 'Drawing' }
+  closing_plain:
+    label: 'Closing: plain color'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      links: { type: links, label: 'Buttons' }
+      background: { type: background, label: 'Background color', required: true }
+  closing_row:
+    label: 'Closing: one row'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      links: { type: links, label: 'Buttons' }
+  closing_scene:
+    label: 'Closing: wide drawing'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      links: { type: links, label: 'Buttons' }
+      art: { type: art, label: 'Drawing' }
+      background: { type: background, label: 'Background color', required: true }
+  compare:
+    label: 'Comparison table'
+    help: 'A table on wide screens and cards on phones.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      rows: { type: strings, label: 'Row names', required: true }
+      items: { type: items, label: 'Items', item: column, required: true }
+      note: { type: html, label: 'Note' }
+  compare_types:
+    label: 'Compare company types'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      rows: { type: strings, label: 'Row names', required: true }
+      items: { type: items, label: 'Items', item: type_column, required: true }
+      caption: { type: string_long, label: 'Small text' }
+  connect_hero:
+    label: 'Hero: plug in a tool'
+    help: 'The four cables in the drawing go with the first four tools.'
+    fields:
+      back: { type: link, label: 'Link back' }
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      link: { type: link, label: 'Button' }
+      label: { type: string, label: 'What the buttons choose, for screen readers', required: true }
+      items: { type: items, label: 'Items', item: tool_kind, required: true }
+  cost_breakdown:
+    label: 'Costs with an example'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: cost, required: true }
+      text: { type: string_long, label: 'Text' }
+      table_heading: { type: string, label: 'Table: heading', required: true }
+      columns: { type: strings, label: 'Column names', required: true }
+      table: { type: items, label: 'Table: rows', item: split_row, required: true }
+      lines: { type: lines, label: 'Lines', required: true }
+  deposit_match:
+    label: 'Report next to bank'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      receipt_heading: { type: string, label: 'Receipt: heading', required: true }
+      receipt_caption: { type: string, label: 'Receipt: small text' }
+      items: { type: items, label: 'Items', item: amount, required: true }
+      total_label: { type: string, label: 'Receipt: total, label' }
+      total_value: { type: string, label: 'Receipt: total, amount' }
+      receipt_note: { type: string_long, label: 'Receipt: note' }
+      bank_heading: { type: string, label: 'Bank card: heading', required: true }
+      bank_price: { type: string, label: 'Bank card: amount', required: true }
+      bank_text: { type: string_long, label: 'Bank card: text' }
+  deposits_hero:
+    label: 'Hero: four panels'
+    help: 'Works best with four.'
+    fields:
+      back: { type: link, label: 'Link back' }
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      link: { type: link, label: 'Button' }
+      items: { type: items, label: 'Items', item: picture_point, required: true }
+  device_catalog:
+    label: 'Hero: equipment catalog'
+    help: 'Lists every published device, with filters by type and brand.'
+    fields:
+      back: { type: link, label: 'Link back' }
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      suggestions_heading: { type: string, label: 'Suggestions: heading' }
+      items: { type: items, label: 'Items', item: suggestion, required: true }
+      note: { type: html, label: 'Note' }
+  differences:
+    label: 'Four large statements'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: point, required: true }
+  dispute_path:
+    label: 'Steps along a road'
+    help: 'Works best with three.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      items: { type: items, label: 'Items', item: picture_point, required: true }
+  doors:
+    label: 'Doors to other pages'
+    help: 'A row of arched cards. Works best with five.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: door, required: true }
+  every_setup:
+    label: 'Four drawings on a counter'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: picture_text, required: true }
+  faq:
+    label: 'Questions and answers'
+    help: 'Pick questions from the question library. The “Have another?” line is set under Site wording.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      questions: { type: nodes, label: 'Questions', target: question, required: true }
+  fee_receipt:
+    label: 'Receipt with a note'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      receipt_heading: { type: string, label: 'Receipt: heading', required: true }
+      receipt_caption: { type: string, label: 'Receipt: small text' }
+      items: { type: items, label: 'Items', item: amount, required: true }
+      total_label: { type: string, label: 'Receipt: total, label' }
+      total_value: { type: string, label: 'Receipt: total, amount' }
+      receipt_note: { type: string_long, label: 'Receipt: note' }
+      note: { type: html, label: 'Note' }
+  fee_table:
+    label: 'Price table'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      columns: { type: strings, label: 'Column names', required: true }
+      items: { type: items, label: 'Items', item: fee_row, required: true }
+      note: { type: html, label: 'Note' }
+      details: { type: html, label: 'Second note' }
+  folders:
+    label: 'Steps as folders'
+    help: 'Works best with four.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: folder, required: true }
+  fork:
+    label: 'One question, three answers'
+    help: 'Works best with exactly three answers.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      items: { type: items, label: 'Items', item: color_point, required: true }
+  four_ways:
+    label: 'Four cards with drawings'
+    help: 'Works best with four.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: picture_card, required: true }
+  glossary:
+    label: 'Words worth knowing'
+    help: 'Lists every word under Structure, Taxonomy, Words worth knowing.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+  guide_latest:
+    label: 'Guides: newest, with a topic filter'
+    help: 'Fills itself with the newest guides.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+  guide_picks:
+    label: 'Guides: a few you pick'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      guides: { type: nodes, label: 'Guides', help: 'Three look best.', target: guide, required: true }
+  guide_search:
+    label: 'Guides: search page'
+    help: 'The search field, the filters and the results. They fill themselves.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+  guide_series:
+    label: 'Guides: a series, step by step'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      series: { type: node, label: 'Series', target: series, required: true }
+  guide_signup:
+    label: 'Email sign-up'
+    help: 'The words and the HubSpot form are under Content, Site wording.'
+    fields: { }
+  guide_topics:
+    label: 'Guides: folders for the topics'
+    help: 'Shows every guide topic in its own order.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+  guides_hero:
+    label: 'Guides: newsstand at the top'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      art: { type: art, label: 'Drawing', help: 'From "Message scenes".' }
+      guides: { type: nodes, label: 'Guides on the stand', help: 'Five fill the stand. The first one is the large one.', target: guide, required: true }
+  habits:
+    label: 'Color cards'
+    help: 'Two rows of colored cards.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      items: { type: items, label: 'Items', item: color_point, required: true }
+  home_hero:
+    label: 'Hero: the street'
+    help: 'The drawing and the form change with the two buttons.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      items: { type: items, label: 'Items', item: home_choice, required: true }
+      link: { type: linkurl, label: 'Where the button goes', required: true }
+      notes: { type: items, label: 'Notes in the drawing', item: check, required: true }
+  how_it_works:
+    label: 'Steps on a shelf'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: picture_point, required: true }
+  index_list:
+    label: 'List in columns'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: point, required: true }
+  industry_picker:
+    label: 'Hero: industry picker'
+    help: 'The drawing has one scene for each of the ten industries, in this order.'
+    fields:
+      back: { type: link, label: 'Link back' }
+      heading: { type: string, label: 'Heading', required: true }
+      label: { type: string, label: 'What the buttons choose, for screen readers', required: true }
+      lead_in: { type: string, label: 'Words after the label' }
+      link: { type: link, label: 'Button' }
+      items: { type: items, label: 'Items', item: industry, required: true }
+  keep_gateway:
+    label: 'Keep what you have'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      link: { type: link, label: 'Button' }
+      items: { type: items, label: 'Items', item: point, required: true }
+  legal_page:
+    label: 'Legal page'
+    help: 'Shows a policy from GetTerms. Until its code is set, it shows the text below.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      links: { type: links, label: 'Tabs' }
+      policy: { type: choice, label: 'Policy from GetTerms', storage: { allowed_values: { privacy: 'Privacy policy', terms: 'Terms of service', cookies: 'Cookie policy' } } }
+      note: { type: html, label: 'Text until the policy is connected' }
+  letter:
+    label: 'Letter'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lines: { type: lines, label: 'Paragraphs', required: true }
+      value: { type: string, label: 'Last line' }
+      caption: { type: string_long, label: 'Small text' }
+  markup_parts:
+    label: 'Three parts of a price'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      caption: { type: string_long, label: 'Small text' }
+      items: { type: items, label: 'Items', item: color_point, required: true }
+  message_hero:
+    label: 'Short message with a scene'
+    help: 'For pages such as "Page not found" and "Thank you".'
+    fields:
+      background: { type: background, label: 'Background color', required: true }
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Text' }
+      search: { type: boolean, label: 'Show a search field' }
+      links: { type: links, label: 'Buttons' }
+      label: { type: string, label: 'Small line under the buttons' }
+      art: { type: art, label: 'Drawing', help: 'From "Message scenes".' }
+  next_links:
+    label: 'A few places to go next'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Links', item: link_card, required: true }
+      note: { type: html, label: 'Text below' }
+  notes_scene:
+    label: 'Three notes above a drawing'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: point, required: true }
+      art: { type: art, label: 'Drawing' }
+  numbered_band:
+    label: 'Large headline with numbered steps'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: point, required: true }
+  numbered_steps:
+    label: 'Numbered steps'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: point, required: true }
+  online_hero:
+    label: 'Hero: a phone checkout'
+    help: 'Three steps, each with its own phone screen.'
+    fields:
+      back: { type: link, label: 'Link back' }
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      links: { type: links, label: 'Buttons' }
+      items: { type: items, label: 'Items', item: point, required: true }
+      caption: { type: string_long, label: 'Small text' }
+  paper_pile:
+    label: 'Pile of papers'
+    help: 'Works best with six.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      heading_done: { type: string, label: 'Heading, once tidy', required: true }
+      items: { type: items, label: 'Items', item: paper, required: true }
+      button: { type: string, label: 'Button text', required: true }
+      button_done: { type: string, label: 'Button text, once tidy', required: true }
+      caption: { type: string_long, label: 'Small text' }
+  person_hero:
+    label: 'Hero: pick a place'
+    help: 'The drawing changes with the button you choose.'
+    fields:
+      back: { type: link, label: 'Link back' }
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      links: { type: links, label: 'Buttons' }
+      label: { type: string, label: 'What the buttons choose, for screen readers', required: true }
+      items: { type: items, label: 'Items', item: place, required: true }
+  pointer:
+    label: 'Large link card'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      link: { type: link, label: 'Button' }
+      art: { type: art, label: 'Drawing' }
+  popular_devices:
+    label: 'Devices on a shelf'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      link: { type: link, label: 'Button' }
+      devices: { type: nodes, label: 'Devices', target: device, required: true }
+      note: { type: html, label: 'Note' }
+  prevent:
+    label: 'Four tips around a drawing'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: point, required: true }
+      caption: { type: string_long, label: 'Small text' }
+  price_receipt:
+    label: 'Large statement with a receipt'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      link: { type: link, label: 'Button' }
+      receipt_heading: { type: string, label: 'Receipt: heading', required: true }
+      receipt_caption: { type: string, label: 'Receipt: small text' }
+      items: { type: items, label: 'Items', item: amount, required: true }
+      receipt_note: { type: string_long, label: 'Receipt: note' }
+  price_tiles:
+    label: 'Services as price tiles'
+    help: 'Names and prices come from each service.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      services: { type: nodes, label: 'Services', target: service, required: true }
+  rate_calculator:
+    label: 'Hero: rate calculator'
+    help: 'The estimate uses the numbers under Structure › Taxonomy › Rates and fees.'
+    fields:
+      back: { type: link, label: 'Link back' }
+      heading: { type: string, label: 'Heading', required: true }
+      volume_label: { type: string, label: 'First slider: label', required: true }
+      ticket_label: { type: string, label: 'Second slider: label', required: true }
+      results_heading: { type: string, label: 'Results: heading', required: true }
+      items: { type: items, label: 'Items', item: point, required: true }
+      text: { type: string_long, label: 'Text' }
+      links: { type: links, label: 'Buttons' }
+  rate_rows:
+    label: 'Pricing programs'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      link: { type: link, label: 'Button' }
+      items: { type: items, label: 'Items', item: program, required: true }
+      note: { type: html, label: 'Note' }
+  readers:
+    label: 'Four cards with a footnote'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      items: { type: items, label: 'Items', item: device_card, required: true }
+      note: { type: html, label: 'Note' }
+  road_trip:
+    label: 'Road trip'
+    help: 'The drawing has five towns, in this order.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      label: { type: string, label: 'What the buttons choose, for screen readers', required: true }
+      items: { type: items, label: 'Items', item: stop, required: true }
+      note: { type: html, label: 'Note' }
+  sale_hero:
+    label: 'Hero: a sale'
+    help: 'Animated drawing of a card sale with three numbered steps below it.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      links: { type: links, label: 'Buttons' }
+      items: { type: items, label: 'Items', item: point, required: true }
+  scene_hero:
+    label: 'Hero: heading and drawing'
+    help: 'Large centered headline above a wide drawing.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      art: { type: art, label: 'Drawing' }
+      background: { type: background, label: 'Background color', required: true }
+  service_cards:
+    label: 'Services as large cards'
+    help: 'Names and prices come from each service.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      services: { type: nodes, label: 'Services', target: service, required: true }
+  service_list_art:
+    label: 'Services beside a drawing'
+    help: 'Names and prices come from each service.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      services: { type: nodes, label: 'Services', target: service, required: true }
+      art: { type: art, label: 'Drawing' }
+  service_rows:
+    label: 'Services in rows'
+    help: 'Names and prices come from each service.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      services: { type: nodes, label: 'Services', target: service, required: true }
+  service_scenes:
+    label: 'Services with wide drawings'
+    help: 'Names and prices come from each service. Give each service a wide drawing first.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      services: { type: nodes, label: 'Services', target: service, required: true }
+  settings_picker:
+    label: 'Settings picker'
+    help: 'Each choice turns some of the settings on.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      label: { type: string, label: 'What the buttons choose, for screen readers', required: true }
+      items: { type: items, label: 'Items', item: setting_choice, required: true }
+      settings: { type: items, label: 'Settings', item: point, required: true }
+      caption: { type: string_long, label: 'Small text' }
+  simple_hero:
+    label: 'Hero: new shop'
+    fields:
+      back: { type: link, label: 'Link back' }
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      links: { type: links, label: 'Buttons' }
+      art: { type: art, label: 'Drawing' }
+  site_search:
+    label: 'Search the whole site'
+    help: 'The search field, the filters and the results. They fill themselves.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+  small_print:
+    label: 'Small print'
+    fields:
+      note: { type: html, label: 'Note' }
+  software_groups:
+    label: 'Software, by kind'
+    help: 'Four groups. The layout alternates.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: tool_group, required: true }
+  specialty_hero:
+    label: 'Hero: a folder'
+    fields:
+      back: { type: link, label: 'Link back' }
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      text: { type: string_long, label: 'Text' }
+      link: { type: link, label: 'Button' }
+      art: { type: art, label: 'Drawing' }
+  statement:
+    label: 'Closing: send a statement'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      links: { type: links, label: 'Buttons' }
+      caption: { type: string_long, label: 'Small text' }
+  statement_steps:
+    label: 'Closing: numbered cards'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: point, required: true }
+      links: { type: links, label: 'Buttons' }
+  steps_hero:
+    label: 'Hero: build a shop in steps'
+    help: 'The drawing has five stages, one for each step.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      links: { type: links, label: 'Buttons' }
+      items: { type: items, label: 'Items', item: step, required: true }
+  text:
+    label: 'Text'
+    help: 'Plain text with headings, lists and links.'
+    fields:
+      heading: { type: string, label: 'Heading' }
+      note: { type: html, label: 'Text', required: true }
+  timing:
+    label: 'What changes the timing'
+    help: 'The first card is tall and dark, the second shows a week.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: list, required: true }
+  trades:
+    label: 'Trades'
+    help: 'Works best with five. The buildings in the street drawing point here in the same order.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: trade, required: true }
+  two_lists:
+    label: 'Two lists'
+    fields:
+      items: { type: items, label: 'Items', item: list, required: true }
+  two_prices:
+    label: 'Price tag with two sides'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      items: { type: items, label: 'Items', item: price_side, required: true }
+      points: { type: items, label: 'Points below', item: point, required: true }
+  visit_line:
+    label: 'On-site help, on a line'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      text: { type: string_long, label: 'Text' }
+      items: { type: items, label: 'Items', item: visit, required: true }
+  visit_zones:
+    label: 'On-site help, with cards'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      items: { type: items, label: 'Items', item: visit, required: true }
+      art: { type: art, label: 'Drawing' }
+  walk:
+    label: 'Dog walk steps'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: point, required: true }
+  ways_to_sell:
+    label: 'Three large cards'
+    help: 'One large card and two small ones, each with a drawing and a link.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      items: { type: items, label: 'Items', item: way, required: true }
+  write_to_us:
+    label: 'Write to us'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      link: { type: link, label: 'Button' }
+      note: { type: html, label: 'Note' }
+      art: { type: art, label: 'Drawing' }
+  year_hero:
+    label: 'Hero: a year of dates'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      lead: { type: string_long, label: 'Introduction' }
+      links: { type: links, label: 'Buttons' }
+      label: { type: string, label: 'What the buttons choose, for screen readers', required: true }
+      year: { type: string, label: 'Year', required: true }
+      start_month: { type: integer, label: 'Month shown first', required: true }
+      empty_text: { type: string_long, label: 'Text for a month with nothing due', required: true }
+      caption: { type: string_long, label: 'Small text' }
+      items: { type: items, label: 'Items', item: due_date, required: true }

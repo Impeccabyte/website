@@ -1,0 +1,23 @@
+uuid: 77dec0d8-bfcc-49cb-ab43-5da51c7cda29
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_links
+    - paragraphs.paragraphs_type.message_hero
+  module:
+    - link
+id: paragraph.message_hero.field_links
+field_name: field_links
+entity_type: paragraph
+bundle: message_hero
+label: Buttons
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 17
+field_type: link

@@ -1,0 +1,59 @@
+uuid: 54221e3c-f75c-4d42-8fbe-e5a26032fe4b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.part_offer.field_art
+    - field.field.paragraph.part_offer.field_button
+    - field.field.paragraph.part_offer.field_heading
+    - field.field.paragraph.part_offer.field_service
+    - field.field.paragraph.part_offer.field_text
+    - paragraphs.paragraphs_type.part_offer
+id: paragraph.part_offer.default
+targetEntityType: paragraph
+bundle: part_offer
+mode: default
+content:
+  field_art:
+    type: options_select
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_button:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_service:
+    type: entity_reference_autocomplete
+    weight: 2
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 20
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_text:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

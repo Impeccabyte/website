@@ -1,0 +1,27 @@
+uuid: 705faf52-6f0c-4579-ac84-7e02f755aeaa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_guide
+    - node.type.guide
+    - paragraphs.paragraphs_type.item_series_guide
+id: paragraph.item_series_guide.field_guide
+field_name: field_guide
+entity_type: paragraph
+bundle: item_series_guide
+label: Guide
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      guide: guide
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

@@ -1,0 +1,104 @@
+@layer section {
+  .s-visit-line {
+    .mile {
+      display: grid;
+      grid-template-columns: repeat(3,minmax(0,1fr));
+    }
+    .mile li {
+      position: relative;
+      padding: 52px clamp(20px,3vw,48px) 0 0;
+    }
+    .mile li:before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 10px;
+      height: 10px;
+      background: var(--ink-900);
+    }
+    .mile li:first-child:before {
+      border-radius: 5px 0 0 5px;
+    }
+    .mile li:last-child:before {
+      border-radius: 0 5px 5px 0;
+    }
+    .mile li:after {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 30px;
+      height: 30px;
+      box-sizing: border-box;
+      border: 6px solid var(--white);
+      border-radius: 8px;
+      background: var(--brand);
+    }
+    @media (max-width: 900px) {
+      .mile {
+        grid-template-columns: minmax(0,1fr);
+      }
+      .mile li {
+        padding: 0 0 40px 52px;
+      }
+      .mile li:last-child {
+        padding-bottom: 0;
+      }
+      .mile li:before {
+        left: 10px;
+        right: auto;
+        top: 0;
+        bottom: 0;
+        width: 10px;
+        height: auto;
+        border-radius: 0!important;
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-visit-line {
+    background: #DCEAF0;
+    .s-visit-line__inner {
+      padding-block: clamp(64px, 6vw, 96px);
+      display: flex;
+      flex-direction: column;
+      gap: 44px;
+    }
+    .s-visit-line__group {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+      gap: 20px 64px;
+      align-items: end;
+    }
+    .s-visit-line__heading {
+      font-size: clamp(38px, 5vw, 76px);
+    }
+    .s-visit-line__text {
+      margin: 0;
+      color: var(--ink-900);
+      max-width: 56ch;
+    }
+    .s-visit-line__item-heading {
+      margin: 0;
+      color: var(--ink-900);
+    }
+    .s-visit-line__item-price {
+      margin: 10px 0;
+      font-size: clamp(30px, 3vw, 44px);
+      line-height: 1.05;
+      letter-spacing: -.035em;
+      color: var(--ink-900);
+    }
+    .s-visit-line__item-text {
+      margin: 0;
+      color: var(--ink-700);
+    }
+    .s-visit-line__item-caption {
+      margin: 8px 0 0;
+      color: var(--ink-700);
+    }
+  }
+}

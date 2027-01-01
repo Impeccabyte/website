@@ -1,0 +1,19 @@
+uuid: c9c92002-dc81-4362-9ab0-4c4b4c86df91
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.folders
+id: paragraph.folders.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: folders
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

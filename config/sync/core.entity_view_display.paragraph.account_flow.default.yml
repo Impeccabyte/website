@@ -1,0 +1,23 @@
+uuid: 1a8824d7-cd4b-4ff9-a04f-065188e30ab7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.account_flow.field_anchor
+    - field.field.paragraph.account_flow.field_flow
+    - field.field.paragraph.account_flow.field_heading
+    - field.field.paragraph.account_flow.field_items
+    - field.field.paragraph.account_flow.field_lead
+    - paragraphs.paragraphs_type.account_flow
+id: paragraph.account_flow.default
+targetEntityType: paragraph
+bundle: account_flow
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_flow: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  search_api_excerpt: true

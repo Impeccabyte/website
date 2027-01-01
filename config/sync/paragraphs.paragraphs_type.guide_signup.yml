@@ -1,0 +1,10 @@
+uuid: 41a43b86-30fa-4d76-8c24-9c3e8dad3d72
+langcode: en
+status: true
+dependencies: {  }
+id: guide_signup
+label: 'Email sign-up'
+icon_uuid: null
+icon_default: null
+description: 'The words and the HubSpot form are under Content, Site wording.'
+behavior_plugins: {  }

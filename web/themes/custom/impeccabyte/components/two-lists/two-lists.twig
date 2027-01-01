@@ -1,0 +1,14 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-two-lists">
+  <div class="are">
+    {% for item in items %}
+      <div>
+        <h2 class="big s-two-lists__item-heading">{{ item.heading }}</h2>
+        <ul class="list">
+          {% for line in item.lines %}
+            <li class="body s-two-lists__item">{{ line }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% endfor %}
+  </div>
+</section>

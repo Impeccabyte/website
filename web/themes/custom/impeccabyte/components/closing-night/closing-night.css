@@ -1,0 +1,44 @@
+@layer detail {
+  .s-closing-night {
+    .s-closing-night__inner {
+      position: relative;
+      padding-block: clamp(64px, 7vw, 112px) clamp(40px, 4vw, 64px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+      text-align: center;
+    }
+    .s-closing-night__heading {
+      font-size: clamp(40px, 5.6vw, 84px);
+      max-width: 12em;
+      color: var(--white);
+    }
+    .s-closing-night__group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .s-closing-night__link {
+      text-decoration: none;
+      color: var(--on-brand);
+    }
+    .s-closing-night__link:nth-child(n + 2) {
+      text-decoration: none;
+      border-color: var(--white);
+      color: var(--white);
+    }
+    &.is-large .s-closing-night__inner {
+      padding-block: clamp(72px, 9vw, 136px) clamp(48px, 5vw, 80px);
+      gap: 36px;
+    }
+    &.is-large .street {
+      height: clamp(242px, 21.67vw, 503px);
+    }
+    &.is-large .s-closing-night__heading {
+      font-size: clamp(46px, 7vw, 108px);
+      max-width: 10em;
+    }
+  }
+}

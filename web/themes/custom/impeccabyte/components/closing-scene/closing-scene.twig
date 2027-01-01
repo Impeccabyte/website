@@ -1,0 +1,14 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="{{ bg(background) }} s-closing-scene">
+  <div class="wrap s-closing-scene__inner">
+    <h2 class="big s-closing-scene__heading">{{ heading }}</h2>
+    {% if lead %}
+      <p class="lead s-closing-scene__lead">{{ lead }}</p>
+    {% endif %}
+    <div class="s-closing-scene__group">
+      {% for link in links %}
+        <a href="{{ link.url }}" class="ib-btn ib-btn--lg {{ loop.first ? 'ib-btn--primary' : '' }} s-closing-scene__link">{{ link.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+  {{ art(art, 'scene s-closing-scene__art') }}
+</section>

@@ -1,0 +1,19 @@
+uuid: 4787fc71-3d69-45b0-b927-a2f850fbb01c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_heading
+    - node.type.service
+id: node.service.field_heading
+field_name: field_heading
+entity_type: node
+bundle: service
+label: Headline
+description: 'The large words at the top, such as "Form an LLC".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

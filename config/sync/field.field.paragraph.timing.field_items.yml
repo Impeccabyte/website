@@ -1,0 +1,31 @@
+uuid: 5055da3c-d4aa-4e9b-9c0f-d7b9fcf439a1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.item_list
+    - paragraphs.paragraphs_type.timing
+  module:
+    - entity_reference_revisions
+id: paragraph.timing.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: timing
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_list: item_list
+    negate: 0
+    target_bundles_drag_drop:
+      item_list:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

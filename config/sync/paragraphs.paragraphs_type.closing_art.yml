@@ -1,0 +1,10 @@
+uuid: 474d0e46-1bd9-4739-b3bc-870f79a19029
+langcode: en
+status: true
+dependencies: {  }
+id: closing_art
+label: 'Closing: text and drawing'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

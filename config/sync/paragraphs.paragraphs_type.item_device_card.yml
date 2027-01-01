@@ -1,0 +1,10 @@
+uuid: 909be19f-eebf-4512-98e1-4b80ec515cf2
+langcode: en
+status: true
+dependencies: {  }
+id: item_device_card
+label: 'Card with a footnote'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

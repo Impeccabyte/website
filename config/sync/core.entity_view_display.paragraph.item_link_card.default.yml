@@ -1,0 +1,17 @@
+uuid: 8315e0fc-c5da-49a3-b957-ec53f0a8bc99
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_link_card.field_background
+    - field.field.paragraph.item_link_card.field_link
+    - paragraphs.paragraphs_type.item_link_card
+id: paragraph.item_link_card.default
+targetEntityType: paragraph
+bundle: item_link_card
+mode: default
+content: {  }
+hidden:
+  field_background: true
+  field_link: true
+  search_api_excerpt: true

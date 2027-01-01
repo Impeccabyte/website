@@ -1,0 +1,27 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-visit-zones">
+  <div class="wrap s-visit-zones__inner">
+    <h2 class="big s-visit-zones__heading">{{ heading }}</h2>
+    {% if lead %}
+      <p class="lead s-visit-zones__lead">{{ lead }}</p>
+    {% endif %}
+  </div>
+  {{ art(art, 'scene s-visit-zones__art') }}
+  <div class="s-visit-zones__group">
+    <div class="wrap zones s-visit-zones__zones">
+      {% for item in items %}
+        <div class="card s-visit-zones__item">
+          <h3 class="title-md s-visit-zones__item-heading">{{ item.heading }}</h3>
+          {% if item.price %}
+            <p class="s-visit-zones__item-price">{{ item.price }}</p>
+          {% endif %}
+          {% if item.text %}
+            <p class="body s-visit-zones__item-text">{{ item.text }}</p>
+          {% endif %}
+          {% if item.caption %}
+            <p class="body-sm s-visit-zones__item-caption">{{ item.caption }}</p>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

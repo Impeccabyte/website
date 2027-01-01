@@ -1,0 +1,23 @@
+uuid: 42300fbe-92bd-423a-bb68-1a76922fe6c0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.billing_calendar.field_anchor
+    - field.field.paragraph.billing_calendar.field_caption
+    - field.field.paragraph.billing_calendar.field_heading
+    - field.field.paragraph.billing_calendar.field_items
+    - field.field.paragraph.billing_calendar.field_lead
+    - paragraphs.paragraphs_type.billing_calendar
+id: paragraph.billing_calendar.default
+targetEntityType: paragraph
+bundle: billing_calendar
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_caption: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  search_api_excerpt: true

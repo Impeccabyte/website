@@ -1,0 +1,186 @@
+<?php
+
+/**
+ * @file
+ * Hands content to the components.
+ */
+
+declare(strict_types=1);
+
+use Drupal\Core\Cache\CacheableMetadata;
+use Drupal\impeccabyte_site\Guides;
+use Drupal\impeccabyte_site\Presenter;
+use Drupal\node\NodeInterface;
+use Drupal\taxonomy\TermInterface;
+use Drupal\user\UserInterface;
+
+/**
+ * Implements hook_page_attachments_alter().
+ *
+ * The favicon itself is set under Appearance, Settings. This adds the icon for
+ * a phone's home screen, and the cookie banner. Its first script has to run
+ * before any other script on the page, so it cannot be a library.
+ */
+function impeccabyte_page_attachments_alter(array &$attachments): void {
+  $path = \Drupal::service('extension.list.theme')->getPath('impeccabyte');
+  $attachments['#attached']['html_head_link'][][] = [
+    'rel' => 'apple-touch-icon',
+    'href' => \Drupal::service('file_url_generator')->generateString("$path/apple-touch-icon.png"),
+  ];
+
+  $wording = \Drupal::config('impeccabyte_site.wording');
+  CacheableMetadata::createFromRenderArray($attachments)->addCacheableDependency($wording)->applyTo($attachments);
+  if ($id = $wording->get('cookie_banner')) {
+    $url = fn (string $part) => "https://gettermscmp.com/cookie-consent/$part/$id/en-us?auto=true";
+    $tags = [
+      'preload' => ['link', ['rel' => 'preload', 'href' => $url('blocker'), 'as' => 'script']],
+      'blocker' => ['script', ['src' => $url('blocker')]],
+      'widget' => ['script', ['src' => $url('widget'), 'async' => TRUE]],
+    ];
+    $weight = -990;
+    foreach ($tags as $name => [$tag, $attributes]) {
+      $attachments['#attached']['html_head'][] = [
+        ['#type' => 'html_tag', '#tag' => $tag, '#attributes' => $attributes, '#weight' => $weight++],
+        "impeccabyte_cookies_$name",
+      ];
+    }
+  }
+}
+
+/**
+ * Implements hook_preprocess_page().
+ */
+function impeccabyte_preprocess_page(array &$variables): void {
+  $node = $variables['node'] ?? NULL;
+  $route = \Drupal::routeMatch();
+  // A preview has its node under another name.
+  $node = $node instanceof NodeInterface ? $node : $route->getParameter('node_preview');
+  $term = $route->getRouteName() === 'entity.taxonomy_term.canonical' ? $route->getParameter('taxonomy_term') : NULL;
+  $variables['is_sections'] = ($node instanceof NodeInterface
+    && in_array($node->bundle(), ['page', 'service', 'guide', 'author'], TRUE)
+    && in_array($route->getRouteName(), ['entity.node.canonical', 'entity.node.preview', 'entity.node.revision', 'entity.node.latest_version'], TRUE))
+    || ($term instanceof TermInterface && $term->bundle() === 'guide_topic');
+  // Account pages bring their own heading and messages.
+  $user = $route->getParameter('user');
+  $accounts = ['user.login', 'user.pass', 'user.reset.form', 'user.logout.confirm', 'impeccabyte_site.password_sent', 'impeccabyte_site.password_saved', 'impeccabyte_site.password_save'];
+  $variables['is_account'] = in_array($route->getRouteName(), $accounts, TRUE)
+    || ($route->getRouteName() === 'entity.user.edit_form' && $user instanceof UserInterface && (int) $user->id() === (int) \Drupal::currentUser()->id());
+  if ($variables['is_account']) {
+    unset($variables['page']['header']['impeccabyte_messages']);
+  }
+  $variables['is_sections'] = $variables['is_sections'] || $variables['is_account'];
+  // A page that does not open with a hero still needs its title.
+  if ($variables['is_sections'] && $node instanceof NodeInterface && $node->bundle() === 'page') {
+    $first = $node->get('field_sections')->entity?->bundle() ?? '';
+    $heroes = ['device_catalog', 'rate_calculator', 'industry_picker', 'guide_search', 'site_search', 'legal_page'];
+    $variables['plain_title'] = str_ends_with($first, '_hero') || in_array($first, $heroes, TRUE) ? '' : $node->label();
+  }
+}
+
+/**
+ * Implements hook_preprocess_paragraph().
+ */
+function impeccabyte_preprocess_paragraph(array &$variables): void {
+  $paragraph = $variables['paragraph'];
+  $cache = CacheableMetadata::createFromRenderArray($variables);
+  $variables['data'] = \Drupal::service(Presenter::class)->section($paragraph, $cache);
+  $variables['component'] = 'impeccabyte:' . str_replace('_', '-', $paragraph->bundle());
+  $cache->applyTo($variables);
+}
+
+/**
+ * Implements hook_preprocess_node().
+ */
+function impeccabyte_preprocess_node(array &$variables): void {
+  $node = $variables['node'];
+  // The search index skips lists of other pages, so a page is only found for
+  // its own words.
+  if ($variables['view_mode'] === 'search_index' && $node->bundle() === 'page') {
+    $lists = ['guides_hero', 'guide_latest', 'guide_picks', 'guide_search', 'guide_series', 'guide_signup', 'guide_topics', 'site_search', 'next_links'];
+    foreach ($node->get('field_sections') as $delta => $item) {
+      if (in_array($item->entity?->bundle(), $lists, TRUE)) {
+        unset($variables['content']['field_sections'][$delta]);
+      }
+    }
+  }
+  if (!in_array($variables['view_mode'], ['full', 'search_index'], TRUE) || !in_array($node->bundle(), ['service', 'guide', 'author'], TRUE)) {
+    return;
+  }
+  $cache = CacheableMetadata::createFromRenderArray($variables);
+  $variables['data'] = match ($node->bundle()) {
+    'service' => \Drupal::service(Presenter::class)->service($node, $cache),
+    'guide' => \Drupal::service(Guides::class)->guide($node, $cache),
+    'author' => \Drupal::service(Guides::class)->author($node, $cache),
+  };
+  $cache->applyTo($variables);
+}
+
+/**
+ * Implements hook_preprocess_taxonomy_term().
+ */
+function impeccabyte_preprocess_taxonomy_term(array &$variables): void {
+  $term = $variables['term'];
+  if ($term->bundle() === 'guide_topic' && $variables['view_mode'] === 'full') {
+    $cache = CacheableMetadata::createFromRenderArray($variables);
+    $variables['data'] = \Drupal::service(Guides::class)->topic($term, $cache);
+    $cache->applyTo($variables);
+  }
+}
+
+/**
+ * Implements hook_preprocess_form_element().
+ */
+function impeccabyte_preprocess_form_element(array &$variables): void {
+  $variables['is_check'] = in_array($variables['type'] ?? '', ['checkbox', 'radio'], TRUE);
+  if (($variables['type'] ?? '') === 'password') {
+    $variables['#attached']['library'][] = 'impeccabyte/peek';
+  }
+  if (isset($variables['label']) && !$variables['is_check']) {
+    $variables['label']['#attributes']['class'][] = 'field-label';
+  }
+}
+
+/**
+ * Implements hook_preprocess_maintenance_page().
+ *
+ * "Too many tries" uses the same preprocess function, with its own template.
+ */
+function impeccabyte_preprocess_maintenance_page(array &$variables): void {
+  $variables['#attached']['library'][] = 'impeccabyte/global';
+}
+
+/**
+ * Implements hook_preprocess_fieldset().
+ */
+function impeccabyte_preprocess_fieldset(array &$variables): void {
+  $variables['attributes']['class'][] = 'field-group';
+}
+
+/**
+ * Implements hook_preprocess_input().
+ */
+function impeccabyte_preprocess_input(array &$variables): void {
+  $type = $variables['element']['#type'] ?? '';
+  if (in_array($type, ['submit', 'button'], TRUE)) {
+    $main = ($variables['element']['#button_type'] ?? '') === 'primary' ? 'ib-btn--primary' : 'ib-btn--strong';
+    $kind = ($variables['element']['#button_type'] ?? '') === 'danger' ? 'ib-btn--risk' : $main;
+    $variables['attributes']['class'] = array_merge((array) ($variables['attributes']['class'] ?? []), ['ib-btn', 'ib-btn--lg', $kind]);
+  }
+  elseif (!in_array($type, ['checkbox', 'radio', 'hidden', 'token', 'image_button', 'range', 'color'], TRUE)) {
+    $variables['attributes']['class'][] = 'field-input';
+  }
+}
+
+/**
+ * Implements hook_preprocess_select().
+ */
+function impeccabyte_preprocess_select(array &$variables): void {
+  $variables['attributes']['class'][] = 'field-input';
+}
+
+/**
+ * Implements hook_preprocess_textarea().
+ */
+function impeccabyte_preprocess_textarea(array &$variables): void {
+  $variables['attributes']['class'][] = 'field-input';
+}

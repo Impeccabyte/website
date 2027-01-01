@@ -1,0 +1,19 @@
+uuid: 9d03e3ce-04b6-4619-bb13-83b786c54fba
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.item_point
+id: paragraph.item_point.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: item_point
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

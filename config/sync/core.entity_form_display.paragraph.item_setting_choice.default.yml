@@ -1,0 +1,32 @@
+uuid: 50742d55-5af6-4cb9-90c1-1d7efd61768b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_setting_choice.field_label
+    - field.field.paragraph.item_setting_choice.field_lines
+    - paragraphs.paragraphs_type.item_setting_choice
+id: paragraph.item_setting_choice.default
+targetEntityType: paragraph
+bundle: item_setting_choice
+mode: default
+content:
+  field_label:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_lines:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 1
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

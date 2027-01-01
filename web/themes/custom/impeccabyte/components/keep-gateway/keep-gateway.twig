@@ -1,0 +1,26 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-keep-gateway">
+  <div class="wrap s-keep-gateway__inner">
+    <div class="s-keep-gateway__group">
+      <div class="s-keep-gateway__group-2">
+        <h2 class="big s-keep-gateway__heading">{{ heading }}</h2>
+        {% if lead %}
+          <p class="lead s-keep-gateway__lead">{{ lead }}</p>
+        {% endif %}
+        {% if link %}
+          <a href="{{ link.url }}" class="ib-btn ib-btn--lg s-keep-gateway__link">{{ link.title }}</a>
+        {% endif %}
+      </div>
+      {{ art('gateway', 's-keep-gateway__art') }}
+    </div>
+    <div class="s-keep-gateway__group-3">
+      {% for item in items %}
+        <div class="card s-keep-gateway__item">
+          <h3 class="title-lg s-keep-gateway__item-heading">{{ item.heading }}</h3>
+          {% if item.text %}
+            <p class="body s-keep-gateway__item-text">{{ item.text }}</p>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

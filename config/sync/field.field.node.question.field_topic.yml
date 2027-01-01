@@ -1,0 +1,25 @@
+uuid: 7139101f-5a7d-4d48-823b-9a515be4c25b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_topic
+    - node.type.question
+    - taxonomy.vocabulary.question_topic
+id: node.question.field_topic
+field_name: field_topic
+entity_type: node
+bundle: question
+label: Topic
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      question_topic: question_topic
+    auto_create: false
+field_type: entity_reference

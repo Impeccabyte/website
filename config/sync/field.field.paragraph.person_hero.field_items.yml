@@ -1,0 +1,31 @@
+uuid: f52fb7ab-ac90-4dd2-8af1-97de99788c74
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.item_place
+    - paragraphs.paragraphs_type.person_hero
+  module:
+    - entity_reference_revisions
+id: paragraph.person_hero.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: person_hero
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_place: item_place
+    negate: 0
+    target_bundles_drag_drop:
+      item_place:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

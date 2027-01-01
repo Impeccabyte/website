@@ -1,0 +1,10 @@
+uuid: a01fa43c-a968-46cf-9fce-fa089a6f2f4d
+langcode: en
+status: true
+dependencies: {  }
+id: numbered_band
+label: 'Large headline with numbered steps'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

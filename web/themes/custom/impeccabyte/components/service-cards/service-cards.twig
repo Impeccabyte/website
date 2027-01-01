@@ -1,0 +1,28 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-service-cards">
+  <div class="s-service-cards__group">
+    <h2 class="big s-service-cards__heading">{{ heading }}</h2>
+    {% if lead %}
+      <p class="lead s-service-cards__lead">{{ lead }}</p>
+    {% endif %}
+  </div>
+  <div class="big3">
+    {% for service in services %}
+      <a href="{{ service.url }}" class="s-service-cards__service">
+        <span class="s-service-cards__text">
+          {{ art('icon-corner', 's-service-cards__art') }}
+        </span>
+        <span>
+          {% if service.title %}
+            <span class="s-service-cards__service-title">{{ service.title }}</span>
+          {% endif %}
+          {% if service.summary %}
+            <span class="body s-service-cards__service-summary">{{ service.summary }}</span>
+          {% endif %}
+          {% if service.price %}
+            <span class="s-service-cards__service-price">{{ service.price }} {% if service.price_note %}<span class="body s-service-cards__service-price-note">{{ service.price_note }}</span>{% endif %}</span>
+          {% endif %}
+        </span>
+      </a>
+    {% endfor %}
+  </div>
+</section>

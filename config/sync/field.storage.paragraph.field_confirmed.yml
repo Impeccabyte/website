@@ -1,0 +1,18 @@
+uuid: 01876b91-dfcd-421b-90b2-7353ea6ee67f
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_confirmed
+field_name: field_confirmed
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

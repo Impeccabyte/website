@@ -1,0 +1,45 @@
+@layer section {
+  .s-notes-scene {
+    .h3 {
+      margin: 0;
+      font-weight: 400;
+      letter-spacing: -.03em;
+      line-height: 1.08;
+      text-wrap: balance;
+    }
+  }
+}
+
+@layer detail {
+  .s-notes-scene {
+    background: #9CC3B2;
+    overflow: hidden;
+    .s-notes-scene__inner {
+      padding-block: clamp(72px, 8vw, 128px) 16px;
+      display: flex;
+      flex-direction: column;
+      gap: clamp(32px, 4vw, 56px);
+    }
+    .s-notes-scene__heading {
+      font-size: clamp(52px, 10vw, 156px);
+      line-height: .9;
+    }
+    .s-notes-scene__group {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 28px 56px;
+    }
+    .s-notes-scene__item-heading {
+      font-size: clamp(26px, 2.7vw, 40px);
+      color: var(--ink-900);
+    }
+    .s-notes-scene__item-text {
+      margin: 10px 0 0;
+      color: var(--ink-900);
+      max-width: 36ch;
+    }
+    .s-notes-scene__art {
+      height: clamp(270px, 21.4vw, 540px);
+    }
+  }
+}

@@ -1,0 +1,23 @@
+uuid: 6b6b3b5c-ea5d-45bb-b29d-65a134b68992
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.checked_list.field_anchor
+    - field.field.paragraph.checked_list.field_checks
+    - field.field.paragraph.checked_list.field_heading
+    - field.field.paragraph.checked_list.field_items
+    - field.field.paragraph.checked_list.field_label
+    - paragraphs.paragraphs_type.checked_list
+id: paragraph.checked_list.default
+targetEntityType: paragraph
+bundle: checked_list
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_checks: true
+  field_heading: true
+  field_items: true
+  field_label: true
+  search_api_excerpt: true

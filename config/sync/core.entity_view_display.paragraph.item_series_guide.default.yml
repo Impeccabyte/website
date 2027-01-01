@@ -1,0 +1,17 @@
+uuid: 6bf8a2ff-067f-40dd-bdae-996480cdca1c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_series_guide.field_guide
+    - field.field.paragraph.item_series_guide.field_label
+    - paragraphs.paragraphs_type.item_series_guide
+id: paragraph.item_series_guide.default
+targetEntityType: paragraph
+bundle: item_series_guide
+mode: default
+content: {  }
+hidden:
+  field_guide: true
+  field_label: true
+  search_api_excerpt: true

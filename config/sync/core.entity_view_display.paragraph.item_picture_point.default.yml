@@ -1,0 +1,19 @@
+uuid: 99fb2360-74bb-453e-8663-9bab2eaa6ceb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_picture_point.field_art
+    - field.field.paragraph.item_picture_point.field_heading
+    - field.field.paragraph.item_picture_point.field_text
+    - paragraphs.paragraphs_type.item_picture_point
+id: paragraph.item_picture_point.default
+targetEntityType: paragraph
+bundle: item_picture_point
+mode: default
+content: {  }
+hidden:
+  field_art: true
+  field_heading: true
+  field_text: true
+  search_api_excerpt: true

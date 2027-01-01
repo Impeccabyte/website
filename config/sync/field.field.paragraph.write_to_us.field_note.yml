@@ -1,0 +1,24 @@
+uuid: ade8a6bd-6599-419f-8ea8-f44278a1e19e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_note
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.write_to_us
+  module:
+    - text
+id: paragraph.write_to_us.field_note
+field_name: field_note
+entity_type: paragraph
+bundle: write_to_us
+label: Note
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

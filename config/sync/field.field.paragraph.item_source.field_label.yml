@@ -1,0 +1,19 @@
+uuid: d470e937-50d3-4d9a-bbb1-12cb586372e0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_label
+    - paragraphs.paragraphs_type.item_source
+id: paragraph.item_source.field_label
+field_name: field_label
+entity_type: paragraph
+bundle: item_source
+label: 'Who published it'
+description: 'For example: Texas Comptroller'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

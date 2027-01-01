@@ -1,0 +1,31 @@
+uuid: 2d67a39c-2af0-4811-8733-2477a5dab478
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_groups
+    - paragraphs.paragraphs_type.item_guide_group
+    - taxonomy.vocabulary.guide_topic
+  module:
+    - entity_reference_revisions
+id: taxonomy_term.guide_topic.field_groups
+field_name: field_groups
+entity_type: taxonomy_term
+bundle: guide_topic
+label: 'What are you working on?'
+description: 'Three groups of links look best.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_guide_group: item_guide_group
+    negate: 0
+    target_bundles_drag_drop:
+      item_guide_group:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

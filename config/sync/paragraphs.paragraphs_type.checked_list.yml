@@ -1,0 +1,10 @@
+uuid: 8c8ea085-df2f-42ce-998d-1fd3043ff45d
+langcode: en
+status: true
+dependencies: {  }
+id: checked_list
+label: 'Checklist and three notes'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

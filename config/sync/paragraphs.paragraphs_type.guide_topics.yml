@@ -1,0 +1,10 @@
+uuid: 0b89a2e2-0d97-4c9a-a74d-f96aeaf36ba2
+langcode: en
+status: true
+dependencies: {  }
+id: guide_topics
+label: 'Guides: folders for the topics'
+icon_uuid: null
+icon_default: null
+description: 'Shows every guide topic in its own order.'
+behavior_plugins: {  }

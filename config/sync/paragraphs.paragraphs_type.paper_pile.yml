@@ -1,0 +1,10 @@
+uuid: 4210056f-d3ff-4473-9813-4f7e0125c051
+langcode: en
+status: true
+dependencies: {  }
+id: paper_pile
+label: 'Pile of papers'
+icon_uuid: null
+icon_default: null
+description: 'Works best with six.'
+behavior_plugins: {  }

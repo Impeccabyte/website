@@ -1,0 +1,47 @@
+uuid: a44e6b0a-3d12-441c-b418-f11f5cfb056d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.part_picture.field_art
+    - field.field.paragraph.part_picture.field_background
+    - field.field.paragraph.part_picture.field_caption
+    - field.field.paragraph.part_picture.field_photo
+    - paragraphs.paragraphs_type.part_picture
+  module:
+    - media_library
+id: paragraph.part_picture.default
+targetEntityType: paragraph
+bundle: part_picture
+mode: default
+content:
+  field_art:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_background:
+    type: options_select
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_caption:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_photo:
+    type: media_library_widget
+    weight: 0
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

@@ -1,0 +1,19 @@
+uuid: 61b45c1f-c1e8-4348-9507-b3b77b7a790b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_text
+    - paragraphs.paragraphs_type.item_paper
+id: paragraph.item_paper.field_text
+field_name: field_text
+entity_type: paragraph
+bundle: item_paper
+label: Text
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

@@ -1,0 +1,19 @@
+uuid: 9f3432aa-dce5-4350-887f-293ce4e255ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_year
+    - paragraphs.paragraphs_type.year_hero
+id: paragraph.year_hero.field_year
+field_name: field_year
+entity_type: paragraph
+bundle: year_hero
+label: Year
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

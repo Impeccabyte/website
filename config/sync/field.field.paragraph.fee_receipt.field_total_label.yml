@@ -1,0 +1,19 @@
+uuid: e371bb7f-3ab9-40ce-9fc9-50b56f6f7d60
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_total_label
+    - paragraphs.paragraphs_type.fee_receipt
+id: paragraph.fee_receipt.field_total_label
+field_name: field_total_label
+entity_type: paragraph
+bundle: fee_receipt
+label: 'Receipt: total, label'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

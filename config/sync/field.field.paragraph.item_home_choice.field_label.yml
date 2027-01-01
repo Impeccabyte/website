@@ -1,0 +1,19 @@
+uuid: 621fd43c-7253-4cd6-b8ad-07b0a0155e45
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_label
+    - paragraphs.paragraphs_type.item_home_choice
+id: paragraph.item_home_choice.field_label
+field_name: field_label
+entity_type: paragraph
+bundle: item_home_choice
+label: Label
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

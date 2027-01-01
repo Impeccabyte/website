@@ -1,0 +1,51 @@
+uuid: 45a721fc-ea59-43f8-8169-08c9b1d4779a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_parts
+    - node.type.guide
+    - paragraphs.paragraphs_type.part_checklist
+    - paragraphs.paragraphs_type.part_offer
+    - paragraphs.paragraphs_type.part_picture
+    - paragraphs.paragraphs_type.part_text
+    - paragraphs.paragraphs_type.part_tip
+  module:
+    - entity_reference_revisions
+id: node.guide.field_parts
+field_name: field_parts
+entity_type: node
+bundle: guide
+label: Text
+description: 'While this is empty, the page says the guide is being written, and search engines are asked to skip it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      part_text: part_text
+      part_tip: part_tip
+      part_checklist: part_checklist
+      part_picture: part_picture
+      part_offer: part_offer
+    negate: 0
+    target_bundles_drag_drop:
+      part_checklist:
+        weight: 2
+        enabled: true
+      part_offer:
+        weight: 4
+        enabled: true
+      part_picture:
+        weight: 3
+        enabled: true
+      part_text:
+        weight: 0
+        enabled: true
+      part_tip:
+        weight: 1
+        enabled: true
+field_type: entity_reference_revisions

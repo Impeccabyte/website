@@ -1,0 +1,27 @@
+uuid: 10d48521-aed3-481f-812f-5e522301729c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_questions
+    - node.type.question
+    - paragraphs.paragraphs_type.faq
+id: paragraph.faq.field_questions
+field_name: field_questions
+entity_type: paragraph
+bundle: faq
+label: Questions
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      question: question
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

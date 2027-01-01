@@ -1,0 +1,19 @@
+uuid: f1429a77-d77e-44a8-ba3b-20aae75cd4cc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_label
+    - paragraphs.paragraphs_type.connect_hero
+id: paragraph.connect_hero.field_label
+field_name: field_label
+entity_type: paragraph
+bundle: connect_hero
+label: 'What the buttons choose, for screen readers'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

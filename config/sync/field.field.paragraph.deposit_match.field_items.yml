@@ -1,0 +1,31 @@
+uuid: c3974ad1-3aba-4dcf-ad6b-0066e4020fbb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.deposit_match
+    - paragraphs.paragraphs_type.item_amount
+  module:
+    - entity_reference_revisions
+id: paragraph.deposit_match.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: deposit_match
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_amount: item_amount
+    negate: 0
+    target_bundles_drag_drop:
+      item_amount:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

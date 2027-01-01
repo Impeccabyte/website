@@ -1,0 +1,23 @@
+uuid: b44df39c-8b0c-4bd7-87aa-94f76a4b41a3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.scene_hero.field_anchor
+    - field.field.paragraph.scene_hero.field_art
+    - field.field.paragraph.scene_hero.field_background
+    - field.field.paragraph.scene_hero.field_heading
+    - field.field.paragraph.scene_hero.field_lead
+    - paragraphs.paragraphs_type.scene_hero
+id: paragraph.scene_hero.default
+targetEntityType: paragraph
+bundle: scene_hero
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_art: true
+  field_background: true
+  field_heading: true
+  field_lead: true
+  search_api_excerpt: true

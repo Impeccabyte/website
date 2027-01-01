@@ -1,0 +1,19 @@
+uuid: 72592560-3ce8-40ce-8c2f-c6d559186978
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lines
+    - paragraphs.paragraphs_type.cost_breakdown
+id: paragraph.cost_breakdown.field_lines
+field_name: field_lines
+entity_type: paragraph
+bundle: cost_breakdown
+label: Lines
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

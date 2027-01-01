@@ -1,0 +1,19 @@
+uuid: 3fef0dcd-8778-451d-8035-dd67f1c6b893
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.folders.field_anchor
+    - field.field.paragraph.folders.field_heading
+    - field.field.paragraph.folders.field_items
+    - paragraphs.paragraphs_type.folders
+id: paragraph.folders.default
+targetEntityType: paragraph
+bundle: folders
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  search_api_excerpt: true

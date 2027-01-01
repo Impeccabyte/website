@@ -1,0 +1,21 @@
+uuid: 2b2a3e2b-0c69-46c8-80c5-b499682a6cfb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.guide_series.field_anchor
+    - field.field.paragraph.guide_series.field_heading
+    - field.field.paragraph.guide_series.field_lead
+    - field.field.paragraph.guide_series.field_series
+    - paragraphs.paragraphs_type.guide_series
+id: paragraph.guide_series.default
+targetEntityType: paragraph
+bundle: guide_series
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_lead: true
+  field_series: true
+  search_api_excerpt: true

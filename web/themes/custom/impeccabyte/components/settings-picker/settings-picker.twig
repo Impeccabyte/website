@@ -1,0 +1,30 @@
+{% set first = items|first %}
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-settings-picker">
+  <h2 class="big s-settings-picker__heading">{{ heading }}</h2>
+  {% if lead %}
+    <p class="lead s-settings-picker__lead">{{ lead }}</p>
+  {% endif %}
+  <div class="cfg">
+    <div class="kd" role="group" aria-label="{{ label }}">
+      {% for item in items %}
+        <button type="button" aria-pressed="{{ loop.first ? 'true' : 'false' }}" data-on="{{ item.lines|json_encode }}">{{ item.label }}{{ art('icon-check-circle', 's-settings-picker__art') }}</button>
+      {% endfor %}
+    </div>
+    <div class="pan">
+      <p class="title-lg s-settings-picker__text" role="status" data-many="{{ '[count] settings on'|t }}">{{ first.lines|length }} {{ 'settings on'|t }}</p>
+      <ul class="list">
+        {% for item in settings %}
+          {% set on = item.heading in first.lines %}
+          <li data-on="{{ on ? 'true' : 'false' }}" data-name="{{ item.heading }}">
+            <span class="nm1 title-md s-settings-picker__setting-heading">{{ item.heading }}{% if item.text %}<span class="body-sm s-settings-picker__setting-text">{{ item.text }}</span>{% endif %}</span>
+            <span class="body-sm s-settings-picker__text-2" data-word>{{ on ? 'On'|t : 'Off'|t }}</span>
+            <span class="sw" aria-hidden="true"></span>
+          </li>
+        {% endfor %}
+      </ul>
+      {% if caption %}
+        <p class="body-sm s-settings-picker__caption">{{ caption }}</p>
+      {% endif %}
+    </div>
+  </div>
+</section>

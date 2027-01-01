@@ -1,0 +1,27 @@
+uuid: 3ccd45d8-60ce-43e0-b47f-91fe05818d27
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_start
+    - node.type.guide
+    - taxonomy.vocabulary.guide_topic
+id: taxonomy_term.guide_topic.field_start
+field_name: field_start
+entity_type: taxonomy_term
+bundle: guide_topic
+label: 'Start with this one'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      guide: guide
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

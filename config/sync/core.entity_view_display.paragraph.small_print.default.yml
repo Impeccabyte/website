@@ -1,0 +1,17 @@
+uuid: 131258b9-1f6f-4f5c-93f1-539f384a1189
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.small_print.field_anchor
+    - field.field.paragraph.small_print.field_note
+    - paragraphs.paragraphs_type.small_print
+id: paragraph.small_print.default
+targetEntityType: paragraph
+bundle: small_print
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_note: true
+  search_api_excerpt: true

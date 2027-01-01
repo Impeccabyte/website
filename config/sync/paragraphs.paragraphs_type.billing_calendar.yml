@@ -1,0 +1,10 @@
+uuid: 2f8bea86-67e8-469b-94f6-0e468cf2f5b9
+langcode: en
+status: true
+dependencies: {  }
+id: billing_calendar
+label: 'Billing calendar'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

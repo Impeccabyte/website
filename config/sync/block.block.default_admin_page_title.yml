@@ -1,0 +1,18 @@
+uuid: 08822bd9-473e-4f41-8d2a-0ee6e9a9a006
+langcode: en
+status: true
+dependencies:
+  theme:
+    - default_admin
+id: default_admin_page_title
+theme: default_admin
+region: header
+weight: -30
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

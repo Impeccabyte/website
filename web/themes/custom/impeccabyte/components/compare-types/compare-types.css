@@ -1,0 +1,106 @@
+@layer section {
+  .s-compare-types {
+    .cmp {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      table-layout: fixed;
+      text-align: left;
+    }
+    .cmp td,
+    .cmp tbody th {
+      padding: 20px 24px 20px 0;
+      vertical-align: top;
+      border-top: 1px solid var(--border-default);
+    }
+    .cmpc {
+      display: none;
+    }
+    @media (max-width: 860px) {
+      .cmpw {
+        display: none;
+      }
+      .cmpc {
+        display: grid;
+        gap: 16px;
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-compare-types {
+    padding-block: clamp(72px, 8vw, 128px);
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    .s-compare-types__heading {
+      font-size: clamp(40px, 6vw, 92px);
+    }
+    .s-compare-types__cell-head {
+      width: 16%;
+    }
+    .s-compare-types__item {
+      width: 28%;
+      padding: 0 24px 24px 0;
+      vertical-align: bottom;
+    }
+    .s-compare-types__item-art {
+      display: block;
+      height: 190px;
+    }
+    .s-compare-types__item-heading {
+      display: block;
+      margin-top: 20px;
+      font-size: 34px;
+      font-weight: 400;
+      letter-spacing: -.03em;
+      color: var(--text-strong);
+    }
+    .s-compare-types__cell-head-2,
+    .s-compare-types__term {
+      color: var(--ink-600);
+    }
+    .s-compare-types__cell {
+      color: var(--text-strong);
+    }
+    .s-compare-types__link {
+      text-decoration: none;
+      color: var(--on-action);
+    }
+    .s-compare-types__link.ib-btn--secondary {
+      text-decoration: none;
+      color: var(--text-strong);
+    }
+    .s-compare-types__group {
+      padding: 24px;
+      border: 1px solid var(--border-default);
+    }
+    .s-compare-types__art {
+      display: block;
+      height: 150px;
+    }
+    .s-compare-types__title {
+      margin: 16px 0 12px;
+      font-size: 30px;
+      font-weight: 400;
+      letter-spacing: -.03em;
+      color: var(--text-strong);
+    }
+    .s-compare-types__list {
+      margin: 0 0 20px;
+    }
+    .s-compare-types__group-2 {
+      padding: 10px 0;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .s-compare-types__value {
+      margin: 0;
+      color: var(--text-strong);
+    }
+    .s-compare-types__caption {
+      margin: 0;
+      color: var(--ink-600);
+    }
+  }
+}

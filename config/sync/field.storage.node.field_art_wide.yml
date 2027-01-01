@@ -1,0 +1,21 @@
+uuid: 48e4773a-1a08-4de8-8e7c-771f38fb0961
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_art_wide
+field_name: field_art_wide
+entity_type: node
+type: list_string
+settings:
+  allowed_values: {  }
+  allowed_values_function: impeccabyte_site_art_options
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

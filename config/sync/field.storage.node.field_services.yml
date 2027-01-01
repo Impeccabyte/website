@@ -1,0 +1,19 @@
+uuid: b4719e2b-ebb6-401f-b891-348fb9782104
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_services
+field_name: field_services
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

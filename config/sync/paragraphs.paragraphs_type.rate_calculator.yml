@@ -1,0 +1,10 @@
+uuid: 7d913e54-786e-4dff-85fa-1316b6aa4b98
+langcode: en
+status: true
+dependencies: {  }
+id: rate_calculator
+label: 'Hero: rate calculator'
+icon_uuid: null
+icon_default: null
+description: 'The estimate uses the numbers under Structure › Taxonomy › Rates and fees.'
+behavior_plugins: {  }

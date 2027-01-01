@@ -1,0 +1,31 @@
+uuid: ebefd7c8-95ae-4beb-a5e3-3c0dd7995820
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.item_stop
+    - paragraphs.paragraphs_type.road_trip
+  module:
+    - entity_reference_revisions
+id: paragraph.road_trip.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: road_trip
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_stop: item_stop
+    negate: 0
+    target_bundles_drag_drop:
+      item_stop:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

@@ -1,0 +1,21 @@
+uuid: 21b4f51f-d067-4d76-8aee-0b2dc5a1c4e7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.visit_line.field_anchor
+    - field.field.paragraph.visit_line.field_heading
+    - field.field.paragraph.visit_line.field_items
+    - field.field.paragraph.visit_line.field_text
+    - paragraphs.paragraphs_type.visit_line
+id: paragraph.visit_line.default
+targetEntityType: paragraph
+bundle: visit_line
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_text: true
+  search_api_excerpt: true

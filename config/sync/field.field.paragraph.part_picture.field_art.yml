@@ -1,0 +1,21 @@
+uuid: 7c89d6f1-2072-41d0-a199-3c72e48edf94
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.part_picture
+  module:
+    - options
+id: paragraph.part_picture.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: part_picture
+label: 'Or a drawing'
+description: 'From "Guide covers".'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

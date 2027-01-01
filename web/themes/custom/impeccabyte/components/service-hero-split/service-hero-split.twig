@@ -1,0 +1,30 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="hero2{{ flip ? ' flip' }} {{ bg(background) }} s-service-hero-split">
+  <div class="wrap s-service-hero-split__inner">
+    <div class="s-service-hero-split__group">
+      {% if back %}
+        <a href="{{ back.url }}" class="label link s-service-hero-split__back">{{ art('icon-back', 's-service-hero-split__iconback') }}{{ back.title }}</a>
+      {% endif %}
+      <h1 class="big s-service-hero-split__heading">{{ heading }}</h1>
+      {% if lead %}
+        <p class="lead s-service-hero-split__lead">{{ lead }}</p>
+      {% endif %}
+      <p class="s-service-hero-split__text">
+        {% if price %}
+          <span class="s-service-hero-split__price">{{ price }}</span>
+        {% endif %}
+        {% if price_note %}
+          <span class="body s-service-hero-split__price-note">{{ price_note }}</span>
+        {% endif %}
+      </p>
+      {% if link %}
+        <a href="{{ link.url }}" class="ib-btn ib-btn--lg ib-btn--primary s-service-hero-split__link">{{ link.title }}</a>
+      {% endif %}
+    </div>
+    <div class="art s-service-hero-split__art">
+      {{ art(art, 'scene s-service-hero-split__art-2') }}
+      {% if caption %}
+        <p class="body-sm cap">{{ caption }}</p>
+      {% endif %}
+    </div>
+  </div>
+</section>

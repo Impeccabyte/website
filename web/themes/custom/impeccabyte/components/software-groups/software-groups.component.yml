@@ -1,0 +1,5 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Software, by kind"
+description: "Four groups. The layout alternates."
+group: Sections
+status: stable

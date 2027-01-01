@@ -1,0 +1,37 @@
+uuid: 34e4a05d-6ffa-46fd-8c15-5982fea0f31c
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.basic_html
+    - filter.format.guide
+    - node.type.guide
+    - workflows.workflow.guides
+  module:
+    - content_moderation
+    - filter
+    - media
+    - node
+    - system
+    - toolbar
+id: guide_reviewer
+label: 'Guide reviewer'
+weight: 5
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access content overview'
+  - 'access media overview'
+  - 'access toolbar'
+  - 'create media'
+  - 'edit any guide content'
+  - 'use guides transition check'
+  - 'use guides transition create_new_draft'
+  - 'use guides transition ready'
+  - 'use text format basic_html'
+  - 'use text format guide'
+  - 'view any unpublished content'
+  - 'view guide revisions'
+  - 'view latest version'
+  - 'view own unpublished content'
+  - 'view the administration theme'

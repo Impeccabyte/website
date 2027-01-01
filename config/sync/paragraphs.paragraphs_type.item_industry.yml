@@ -1,0 +1,10 @@
+uuid: a0bf2717-a360-4707-9de1-c863dbd4b717
+langcode: en
+status: true
+dependencies: {  }
+id: item_industry
+label: Industry
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,37 @@
+uuid: 6377297f-4d61-46fa-b9b5-a2e445820d5a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.deposit_match.field_anchor
+    - field.field.paragraph.deposit_match.field_bank_heading
+    - field.field.paragraph.deposit_match.field_bank_price
+    - field.field.paragraph.deposit_match.field_bank_text
+    - field.field.paragraph.deposit_match.field_heading
+    - field.field.paragraph.deposit_match.field_items
+    - field.field.paragraph.deposit_match.field_lead
+    - field.field.paragraph.deposit_match.field_receipt_caption
+    - field.field.paragraph.deposit_match.field_receipt_heading
+    - field.field.paragraph.deposit_match.field_receipt_note
+    - field.field.paragraph.deposit_match.field_total_label
+    - field.field.paragraph.deposit_match.field_total_value
+    - paragraphs.paragraphs_type.deposit_match
+id: paragraph.deposit_match.default
+targetEntityType: paragraph
+bundle: deposit_match
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_bank_heading: true
+  field_bank_price: true
+  field_bank_text: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  field_receipt_caption: true
+  field_receipt_heading: true
+  field_receipt_note: true
+  field_total_label: true
+  field_total_value: true
+  search_api_excerpt: true

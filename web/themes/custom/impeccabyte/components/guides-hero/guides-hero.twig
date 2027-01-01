@@ -1,0 +1,33 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="sky bg-sky s-guides-hero">
+  <div class="wrap s-guides-hero__top">
+    <h1 class="big s-guides-hero__heading">{{ heading }}</h1>
+    {% if lead %}
+      <p class="lead s-guides-hero__lead">{{ lead }}</p>
+    {% endif %}
+    {{ include('impeccabyte:search-field', {action: search, label: 'Search the guides'|t}, with_context = false) }}
+  </div>
+  <div class="s-guides-hero__back">{{ art(art, 'scene s-guides-hero__art') }}</div>
+  <div class="wrap">
+    <div class="s-guides-hero__stand">
+      {{ art('awning', 's-guides-hero__awning') }}
+      <div class="s-guides-hero__rack">
+        {% for guide in guides %}
+          <a href="{{ guide.url }}" class="s-guides-hero__guide" style="--i: {{ loop.index0 }}">
+            {{ include('impeccabyte:guide-cover', {guide: guide, fill: loop.first}, with_context = false) }}
+            <span class="s-guides-hero__text">
+              <span class="body-sm s-guides-hero__topic">{{ guide.topic.title }}</span>
+              {% if loop.first %}
+                <h2 class="s-guides-hero__title">{{ guide.title }}</h2>
+                <span class="body s-guides-hero__topic">{{ guide.summary }}</span>
+              {% else %}
+                <h3 class="s-guides-hero__title">{{ guide.title }}</h3>
+              {% endif %}
+            </span>
+          </a>
+        {% endfor %}
+      </div>
+      <div class="s-guides-hero__counter"></div>
+      <div class="s-guides-hero__base"></div>
+    </div>
+  </div>
+</section>

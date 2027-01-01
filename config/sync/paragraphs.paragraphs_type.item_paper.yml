@@ -1,0 +1,10 @@
+uuid: d317d2eb-5681-45f6-97ee-afe7c9238396
+langcode: en
+status: true
+dependencies: {  }
+id: item_paper
+label: Paper
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

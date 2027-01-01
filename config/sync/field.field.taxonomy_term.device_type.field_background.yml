@@ -1,0 +1,21 @@
+uuid: 7a1ba351-a49e-4fe7-93c1-45345174ecfe
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_background
+    - taxonomy.vocabulary.device_type
+  module:
+    - options
+id: taxonomy_term.device_type.field_background
+field_name: field_background
+entity_type: taxonomy_term
+bundle: device_type
+label: 'Color behind the photos'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,77 @@
+@layer detail {
+  .s-account-page {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    min-height: clamp(640px, 54vw, 780px);
+    .s-account-page__text {
+      padding-block: clamp(40px, 5vw, 80px);
+      padding-inline: max(clamp(20px, 5vw, 64px), calc((100vw - 1328px) / 2 + 64px)) clamp(20px, 5vw, 72px);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 24px;
+    }
+    .s-account-page__heading {
+      font-size: clamp(42px, 5vw, 76px);
+    }
+    .s-account-page__lead {
+      margin: 0;
+      max-width: 40ch;
+      color: var(--ink-700);
+      strong {
+        font-weight: 600;
+        color: var(--ink-900);
+      }
+    }
+    .s-account-page__text a:not(.ib-btn) {
+      color: var(--ink-900);
+    }
+    .messages {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+    }
+    .s-account-page__links,
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .s-account-page__text .fields > .form-actions > .ib-btn--primary:only-child {
+      flex: 1;
+    }
+    .s-account-page__lines {
+      max-width: 460px;
+      li {
+        padding: 12px 0;
+        border-top: 1px solid var(--border-default);
+        color: var(--ink-900);
+      }
+    }
+    .s-account-page__after {
+      margin: 0;
+      color: var(--ink-700);
+    }
+    .s-account-page__art {
+      min-height: 280px;
+      overflow: hidden;
+      > svg {
+        height: 100%;
+      }
+      &.bg-ink {
+        background: #1A272E;
+      }
+    }
+    @media (max-width: 860px) {
+      grid-template-columns: minmax(0, 1fr);
+      min-height: 0;
+      .s-account-page__art {
+        order: -1;
+        height: clamp(210px, 52vw, 360px);
+      }
+      .s-account-page__text {
+        padding-block: 32px 64px;
+      }
+    }
+  }
+}

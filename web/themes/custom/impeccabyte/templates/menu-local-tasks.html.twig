@@ -1,0 +1,9 @@
+{#
+  Tabs above a page, for people who are logged in.
+#}
+{% if primary %}
+  <nav aria-label="{{ 'Tabs'|t }}"><ul class="tabs">{{ primary }}</ul></nav>
+{% endif %}
+{% if secondary %}
+  <nav aria-label="{{ 'More tabs'|t }}"><ul class="tabs">{{ secondary }}</ul></nav>
+{% endif %}

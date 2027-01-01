@@ -1,0 +1,13 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="{{ bg(background) }} s-closing-plain">
+  <div class="wrap s-closing-plain__inner">
+    <h2 class="big s-closing-plain__heading">{{ heading }}</h2>
+    {% if lead %}
+      <p class="lead s-closing-plain__lead">{{ lead }}</p>
+    {% endif %}
+    <div class="s-closing-plain__group">
+      {% for link in links %}
+        <a href="{{ link.url }}" class="ib-btn ib-btn--lg s-closing-plain__link">{{ link.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+</section>

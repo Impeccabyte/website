@@ -1,0 +1,27 @@
+uuid: 6df4f6e9-2a80-46b1-b833-8e54c0eda9e2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_questions
+    - node.type.question
+    - node.type.service
+id: node.service.field_questions
+field_name: field_questions
+entity_type: node
+bundle: service
+label: Questions
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      question: question
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

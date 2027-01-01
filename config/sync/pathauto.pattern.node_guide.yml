@@ -1,0 +1,23 @@
+uuid: 9223b61c-4602-421e-a2b9-61b72956b13f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.guide
+  module:
+    - node
+id: node_guide
+label: Guide
+type: 'canonical_entities:node'
+pattern: '/guides/[node:title]'
+selection_criteria:
+  da3d9c36-2269-47ef-bce3-9444971020b0:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      guide: guide
+selection_logic: and
+weight: 0
+relationships: {  }

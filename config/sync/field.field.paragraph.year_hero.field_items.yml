@@ -1,0 +1,31 @@
+uuid: cbb27496-1683-44e2-808e-1ec38f3e3bea
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.item_due_date
+    - paragraphs.paragraphs_type.year_hero
+  module:
+    - entity_reference_revisions
+id: paragraph.year_hero.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: year_hero
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_due_date: item_due_date
+    negate: 0
+    target_bundles_drag_drop:
+      item_due_date:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

@@ -1,0 +1,19 @@
+uuid: 0849ab98-bf21-4a2c-abeb-ab2522cb5c00
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.item_picture_card
+id: paragraph.item_picture_card.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: item_picture_card
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

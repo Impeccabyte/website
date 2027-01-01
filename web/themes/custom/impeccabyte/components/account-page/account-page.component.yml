@@ -1,0 +1,5 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Account page"
+description: "Words or a form on the left, a drawing on the right."
+group: Accounts
+status: stable

@@ -1,0 +1,72 @@
+uuid: 161a8fc3-d9ad-4f48-9f19-cacf5bc527ae
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.sale_hero.field_anchor
+    - field.field.paragraph.sale_hero.field_heading
+    - field.field.paragraph.sale_hero.field_items
+    - field.field.paragraph.sale_hero.field_lead
+    - field.field.paragraph.sale_hero.field_links
+    - paragraphs.paragraphs_type.sale_hero
+  module:
+    - link
+    - paragraphs
+id: paragraph.sale_hero.default
+targetEntityType: paragraph
+bundle: sale_hero
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_items:
+    type: paragraphs
+    weight: 3
+    region: content
+    settings:
+      title: Item
+      title_plural: Items
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: button
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_lead:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_links:
+    type: link_default
+    weight: 2
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

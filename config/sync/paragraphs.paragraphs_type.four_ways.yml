@@ -1,0 +1,10 @@
+uuid: b3fbb5cf-4598-4e9e-9e48-571dcd84cf93
+langcode: en
+status: true
+dependencies: {  }
+id: four_ways
+label: 'Four cards with drawings'
+icon_uuid: null
+icon_default: null
+description: 'Works best with four.'
+behavior_plugins: {  }

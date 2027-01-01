@@ -1,0 +1,21 @@
+uuid: f3e77029-caf9-4045-9f77-95a039354e52
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.pointer
+  module:
+    - options
+id: paragraph.pointer.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: pointer
+label: Drawing
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

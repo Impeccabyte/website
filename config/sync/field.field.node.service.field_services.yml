@@ -1,0 +1,26 @@
+uuid: 31e64f49-c729-4503-8321-881771fc06ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_services
+    - node.type.service
+id: node.service.field_services
+field_name: field_services
+entity_type: node
+bundle: service
+label: 'Related services'
+description: 'Three look best.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      service: service
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

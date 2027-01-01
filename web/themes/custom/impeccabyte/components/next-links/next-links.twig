@@ -1,0 +1,11 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-next-links">
+  <h2 class="title-lg s-next-links__heading">{{ heading }}</h2>
+  <div class="s-next-links__cards">
+    {% for item in items %}
+      <a href="{{ item.link.url }}" class="{{ bg(item.background) }}">{{ item.link.title }}{{ art('icon-corner') }}</a>
+    {% endfor %}
+  </div>
+  {% if note %}
+    <div class="body rich s-next-links__note">{{ note }}</div>
+  {% endif %}
+</section>

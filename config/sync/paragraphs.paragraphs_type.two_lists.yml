@@ -1,0 +1,10 @@
+uuid: e316c538-7abf-44b2-a76f-8e2a98f5d739
+langcode: en
+status: true
+dependencies: {  }
+id: two_lists
+label: 'Two lists'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

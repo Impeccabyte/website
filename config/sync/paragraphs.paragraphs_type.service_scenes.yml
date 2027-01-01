@@ -1,0 +1,10 @@
+uuid: 0f12563b-8b03-469a-ba3e-eb34f67f0988
+langcode: en
+status: true
+dependencies: {  }
+id: service_scenes
+label: 'Services with wide drawings'
+icon_uuid: null
+icon_default: null
+description: 'Names and prices come from each service. Give each service a wide drawing first.'
+behavior_plugins: {  }

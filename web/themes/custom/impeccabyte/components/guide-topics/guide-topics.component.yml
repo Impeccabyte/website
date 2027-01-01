@@ -1,0 +1,5 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Guides: folders for the topics"
+description: "One folder for each topic."
+group: Sections
+status: stable

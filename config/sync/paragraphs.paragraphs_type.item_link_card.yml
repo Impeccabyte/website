@@ -1,0 +1,10 @@
+uuid: eed460f2-d517-474e-b4ea-9697c2201d91
+langcode: en
+status: true
+dependencies: {  }
+id: item_link_card
+label: 'Color card with a link'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

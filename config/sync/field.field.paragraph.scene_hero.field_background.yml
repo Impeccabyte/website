@@ -1,0 +1,21 @@
+uuid: b3da249f-cf02-4ad2-b2d0-380fe1452d51
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background
+    - paragraphs.paragraphs_type.scene_hero
+  module:
+    - options
+id: paragraph.scene_hero.field_background
+field_name: field_background
+entity_type: paragraph
+bundle: scene_hero
+label: 'Background color'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

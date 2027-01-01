@@ -1,0 +1,21 @@
+uuid: 40048695-37d5-4084-b2b8-ba7283304b62
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.service_list_art.field_anchor
+    - field.field.paragraph.service_list_art.field_art
+    - field.field.paragraph.service_list_art.field_heading
+    - field.field.paragraph.service_list_art.field_services
+    - paragraphs.paragraphs_type.service_list_art
+id: paragraph.service_list_art.default
+targetEntityType: paragraph
+bundle: service_list_art
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_art: true
+  field_heading: true
+  field_services: true
+  search_api_excerpt: true

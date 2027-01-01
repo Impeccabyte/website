@@ -1,0 +1,31 @@
+uuid: 25d79753-3899-42cc-a1cc-d2236b8b2268
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_checks
+    - paragraphs.paragraphs_type.checked_list
+    - paragraphs.paragraphs_type.item_check
+  module:
+    - entity_reference_revisions
+id: paragraph.checked_list.field_checks
+field_name: field_checks
+entity_type: paragraph
+bundle: checked_list
+label: Checklist
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_check: item_check
+    negate: 0
+    target_bundles_drag_drop:
+      item_check:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

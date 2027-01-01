@@ -1,0 +1,21 @@
+uuid: 0658594a-692a-497d-bbcc-940abb2d83d3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.closing_scene
+  module:
+    - options
+id: paragraph.closing_scene.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: closing_scene
+label: Drawing
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,19 @@
+uuid: 7e12511c-3177-448e-9fd2-cabafe6bf4ea
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_empty_text
+    - paragraphs.paragraphs_type.year_hero
+id: paragraph.year_hero.field_empty_text
+field_name: field_empty_text
+entity_type: paragraph
+bundle: year_hero
+label: 'Text for a month with nothing due'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

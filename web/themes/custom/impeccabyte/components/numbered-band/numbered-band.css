@@ -1,0 +1,35 @@
+@layer detail {
+  .s-numbered-band {
+    background: var(--brand);
+    .s-numbered-band__inner {
+      padding-block: clamp(72px, 8vw, 128px);
+    }
+    .s-numbered-band__heading {
+      max-width: 10em;
+      font-size: clamp(44px, 7.4vw, 118px);
+      line-height: .93;
+      color: var(--white);
+    }
+    .s-numbered-band__list {
+      margin-top: clamp(36px, 5vw, 72px);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 32px 48px;
+    }
+    .s-numbered-band__text {
+      display: block;
+      font-size: 72px;
+      line-height: 1;
+      letter-spacing: -.05em;
+      color: #F2C25C;
+    }
+    .s-numbered-band__item-heading {
+      margin: 14px 0 6px;
+      color: var(--white);
+    }
+    .s-numbered-band__item-text {
+      margin: 0;
+      color: var(--white);
+    }
+  }
+}

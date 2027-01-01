@@ -1,0 +1,15 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-every-setup">
+  <div class="wrap s-every-setup__inner">
+    <h2 class="big s-every-setup__heading">{{ heading }}</h2>
+  </div>
+  <ul class="list ctr">
+    {% for item in items %}
+      <li>
+        {{ art(item.art, 's-every-setup__item-art') }}
+        {% if item.text %}
+          <p>{{ item.text }}</p>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+</section>

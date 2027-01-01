@@ -1,0 +1,19 @@
+uuid: 93d71aac-f1ab-4e8a-9390-7de6302abf69
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_key
+    - taxonomy.vocabulary.rates
+id: taxonomy_term.rates.field_key
+field_name: field_key
+entity_type: taxonomy_term
+bundle: rates
+label: Key
+description: 'The word used in texts, as [rate:key]. Use small letters, numbers and dashes. Do not change the key of a rate that is in use.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,16 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-four-ways">
+  <h2 class="big s-four-ways__heading">{{ heading }}</h2>
+  <ul class="list four">
+    {% for item in items %}
+      <li class="{{ bg(item.background) }} s-four-ways__item">
+        <div class="t">
+          <h3 class="h3 s-four-ways__item-heading">{{ item.heading }}</h3>
+          {% if item.text %}
+            <p class="body s-four-ways__item-text">{{ item.text }}</p>
+          {% endif %}
+        </div>
+        {{ art(item.art, 's-four-ways__item-art') }}
+      </li>
+    {% endfor %}
+  </ul>
+</section>

@@ -1,0 +1,22 @@
+uuid: dca85e5f-c766-4643-87b6-0f7cb739de3f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.series.field_items
+    - node.type.series
+  module:
+    - user
+id: node.series.default
+targetEntityType: node
+bundle: series
+mode: default
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_items: true
+  search_api_excerpt: true

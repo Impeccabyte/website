@@ -1,0 +1,44 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="dark s-connect-hero">
+  <div class="wrap s-connect-hero__inner">
+    <div>
+      {% if back %}
+        <a href="{{ back.url }}" class="label link s-connect-hero__back">{{ art('icon-back', 's-connect-hero__iconback') }}{{ back.title }}</a>
+      {% endif %}
+      <div class="s-connect-hero__group">
+        <h1 class="big s-connect-hero__heading">{{ heading }}</h1>
+        <div class="s-connect-hero__group-2">
+          {% if lead %}
+            <p class="lead s-connect-hero__lead">{{ lead }}</p>
+          {% endif %}
+          {% if link %}
+            <a href="{{ link.url }}" class="ib-btn ib-btn--lg s-connect-hero__link">{{ link.title }}</a>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+    <div class="bd">
+      <div class="bt" role="group" aria-label="{{ label }}">
+        {% for item in items %}
+          <button type="button" aria-pressed="{{ loop.first ? 'true' : 'false' }}" data-text="{{ item.text }}" data-status="{{ item.status }}" data-ok="{{ item.confirmed ? 'true' : 'false' }}"><span>{{ item.heading }}</span><i></i></button>
+        {% endfor %}
+      </div>
+      <div class="cw">
+        {{ art('plug-board', 'wide') }}
+        {{ art('plug-board-phone', 'vert') }}
+      </div>
+      <div class="stt">
+        <div aria-hidden="true" class="s-connect-hero__group-3">
+          {{ art('plug-terminal', 's-connect-hero__art') }}
+          {{ art('plug-tool', 's-connect-hero__art-2') }}
+        </div>
+        <span class="bg title-md" data-ok="{{ items[0].confirmed ? 'true' : 'false' }}">
+          {{ art('icon-check', 's-connect-hero__art-3 is-yes') }}{{ art('icon-question', 's-connect-hero__art-3 is-no') }}
+          <span data-slot="status">{{ items[0].status }}</span>
+        </span>
+        <h2 class="title-lg s-connect-hero__heading-2"><span data-slot="heading">{{ items[0].heading }}</span></h2>
+        <p class="body s-connect-hero__text"><span data-slot="text">{{ items[0].text }}</span></p>
+        <p class="sr" role="status" data-slot="said"></p>
+      </div>
+    </div>
+  </div>
+</section>

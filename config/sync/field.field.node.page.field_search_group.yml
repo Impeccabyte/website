@@ -1,0 +1,23 @@
+uuid: 54889156-4f69-43f5-aff1-7242d0f4f17e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_search_group
+    - node.type.page
+  module:
+    - options
+id: node.page.field_search_group
+field_name: field_search_group
+entity_type: node
+bundle: page
+label: 'Group in the site search'
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: company
+default_value_callback: ''
+settings: {  }
+field_type: list_string

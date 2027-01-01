@@ -1,0 +1,220 @@
+{
+  "service_category": [
+    {
+      "name": "Start a business",
+      "link": {
+        "uri": "internal:/start"
+      }
+    },
+    {
+      "name": "Run a business",
+      "link": {
+        "uri": "internal:/manage"
+      }
+    }
+  ],
+  "device_type": [
+    {
+      "name": "Counter",
+      "background": "mist",
+      "art": "plug-tool",
+      "small_photo": false
+    },
+    {
+      "name": "Handheld",
+      "background": "coral",
+      "art": "device-handheld",
+      "small_photo": false
+    },
+    {
+      "name": "Phone readers",
+      "background": "sun",
+      "art": "device-reader",
+      "small_photo": true
+    },
+    {
+      "name": "Full systems",
+      "background": "sage",
+      "art": "plug-terminal",
+      "small_photo": false
+    },
+    {
+      "name": "Kiosks",
+      "background": "gold",
+      "art": "device-kiosk",
+      "small_photo": false
+    },
+    {
+      "name": "Kitchen screens",
+      "background": "silver",
+      "art": "device-kitchen",
+      "small_photo": false
+    }
+  ],
+  "device_brand": [
+    {
+      "name": "Clover"
+    },
+    {
+      "name": "Dejavoo"
+    },
+    {
+      "name": "PAX"
+    },
+    {
+      "name": "Valor"
+    },
+    {
+      "name": "SwipeSimple"
+    },
+    {
+      "name": "Fiserv"
+    }
+  ],
+  "question_topic": [
+    {
+      "name": "General"
+    },
+    {
+      "name": "Starting a business"
+    },
+    {
+      "name": "Running a business"
+    },
+    {
+      "name": "Payments"
+    }
+  ],
+  "rates": [
+    {
+      "name": "Simple, in person",
+      "key": "simple-in-person",
+      "value": "3.20% + 5¢"
+    },
+    {
+      "name": "Simple, online",
+      "key": "simple-online",
+      "value": "3.40% + 30¢"
+    },
+    {
+      "name": "Simple, each month",
+      "key": "simple-monthly",
+      "value": "$7"
+    },
+    {
+      "name": "Pro, our markup in person",
+      "key": "pro-in-person",
+      "value": "0.35% + 10¢"
+    },
+    {
+      "name": "Pro, our markup online",
+      "key": "pro-online",
+      "value": "0.50% + 20¢"
+    },
+    {
+      "name": "Pro, each month",
+      "key": "pro-monthly",
+      "value": "$19.90"
+    },
+    {
+      "name": "Cash Price, how much higher the card price is",
+      "key": "cash-price",
+      "value": "4%"
+    },
+    {
+      "name": "Cash Price, each month",
+      "key": "cash-monthly",
+      "value": "$14.95"
+    },
+    {
+      "name": "On-site visits, Central Texas, each year",
+      "key": "visits-central-texas",
+      "value": "$1,596"
+    },
+    {
+      "name": "On-site visits, farther away, each year",
+      "key": "visits-farther",
+      "value": "$2,196"
+    },
+    {
+      "name": "Expedited filing, our fee",
+      "key": "expedited",
+      "value": "$99"
+    }
+  ],
+  "guide_topic": [
+    {
+      "name": "Starting up",
+      "lead": "Choosing a setup, filing the forms and getting the doors open.",
+      "background": "mist",
+      "art": "topic-starting-up"
+    },
+    {
+      "name": "Paperwork and deadlines",
+      "lead": "What the state wants from you, and when it wants it.",
+      "background": "sun",
+      "art": "topic-paperwork"
+    },
+    {
+      "name": "Getting paid",
+      "lead": "Taking cards, getting your deposits and dealing with the occasional dispute.",
+      "background": "sage",
+      "art": "topic-getting-paid",
+      "scene": "topic-scene-getting-paid"
+    },
+    {
+      "name": "Costs and fees",
+      "lead": "What it costs to take a card, and how to read the bill.",
+      "background": "coral",
+      "art": "topic-costs"
+    },
+    {
+      "name": "Equipment",
+      "lead": "Choosing card readers and setting them up.",
+      "background": "sky",
+      "art": "topic-equipment"
+    },
+    {
+      "name": "By industry",
+      "lead": "Guides for one kind of shop at a time.",
+      "background": "gold",
+      "art": "topic-industry"
+    }
+  ],
+  "guide_kind": [
+    {
+      "name": "Guide"
+    },
+    {
+      "name": "How-to"
+    },
+    {
+      "name": "Explainer"
+    },
+    {
+      "name": "Checklist"
+    }
+  ],
+  "glossary": [
+    {
+      "name": "Interchange",
+      "definition": "The part of a card fee that goes to the bank that issued the customer’s card. It changes with the card."
+    },
+    {
+      "name": "Registered agent",
+      "definition": "The person or company named to receive legal and state mail for your business."
+    },
+    {
+      "name": "Tax ID",
+      "definition": "A number the IRS gives your business for free. It’s also called an EIN."
+    },
+    {
+      "name": "Batch",
+      "definition": "One day’s card sales, sent in together. The deposit usually covers a batch, not a single sale."
+    },
+    {
+      "name": "DBA",
+      "definition": "“Doing business as.” The form that lets you use a name other than your legal one."
+    }
+  ]
+}

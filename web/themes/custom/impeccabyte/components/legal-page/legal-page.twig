@@ -1,0 +1,29 @@
+{% set ready = policy and wording.legal_token %}
+{% if ready %}{{ attach_library('impeccabyte/getterms') }}{% endif %}
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-legal-page">
+  <div class="bg-peach">
+    <div class="wrap s-legal-page__top">
+      <h1 class="big s-legal-page__heading">{{ heading }}</h1>
+      {% if lead %}
+        <p class="lead s-legal-page__lead">{{ lead }}</p>
+      {% endif %}
+      {% if links %}
+        <nav class="chips s-legal-page__tabs" aria-label="{{ 'Legal pages'|t }}">
+          {% for link in links %}
+            <a href="{{ link.url }}" class="chip"{{ link.url == here ? ' aria-current="page"' }}>{{ link.title }}</a>
+          {% endfor %}
+        </nav>
+      {% endif %}
+    </div>
+  </div>
+  <div class="wrap s-legal-page__body">
+    {% if ready %}
+      <div class="s-legal-page__text">
+        <div class="getterms-document-embed" data-getterms="{{ wording.legal_token }}" data-getterms-document="{{ policy == 'terms' ? 'terms-of-service' : policy }}" data-getterms-lang="en-us" data-getterms-mode="direct" data-getterms-env="https://gettermscdn.com"></div>
+      </div>
+      <div class="message message--care s-legal-page__note">{{ art('icon-alert') }}<p>{{ wording.legal_blocked|raw }}</p></div>
+    {% elseif note %}
+      <div class="s-legal-page__text">{{ note }}</div>
+    {% endif %}
+  </div>
+</section>

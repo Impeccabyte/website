@@ -1,0 +1,21 @@
+uuid: f2d5ef66-48b4-42a6-bbea-4940af999d7a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_background
+    - taxonomy.vocabulary.guide_topic
+  module:
+    - options
+id: taxonomy_term.guide_topic.field_background
+field_name: field_background
+entity_type: taxonomy_term
+bundle: guide_topic
+label: Color
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

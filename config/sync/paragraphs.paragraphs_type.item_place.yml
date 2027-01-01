@@ -1,0 +1,10 @@
+uuid: bac98807-f4bf-4c4b-ac92-1df7280c6f44
+langcode: en
+status: true
+dependencies: {  }
+id: item_place
+label: Place
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

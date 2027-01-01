@@ -1,0 +1,19 @@
+uuid: e2893245-420f-4903-b233-70dcac5ede9c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lead
+    - paragraphs.paragraphs_type.closing_scene
+id: paragraph.closing_scene.field_lead
+field_name: field_lead
+entity_type: paragraph
+bundle: closing_scene
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

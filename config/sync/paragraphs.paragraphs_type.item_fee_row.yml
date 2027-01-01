@@ -1,0 +1,10 @@
+uuid: 1e092b04-d093-4bce-977d-127942204ed5
+langcode: en
+status: true
+dependencies: {  }
+id: item_fee_row
+label: 'Price row'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

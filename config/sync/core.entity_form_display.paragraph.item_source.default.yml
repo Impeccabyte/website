@@ -1,0 +1,34 @@
+uuid: 5a1ba5e8-26f5-41f6-a11e-81844fe5c7c1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_source.field_label
+    - field.field.paragraph.item_source.field_link
+    - paragraphs.paragraphs_type.item_source
+  module:
+    - link
+id: paragraph.item_source.default
+targetEntityType: paragraph
+bundle: item_source
+mode: default
+content:
+  field_label:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_link:
+    type: link_default
+    weight: 0
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

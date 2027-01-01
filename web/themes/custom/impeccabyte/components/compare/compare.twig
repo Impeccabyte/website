@@ -1,0 +1,44 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-compare s-compare--{{ items|length }}">
+  <h2 class="big s-compare__heading">{{ heading }}</h2>
+  <div class="cmpw s-compare__cmpw">
+    <table class="cmp s-compare__cmp">
+      <thead>
+        <tr>
+          <td class="s-compare__cell-head"></td>
+          {% for item in items %}
+            <th scope="col" class="s-compare__item"><span class="title-lg s-compare__item-heading">{% if item.art %}<span class="s-compare__text">{{ art(item.art, 's-compare__art') }}</span>{% endif %}<span class="nm">{{ item.heading }}</span></span></th>
+          {% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in rows %}
+          {% set index = loop.index0 %}
+          <tr>
+            <th scope="row" class="label s-compare__cell-head-2">{{ row }}</th>
+            {% for item in items %}
+              <td class="body s-compare__cell">{{ item.lines[index] }}</td>
+            {% endfor %}
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="cmpc">
+    {% for item in items %}
+      <div class="s-compare__group">
+        <h3 class="title-lg s-compare__title">{% if item.art %}<span class="s-compare__text">{{ art(item.art, 's-compare__art') }}</span>{% endif %}<span class="nm">{{ item.heading }}</span></h3>
+        <dl class="s-compare__list">
+          {% for row in rows %}
+            <div class="s-compare__group-2">
+              <dt class="body-sm s-compare__term">{{ row }}</dt>
+              <dd class="body s-compare__value">{{ item.lines[loop.index0] }}</dd>
+            </div>
+          {% endfor %}
+        </dl>
+      </div>
+    {% endfor %}
+  </div>
+  {% if note %}
+    <div class="body rich s-compare__note">{{ note }}</div>
+  {% endif %}
+</section>

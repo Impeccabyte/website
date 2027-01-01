@@ -1,0 +1,23 @@
+uuid: 5aec3d7e-0c9a-4998-b136-6f64d73f7b09
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.keep_gateway.field_anchor
+    - field.field.paragraph.keep_gateway.field_heading
+    - field.field.paragraph.keep_gateway.field_items
+    - field.field.paragraph.keep_gateway.field_lead
+    - field.field.paragraph.keep_gateway.field_link
+    - paragraphs.paragraphs_type.keep_gateway
+id: paragraph.keep_gateway.default
+targetEntityType: paragraph
+bundle: keep_gateway
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  field_link: true
+  search_api_excerpt: true

@@ -1,0 +1,24 @@
+uuid: 46b3be0a-cefd-4dec-868e-714588937002
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_note
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.rate_rows
+  module:
+    - text
+id: paragraph.rate_rows.field_note
+field_name: field_note
+entity_type: paragraph
+bundle: rate_rows
+label: Note
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

@@ -1,0 +1,10 @@
+uuid: 7c8ccd88-f981-4cc9-a12b-12ec74df9f13
+langcode: en
+status: true
+dependencies: {  }
+id: text
+label: Text
+icon_uuid: null
+icon_default: null
+description: 'Plain text with headings, lists and links.'
+behavior_plugins: {  }

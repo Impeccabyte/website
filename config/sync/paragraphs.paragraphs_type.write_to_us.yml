@@ -1,0 +1,10 @@
+uuid: c743dc41-efd0-443b-835d-76166f3f7956
+langcode: en
+status: true
+dependencies: {  }
+id: write_to_us
+label: 'Write to us'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,10 @@
+uuid: 27c7efbb-7fe5-4c7e-92c2-e8bd4e17983e
+langcode: en
+status: true
+dependencies: {  }
+id: item_tool_kind
+label: 'Kind of tool'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

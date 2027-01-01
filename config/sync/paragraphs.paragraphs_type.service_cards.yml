@@ -1,0 +1,10 @@
+uuid: 1f4f19a9-d01a-4a17-8c5a-5fba9c53c1c0
+langcode: en
+status: true
+dependencies: {  }
+id: service_cards
+label: 'Services as large cards'
+icon_uuid: null
+icon_default: null
+description: 'Names and prices come from each service.'
+behavior_plugins: {  }

@@ -1,0 +1,31 @@
+uuid: 7a7a23f3-590d-42b5-966e-050007a38d22
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.cost_breakdown
+    - paragraphs.paragraphs_type.item_cost
+  module:
+    - entity_reference_revisions
+id: paragraph.cost_breakdown.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: cost_breakdown
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_cost: item_cost
+    negate: 0
+    target_bundles_drag_drop:
+      item_cost:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

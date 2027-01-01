@@ -1,0 +1,19 @@
+uuid: acb257de-ea51-4d83-a26b-03c85e0d4a81
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_anchor
+    - paragraphs.paragraphs_type.message_hero
+id: paragraph.message_hero.field_anchor
+field_name: field_anchor
+entity_type: paragraph
+bundle: message_hero
+label: 'Link name'
+description: 'Lets a link jump to this section. With the name "compare" the link ends in #compare. Leave it empty if you do not need it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

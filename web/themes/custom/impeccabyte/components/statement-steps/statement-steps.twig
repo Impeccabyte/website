@@ -1,0 +1,21 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="dark s-statement-steps">
+  <div class="wrap s-statement-steps__inner">
+    <h2 class="big s-statement-steps__heading">{{ heading }}</h2>
+    <ol class="list s-statement-steps__list">
+      {% for item in items %}
+        <li class="card s-statement-steps__item">
+          <span class="s-statement-steps__text">{{ loop.index }}</span>
+          <h3 class="title-lg s-statement-steps__item-heading">{{ item.heading }}</h3>
+          {% if item.text %}
+            <p class="body s-statement-steps__item-text">{{ item.text }}</p>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ol>
+    <div class="s-statement-steps__group">
+      {% for link in links %}
+        <a href="{{ link.url }}" class="ib-btn ib-btn--lg s-statement-steps__link">{{ link.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,9 @@
+uuid: c24c74ff-03e5-496e-9da3-07a40e8bbf2e
+langcode: en
+status: true
+dependencies: {  }
+name: 'Device brands'
+vid: device_brand
+description: 'The brands in the filter on the equipment page.'
+weight: 0
+new_revision: false

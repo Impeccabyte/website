@@ -1,0 +1,23 @@
+uuid: a7630df5-edf9-4a4d-a888-4319761310a5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.part_offer.field_art
+    - field.field.paragraph.part_offer.field_button
+    - field.field.paragraph.part_offer.field_heading
+    - field.field.paragraph.part_offer.field_service
+    - field.field.paragraph.part_offer.field_text
+    - paragraphs.paragraphs_type.part_offer
+id: paragraph.part_offer.default
+targetEntityType: paragraph
+bundle: part_offer
+mode: default
+content: {  }
+hidden:
+  field_art: true
+  field_button: true
+  field_heading: true
+  field_service: true
+  field_text: true
+  search_api_excerpt: true

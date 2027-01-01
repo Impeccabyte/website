@@ -1,0 +1,10 @@
+uuid: 714903b0-3b2f-4877-82f0-b4b7e2dbccda
+langcode: en
+status: true
+dependencies: {  }
+id: guide_series
+label: 'Guides: a series, step by step'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

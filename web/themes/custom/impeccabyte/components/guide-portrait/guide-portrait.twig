@@ -1,0 +1,7 @@
+<span class="s-guide-portrait {{ person.photo ? '' : bg(person.background ?: 'gold') }}" style="--size: {{ size|default(44) }}px">
+  {%- if person.photo -%}
+    <img src="{{ person.photo.url }}" width="{{ size }}" height="{{ size }}" alt="">
+  {%- else -%}
+    {{ art(person.art) }}
+  {%- endif -%}
+</span>

@@ -1,0 +1,24 @@
+uuid: 6aecc61e-f536-49a0-b1e7-c8296c507891
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_note
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.next_links
+  module:
+    - text
+id: paragraph.next_links.field_note
+field_name: field_note
+entity_type: paragraph
+bundle: next_links
+label: 'Text below'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

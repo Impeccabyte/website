@@ -1,0 +1,23 @@
+uuid: 1acbf1ba-effd-4a72-8828-46473dc9ddf6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_links
+    - paragraphs.paragraphs_type.person_hero
+  module:
+    - link
+id: paragraph.person_hero.field_links
+field_name: field_links
+entity_type: paragraph
+bundle: person_hero
+label: Buttons
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 17
+field_type: link

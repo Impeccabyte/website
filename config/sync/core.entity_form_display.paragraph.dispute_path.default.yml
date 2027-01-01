@@ -1,0 +1,62 @@
+uuid: a44217bf-3ec9-4050-934b-1e291b6a7456
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.dispute_path.field_anchor
+    - field.field.paragraph.dispute_path.field_heading
+    - field.field.paragraph.dispute_path.field_items
+    - field.field.paragraph.dispute_path.field_lead
+    - paragraphs.paragraphs_type.dispute_path
+  module:
+    - paragraphs
+id: paragraph.dispute_path.default
+targetEntityType: paragraph
+bundle: dispute_path
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_items:
+    type: paragraphs
+    weight: 2
+    region: content
+    settings:
+      title: Item
+      title_plural: Items
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: button
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_lead:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

@@ -1,0 +1,19 @@
+uuid: 307aaaed-42a0-460d-94d8-efaa9a51665a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_caption
+    - paragraphs.paragraphs_type.markup_parts
+id: paragraph.markup_parts.field_caption
+field_name: field_caption
+entity_type: paragraph
+bundle: markup_parts
+label: 'Small text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

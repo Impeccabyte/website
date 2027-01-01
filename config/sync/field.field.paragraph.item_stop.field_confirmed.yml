@@ -1,0 +1,21 @@
+uuid: faf62d77-3d12-4aed-9aba-ec16bc9373e0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_confirmed
+    - paragraphs.paragraphs_type.item_stop
+id: paragraph.item_stop.field_confirmed
+field_name: field_confirmed
+entity_type: paragraph
+bundle: item_stop
+label: Confirmed
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

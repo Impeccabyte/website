@@ -1,0 +1,10 @@
+uuid: 469f2efb-c952-4ec2-8298-e00086da3a67
+langcode: en
+status: true
+dependencies: {  }
+id: compare
+label: 'Comparison table'
+icon_uuid: null
+icon_default: null
+description: 'A table on wide screens and cards on phones.'
+behavior_plugins: {  }

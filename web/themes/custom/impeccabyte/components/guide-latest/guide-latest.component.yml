@@ -1,0 +1,9 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Guides: newest, with a topic filter"
+description: "Six at first. The button and the topics show the rest."
+group: Sections
+status: stable
+libraryOverrides:
+  dependencies:
+    - core/drupal
+    - core/once

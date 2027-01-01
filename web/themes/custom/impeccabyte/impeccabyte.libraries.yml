@@ -1,0 +1,46 @@
+global:
+  css:
+    base:
+      css/tokens.css: {}
+      css/base.css: {}
+    component:
+      css/ui.css: {}
+      css/page.css: {}
+    theme:
+      css/backgrounds.css: {}
+  dependencies:
+    - impeccabyte/motion
+
+motion:
+  js:
+    js/motion.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+
+finder:
+  js:
+    js/finder.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+
+peek:
+  js:
+    js/peek.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+
+getterms:
+  js:
+    https://gettermscdn.com/dist/js/embed.js: { type: external, minified: true, attributes: { defer: true } }
+
+lottie:
+  version: 5.x
+  license:
+    name: MIT
+    url: https://github.com/airbnb/lottie-web/blob/master/LICENSE.md
+    gpl-compatible: true
+  js:
+    js/vendor/lottie_light.min.js: { minified: true }

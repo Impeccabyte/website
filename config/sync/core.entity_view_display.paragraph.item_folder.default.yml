@@ -1,0 +1,21 @@
+uuid: 82ae7cb7-4843-42a8-819c-5f9712e10afe
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_folder.field_background
+    - field.field.paragraph.item_folder.field_heading
+    - field.field.paragraph.item_folder.field_label
+    - field.field.paragraph.item_folder.field_text
+    - paragraphs.paragraphs_type.item_folder
+id: paragraph.item_folder.default
+targetEntityType: paragraph
+bundle: item_folder
+mode: default
+content: {  }
+hidden:
+  field_background: true
+  field_heading: true
+  field_label: true
+  field_text: true
+  search_api_excerpt: true

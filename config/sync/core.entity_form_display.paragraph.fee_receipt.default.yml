@@ -1,0 +1,108 @@
+uuid: e9045bef-e8e5-40b2-acaa-d0966ebec9a1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.fee_receipt.field_anchor
+    - field.field.paragraph.fee_receipt.field_heading
+    - field.field.paragraph.fee_receipt.field_items
+    - field.field.paragraph.fee_receipt.field_note
+    - field.field.paragraph.fee_receipt.field_receipt_caption
+    - field.field.paragraph.fee_receipt.field_receipt_heading
+    - field.field.paragraph.fee_receipt.field_receipt_note
+    - field.field.paragraph.fee_receipt.field_total_label
+    - field.field.paragraph.fee_receipt.field_total_value
+    - paragraphs.paragraphs_type.fee_receipt
+  module:
+    - paragraphs
+    - text
+id: paragraph.fee_receipt.default
+targetEntityType: paragraph
+bundle: fee_receipt
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_items:
+    type: paragraphs
+    weight: 3
+    region: content
+    settings:
+      title: Item
+      title_plural: Items
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: button
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_note:
+    type: text_textarea
+    weight: 7
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_receipt_caption:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_receipt_heading:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_receipt_note:
+    type: string_textarea
+    weight: 6
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_total_label:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_total_value:
+    type: string_textfield
+    weight: 5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

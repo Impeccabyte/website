@@ -1,0 +1,133 @@
+@layer section {
+  .s-popular-devices {
+    .shelf {
+      display: grid;
+      grid-template-columns: repeat(4,minmax(0,1fr));
+    }
+    .shelf li {
+      display: flex;
+      flex-direction: column;
+    }
+    .shelf .ds {
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      height: 260px;
+    }
+    .shelf .ds img {
+      display: block;
+      height: 88%;
+      width: 84%;
+      object-fit: contain;
+      object-position: 50% 100%;
+    }
+    .shelf .bd {
+      height: 22px;
+      background: #5C1E0D;
+    }
+    .shelf li:first-child .bd {
+      border-radius: 6px 0 0 6px;
+    }
+    .shelf li:last-child .bd {
+      border-radius: 0 6px 6px 0;
+    }
+    .tagp {
+      position: relative;
+      flex: 1;
+      box-sizing: border-box;
+      margin: 30px 10px 0;
+      padding: 36px 22px 24px;
+      border-radius: 14px;
+      background: var(--white);
+    }
+    .tagp:before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: -32px;
+      width: 3px;
+      height: 46px;
+      margin-left: -1.5px;
+      background: #5C1E0D;
+    }
+    .tagp:after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 10px;
+      width: 12px;
+      height: 12px;
+      margin-left: -6px;
+      border-radius: 50%;
+      background: #5C1E0D;
+    }
+    @media (max-width: 1000px) {
+      .shelf {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        row-gap: 48px;
+      }
+      .shelf li:nth-child(2) .bd {
+        border-radius: 0 6px 6px 0;
+      }
+      .shelf li:nth-child(3) .bd {
+        border-radius: 6px 0 0 6px;
+      }
+      .shelf .ds {
+        height: 190px;
+      }
+    }
+    @media (max-width: 480px) {
+      .shelf .ds {
+        height: 130px;
+      }
+      .tagp {
+        margin-inline: 5px;
+        padding: 32px 12px 18px;
+        border-radius: 12px;
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-popular-devices {
+    background: #FADFD5;
+    .s-popular-devices__inner {
+      padding-block: clamp(72px, 8vw, 128px);
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+    .s-popular-devices__group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .s-popular-devices__heading {
+      font-size: clamp(40px, 6vw, 92px);
+    }
+    .s-popular-devices__link {
+      text-decoration: none;
+      background: var(--ink-900);
+      color: var(--white);
+    }
+    .s-popular-devices__group-2.is-small {
+      max-height: 46%;
+    }
+    .s-popular-devices__device-title {
+      margin: 0;
+      color: var(--ink-900);
+    }
+    .s-popular-devices__device-text {
+      margin: 8px 0 0;
+      color: var(--ink-700);
+    }
+    .s-popular-devices__note {
+      margin: 0;
+      color: var(--ink-900);
+      max-width: 76ch;
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{% set start = start_month|default(5) %}
+{% set months = ['January'|t, 'February'|t, 'March'|t, 'April'|t, 'May'|t, 'June'|t, 'July'|t, 'August'|t, 'September'|t, 'October'|t, 'November'|t, 'December'|t] %}
+{% set due = {} %}
+{% for item in items %}
+  {% set due = due|merge({('m' ~ item.month): (due['m' ~ item.month]|default([]))|merge([item])}) %}
+{% endfor %}
+{% set current = due['m' ~ start]|default([])|first %}
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-year-hero">
+  <div class="wrap s-year-hero__inner">
+    <div class="s-year-hero__group">
+      <h1 class="big s-year-hero__heading">{{ heading }}</h1>
+      <div class="s-year-hero__group-2">
+        {% if lead %}
+          <p class="lead s-year-hero__lead">{{ lead }}</p>
+        {% endif %}
+        <div class="s-year-hero__group-3">
+          {% for link in links %}
+            <a href="{{ link.url }}" class="ib-btn ib-btn--lg {{ loop.first ? 'ib-btn--primary' : '' }} s-year-hero__link">{{ link.title }}</a>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+    <div class="plan s-year-hero__plan">
+      <div class="mos" role="group" aria-label="{{ label }}">
+        {% for month in months %}
+          {% set dates = due['m' ~ loop.index]|default([]) %}
+          {% set first = dates|first %}
+          <button type="button" class="mo" aria-pressed="{{ loop.index == start ? 'true' : 'false' }}" data-month="{{ month }}" data-day="{{ first.day|default('–') }}" data-what="{{ first.heading|default('Nothing due'|t) }}" data-note="{{ first ? first.text : empty_text }}">
+            <span>{{ month }}</span>
+            {% if dates %}
+              <span class="s-year-hero__text">
+                {{ art('mark-current', 's-year-hero__mark-current') }}
+                <small>{{ dates|length }} {{ 'due'|t }}</small>
+              </span>
+            {% else %}
+              <small>{{ 'Nothing due'|t }}</small>
+            {% endif %}
+          </button>
+        {% endfor %}
+      </div>
+      <div class="tear0 page1" aria-live="polite">
+        <p class="title-lg s-year-hero__text-2"><span data-slot="month">{{ months[start - 1] }}</span> {{ year }}</p>
+        <p class="s-year-hero__text-3" data-slot="day">{{ current.day|default('–') }}</p>
+        <p class="title-lg s-year-hero__text-2" data-slot="what">{{ current.heading|default('Nothing due'|t) }}</p>
+        <p class="body s-year-hero__text-4" data-slot="note">{{ current ? current.text : empty_text }}</p>
+      </div>
+    </div>
+    {% if caption %}
+      <p class="body-sm s-year-hero__caption">{{ caption }}</p>
+    {% endif %}
+  </div>
+  {{ art('scene-sunrise', 'scene s-year-hero__art') }}
+</section>

@@ -1,0 +1,10 @@
+uuid: a88ba317-2843-4576-8c68-f4394f7377c1
+langcode: en
+status: true
+dependencies: {  }
+id: item_picture_card
+label: 'Card with a drawing'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

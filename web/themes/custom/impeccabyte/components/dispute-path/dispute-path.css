@@ -1,0 +1,111 @@
+@layer section {
+  .s-dispute-path {
+    .dp {
+      position: relative;
+      display: grid;
+      align-items: start;
+      grid-template-columns: repeat(3,minmax(0,1fr));
+      gap: clamp(28px,5vw,80px);
+    }
+    .dpw {
+      position: relative;
+    }
+    .dpw>svg {
+      position: absolute;
+      left: -60px;
+      top: 0;
+      width: calc(100% + 120px);
+      height: 100%;
+    }
+    .dp li {
+      position: relative;
+      box-sizing: border-box;
+      padding: 28px;
+      border-radius: 24px;
+      background: var(--white);
+    }
+    .dp li:nth-of-type(2) {
+      margin-top: 88px;
+    }
+    .dp li:nth-of-type(3) {
+      margin-top: 176px;
+    }
+    .dp>li:before {
+      display: none;
+    }
+    @media (max-width: 860px) {
+      .dp {
+        grid-template-columns: minmax(0,1fr);
+        gap: 20px;
+        padding-left: 40px;
+      }
+      .dp:before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 20px;
+        border-radius: 10px;
+        background: var(--ink-900);
+      }
+      .dpw>svg {
+        display: none;
+      }
+      .dp:after {
+        content: "";
+        position: absolute;
+        left: 9px;
+        top: 14px;
+        bottom: 14px;
+        border-left: 3px dashed #F2C25C;
+      }
+      .dp li {
+        margin-top: 0!important;
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-dispute-path {
+    overflow: hidden;
+    background: #FADFD5;
+    .s-dispute-path__inner {
+      padding-block: clamp(72px, 8vw, 128px);
+      display: flex;
+      flex-direction: column;
+      gap: clamp(36px, 4vw, 56px);
+    }
+    .s-dispute-path__group {
+      max-width: 980px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .s-dispute-path__heading {
+      font-size: clamp(40px, 6vw, 92px);
+    }
+    .s-dispute-path__lead {
+      margin: 0;
+      max-width: 52ch;
+      color: var(--ink-700);
+    }
+    .s-dispute-path__item-art {
+      display: block;
+      width: 104px;
+    }
+    li:nth-child(3) .s-dispute-path__item-art {
+      width: 120px;
+      height: 104px;
+    }
+    .s-dispute-path__item-heading {
+      margin: 24px 0 8px;
+      color: var(--text-strong);
+    }
+    .s-dispute-path__item-text {
+      margin: 0;
+      color: var(--ink-700);
+    }
+  }
+}

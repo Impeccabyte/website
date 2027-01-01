@@ -1,0 +1,121 @@
+@layer section {
+  .s-timing {
+    .tm {
+      display: grid;
+      grid-template-columns: 5fr 4fr 4fr;
+      gap: 16px;
+    }
+    .tm>* {
+      box-sizing: border-box;
+      padding: clamp(24px,2.6vw,38px);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      border-radius: 28px;
+      background: var(--white);
+    }
+    .tm .a {
+      grid-row: span 2;
+      justify-content: space-between;
+      background: var(--ink-900);
+    }
+    .tm .b {
+      grid-column: span 2;
+      justify-content: center;
+    }
+    .wk {
+      display: grid;
+      grid-template-columns: repeat(7,minmax(0,1fr));
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .wk i {
+      height: clamp(54px,7.4vw,112px);
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: #FBDD92;
+      font: 500 clamp(15px,1.6vw,22px) var(--font-sans);
+      color: var(--ink-900);
+    }
+    .wk i:nth-child(n+6) {
+      background: var(--ink-900);
+      color: var(--white);
+    }
+    @media (max-width: 380px) {
+      .wk {
+        gap: 3px;
+      }
+      .wk i {
+        font-size: 12px;
+        border-radius: 8px;
+      }
+    }
+    @media (max-width: 860px) {
+      .tm {
+        grid-template-columns: minmax(0,1fr);
+      }
+      .tm .a,
+      .tm .b {
+        grid-area: auto;
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-timing {
+    background: #FBDD92;
+    .s-timing__inner {
+      padding-block: clamp(72px, 8vw, 128px);
+      display: flex;
+      flex-direction: column;
+      gap: clamp(32px, 4vw, 56px);
+    }
+    .s-timing__heading {
+      font-size: clamp(42px, 7vw, 108px);
+    }
+    .s-timing__art {
+      display: block;
+      width: clamp(140px, 14vw, 200px);
+    }
+    .s-timing__group {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .s-timing__item-heading {
+      margin: 0;
+      color: var(--white);
+      font-size: clamp(28px, 2.9vw, 40px);
+      font-weight: 400;
+    }
+    .s-timing__text {
+      margin: 0;
+      color: #D9E0E4;
+    }
+  }
+}
+
+@layer detail {
+  .s-timing .s-timing__plain {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    .s-timing__item-heading {
+      font-size: 28px;
+      font-weight: 450;
+      color: var(--text-strong);
+    }
+    .s-timing__text {
+      color: var(--ink-700);
+    }
+  }
+}
+
+@layer detail {
+  .s-timing .s-timing__group .s-timing__text + .s-timing__text {
+    color: var(--white);
+  }
+}

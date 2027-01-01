@@ -1,0 +1,92 @@
+@layer section {
+  .s-service-cards {
+    .big3 {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr 1fr;
+      gap: 16px;
+    }
+    .big3 a {
+      box-sizing: border-box;
+      min-height: 340px;
+      padding: clamp(24px,2.6vw,38px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      border-radius: 32px;
+      color: var(--ink-900);
+      text-decoration: none;
+      transition: transform .25s;
+    }
+    .big3 a:hover {
+      transform: translateY(-6px);
+      color: var(--ink-900);
+    }
+    @media (max-width: 860px) {
+      .big3 {
+        grid-template-columns: minmax(0,1fr);
+      }
+      .big3 a {
+        min-height: 210px;
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-service-cards {
+    padding-block: clamp(72px, 8vw, 128px);
+    .s-service-cards__group {
+      margin-bottom: clamp(28px, 3vw, 48px);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px 32px;
+    }
+    .s-service-cards__heading {
+      font-size: clamp(44px, 6.4vw, 100px);
+    }
+    .s-service-cards__lead {
+      margin: 0;
+      color: var(--ink-700);
+    }
+    .s-service-cards__service:nth-child(1) {
+      background: #F2C25C;
+    }
+    .s-service-cards__service:nth-child(2) {
+      background: #9CC3B2;
+    }
+    .s-service-cards__service:nth-child(3) {
+      background: #FADFD5;
+    }
+    .s-service-cards__text {
+      align-self: flex-end;
+    }
+    .s-service-cards__art {
+      width: 26px;
+      height: 26px;
+      flex: 0 0 auto;
+    }
+    .s-service-cards__service-title {
+      display: block;
+      font-size: clamp(28px, 3.3vw, 48px);
+      line-height: 1.02;
+      letter-spacing: -.03em;
+    }
+    .s-service-cards__service-summary {
+      display: block;
+      margin: 10px 0 20px;
+    }
+    .s-service-cards__service-price {
+      font-size: 30px;
+      line-height: 1.1;
+      letter-spacing: -.02em;
+      color: var(--ink-900);
+    }
+    .s-service-cards__service-price-note {
+      letter-spacing: 0;
+      color: var(--ink-900);
+    }
+  }
+}

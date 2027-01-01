@@ -1,0 +1,10 @@
+uuid: a2964fc1-31e3-44b9-be7c-6f7b11eea30d
+langcode: en
+status: true
+dependencies: {  }
+id: specialty_hero
+label: 'Hero: a folder'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,19 @@
+uuid: 2573db29-9dbd-4f24-83f3-b9dfe030d664
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_value
+    - taxonomy.vocabulary.rates
+id: taxonomy_term.rates.field_value
+field_name: field_value
+entity_type: taxonomy_term
+bundle: rates
+label: 'Rate or fee'
+description: 'For example: 3.20% + 5¢'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,24 @@
+uuid: 939c756b-a538-49de-a82a-2b478b6e32b4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_note
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.text
+  module:
+    - text
+id: paragraph.text.field_note
+field_name: field_note
+entity_type: paragraph
+bundle: text
+label: Text
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

@@ -1,0 +1,17 @@
+uuid: 433b33cc-cdb3-4641-9ad6-dbc90a8f7f46
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_source.field_label
+    - field.field.paragraph.item_source.field_link
+    - paragraphs.paragraphs_type.item_source
+id: paragraph.item_source.default
+targetEntityType: paragraph
+bundle: item_source
+mode: default
+content: {  }
+hidden:
+  field_label: true
+  field_link: true
+  search_api_excerpt: true

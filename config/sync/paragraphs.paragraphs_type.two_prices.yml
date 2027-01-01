@@ -1,0 +1,10 @@
+uuid: 5c3228da-a0d1-4e0f-8d1e-98e9cf481f31
+langcode: en
+status: true
+dependencies: {  }
+id: two_prices
+label: 'Price tag with two sides'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

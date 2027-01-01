@@ -1,0 +1,31 @@
+uuid: 4356ab0f-1dcb-4561-8868-ef636815e241
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.item_device_card
+    - paragraphs.paragraphs_type.readers
+  module:
+    - entity_reference_revisions
+id: paragraph.readers.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: readers
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_device_card: item_device_card
+    negate: 0
+    target_bundles_drag_drop:
+      item_device_card:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

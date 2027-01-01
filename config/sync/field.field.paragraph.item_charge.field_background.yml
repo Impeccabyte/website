@@ -1,0 +1,21 @@
+uuid: 858761a2-2d31-4478-a925-63076c616201
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background
+    - paragraphs.paragraphs_type.item_charge
+  module:
+    - options
+id: paragraph.item_charge.field_background
+field_name: field_background
+entity_type: paragraph
+bundle: item_charge
+label: 'Background color'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

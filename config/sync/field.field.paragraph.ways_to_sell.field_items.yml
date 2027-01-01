@@ -1,0 +1,31 @@
+uuid: 1ef672d5-975b-4a39-a2d5-b9092212dc5e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.item_way
+    - paragraphs.paragraphs_type.ways_to_sell
+  module:
+    - entity_reference_revisions
+id: paragraph.ways_to_sell.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: ways_to_sell
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_way: item_way
+    negate: 0
+    target_bundles_drag_drop:
+      item_way:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

@@ -1,0 +1,72 @@
+uuid: 5a718f0d-ae99-49a1-899c-2f552a79b4f4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.compare.field_anchor
+    - field.field.paragraph.compare.field_heading
+    - field.field.paragraph.compare.field_items
+    - field.field.paragraph.compare.field_note
+    - field.field.paragraph.compare.field_rows
+    - paragraphs.paragraphs_type.compare
+  module:
+    - paragraphs
+    - text
+id: paragraph.compare.default
+targetEntityType: paragraph
+bundle: compare
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_items:
+    type: paragraphs
+    weight: 2
+    region: content
+    settings:
+      title: Item
+      title_plural: Items
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: button
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_note:
+    type: text_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_rows:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

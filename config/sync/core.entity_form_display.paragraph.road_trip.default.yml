@@ -1,0 +1,81 @@
+uuid: 05fcf1be-f252-4177-b4f3-988f4d84d28e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.road_trip.field_anchor
+    - field.field.paragraph.road_trip.field_heading
+    - field.field.paragraph.road_trip.field_items
+    - field.field.paragraph.road_trip.field_label
+    - field.field.paragraph.road_trip.field_lead
+    - field.field.paragraph.road_trip.field_note
+    - paragraphs.paragraphs_type.road_trip
+  module:
+    - paragraphs
+    - text
+id: paragraph.road_trip.default
+targetEntityType: paragraph
+bundle: road_trip
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_items:
+    type: paragraphs
+    weight: 3
+    region: content
+    settings:
+      title: Item
+      title_plural: Items
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: button
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_label:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_lead:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_note:
+    type: text_textarea
+    weight: 4
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

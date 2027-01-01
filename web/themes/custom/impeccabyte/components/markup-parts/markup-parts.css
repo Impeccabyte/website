@@ -1,0 +1,52 @@
+@layer detail {
+  .s-markup-parts {
+    padding-block: clamp(72px, 8vw, 128px);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+    gap: 48px clamp(40px, 7vw, 120px);
+    align-items: center;
+    .s-markup-parts__art {
+      display: block;
+      width: min(100%, 440px);
+      margin: 0 auto;
+    }
+    .s-markup-parts__caption {
+      margin: 20px 0 0;
+      text-align: center;
+      color: var(--ink-600);
+    }
+    .s-markup-parts__group {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+    .s-markup-parts__heading {
+      font-size: clamp(38px, 5vw, 76px);
+    }
+    .s-markup-parts__list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .s-markup-parts__item {
+      display: flex;
+      gap: 18px;
+    }
+    .s-markup-parts__text {
+      flex: 0 0 auto;
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border-radius: 9px;
+      color: #101A20;
+    }
+    .s-markup-parts__text.on-dark {
+      color: #fff;
+    }
+    .s-markup-parts__item-heading {
+      display: block;
+      color: var(--text-strong);
+    }
+  }
+}

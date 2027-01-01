@@ -1,0 +1,19 @@
+uuid: 7c4bef5c-29f5-4e4e-8676-cca8ea111985
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.account_flow
+id: paragraph.account_flow.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: account_flow
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

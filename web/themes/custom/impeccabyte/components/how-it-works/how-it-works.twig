@@ -1,0 +1,21 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-how-it-works">
+  <div class="wrap s-how-it-works__inner">
+    <h2 class="big s-how-it-works__heading">{{ heading }}</h2>
+    <ol class="list along">
+      {% for item in items %}
+        <li>
+          <div class="pc">
+            {{ art(item.art, 's-how-it-works__item-art') }}
+          </div>
+          <div class="bd"></div>
+          <div class="tt">
+            <h3 class="h3 s-how-it-works__item-heading">{{ item.heading }}</h3>
+            {% if item.text %}
+              <p class="body s-how-it-works__item-text">{{ item.text }}</p>
+            {% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>

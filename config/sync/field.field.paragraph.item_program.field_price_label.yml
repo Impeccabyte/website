@@ -1,0 +1,19 @@
+uuid: ff4cd753-5592-43f9-aba0-3aa578a90d3b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_price_label
+    - paragraphs.paragraphs_type.item_program
+id: paragraph.item_program.field_price_label
+field_name: field_price_label
+entity_type: paragraph
+bundle: item_program
+label: 'Words before the price'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

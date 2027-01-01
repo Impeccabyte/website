@@ -1,0 +1,10 @@
+uuid: 4991f012-1ddf-4535-811e-6962f5926b4b
+langcode: en
+status: true
+dependencies: {  }
+id: folders
+label: 'Steps as folders'
+icon_uuid: null
+icon_default: null
+description: 'Works best with four.'
+behavior_plugins: {  }

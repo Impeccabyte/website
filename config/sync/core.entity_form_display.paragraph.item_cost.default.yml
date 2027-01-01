@@ -1,0 +1,32 @@
+uuid: fd3f1022-a505-40f3-93c8-f406c611a952
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_cost.field_label
+    - field.field.paragraph.item_cost.field_price
+    - paragraphs.paragraphs_type.item_cost
+id: paragraph.item_cost.default
+targetEntityType: paragraph
+bundle: item_cost
+mode: default
+content:
+  field_label:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_price:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

@@ -1,0 +1,25 @@
+uuid: 918b5598-d399-4dcf-a3b5-b5c45dbb9986
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.road_trip.field_anchor
+    - field.field.paragraph.road_trip.field_heading
+    - field.field.paragraph.road_trip.field_items
+    - field.field.paragraph.road_trip.field_label
+    - field.field.paragraph.road_trip.field_lead
+    - field.field.paragraph.road_trip.field_note
+    - paragraphs.paragraphs_type.road_trip
+id: paragraph.road_trip.default
+targetEntityType: paragraph
+bundle: road_trip
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_label: true
+  field_lead: true
+  field_note: true
+  search_api_excerpt: true

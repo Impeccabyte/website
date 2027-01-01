@@ -1,0 +1,10 @@
+uuid: 545784c5-49c0-444d-bb74-679f1a5ecc73
+langcode: en
+status: true
+dependencies: {  }
+id: rate_rows
+label: 'Pricing programs'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

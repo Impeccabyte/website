@@ -1,0 +1,181 @@
+@layer section {
+  .s-person-hero {
+    .pl {
+      transition: opacity .4s,visibility .4s;
+    }
+    .pl[data-on=false] {
+      opacity: 0;
+      visibility: hidden;
+    }
+    .pick {
+      display: grid;
+      grid-template-columns: auto minmax(0,1fr);
+      gap: 24px clamp(32px,5vw,88px);
+      align-items: center;
+    }
+    .pick .bt {
+      display: flex;
+      gap: 8px;
+      padding: 6px;
+      border-radius: 18px;
+      background: #2C3B44;
+    }
+    .pick button {
+      min-height: 56px;
+      padding: 0 24px;
+      border: 0;
+      border-radius: 13px;
+      background: transparent;
+      color: var(--white);
+      font: 500 17px var(--font-sans);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+    .pick button:hover {
+      background: #465761;
+    }
+    .pick button[aria-pressed=true] {
+      background: #F2C25C;
+      color: var(--ink-900);
+    }
+    .pick button i {
+      display: none;
+    }
+    .pick button[aria-pressed=true] i {
+      display: block;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      background: var(--brand);
+    }
+    @media (max-width: 1240px) {
+      .pick {
+        grid-template-columns: minmax(0,1fr);
+      }
+    }
+    @media (min-width: 601px) {
+      .pick .bt {
+        justify-self: start;
+      }
+    }
+    @media (max-width: 600px) {
+      .pick .bt {
+        gap: 4px;
+        padding: 4px;
+      }
+      .pick button {
+        flex: 1 1 0;
+        min-width: 0;
+        padding: 6px 4px;
+        font-size: 15px;
+        line-height: 1.2;
+        flex-direction: column;
+        gap: 4px;
+      }
+      .pick button[aria-pressed=true] i {
+        width: 18px;
+        height: 5px;
+      }
+    }
+    .dark .pick button:focus-visible {
+      outline-offset: 2px;
+    }
+    .say {
+      display: grid;
+      grid-template-columns: auto minmax(0,1fr);
+      gap: 6px 36px;
+      align-items: center;
+      min-height: 96px;
+    }
+    @media (max-width: 600px) {
+      .say {
+        grid-template-columns: minmax(0,1fr);
+        min-height: 190px;
+        align-content: start;
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-person-hero {
+    background: #F7DC9C;
+    overflow: hidden;
+    .s-person-hero__inner {
+      padding-block: 20px clamp(28px, 2.6vw, 40px);
+    }
+    .s-person-hero__back {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--ink-900);
+    }
+    .s-person-hero__iconback {
+      width: 16px;
+      height: 16px;
+      flex: 0 0 auto;
+    }
+    .s-person-hero__heading {
+      margin-top: 8px;
+      font-size: clamp(48px, 8vw, 118px);
+      line-height: .94;
+    }
+    .s-person-hero__group {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px 40px;
+    }
+    .s-person-hero__lead {
+      margin: 0;
+      max-width: 46ch;
+      color: var(--ink-900);
+    }
+    .s-person-hero__group-2 {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .s-person-hero__link {
+      text-decoration: none;
+      color: var(--on-brand);
+    }
+    .s-person-hero__link:nth-child(n + 2) {
+      text-decoration: none;
+      background: var(--white);
+      color: var(--ink-900);
+    }
+    .s-person-hero__art {
+      height: clamp(320px, 28.6vw, 760px);
+    }
+    .s-person-hero__group-3 {
+      margin-top: -2px;
+      background: var(--ink-900);
+    }
+    .s-person-hero__pick {
+      padding-block: 16px 36px;
+    }
+    .s-person-hero__text {
+      margin: 0;
+      color: var(--white);
+    }
+    .s-person-hero__device {
+      display: block;
+      font-size: clamp(30px, 2.9vw, 44px);
+      line-height: 1.05;
+      letter-spacing: -.035em;
+      color: #F2C25C;
+    }
+    .s-person-hero__text-2 {
+      margin: 0;
+      max-width: 46ch;
+      color: #D9E0E4;
+    }
+  }
+}

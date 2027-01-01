@@ -1,0 +1,33 @@
+uuid: 5cf09741-32e3-4531-b51c-e2f6395a9a06
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_search_group
+field_name: field_search_group
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: services
+      label: Services
+    -
+      value: payments
+      label: Payments
+    -
+      value: company
+      label: Company
+    -
+      value: hidden
+      label: 'None. Keep this page out of search engines, the site search and the site map'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

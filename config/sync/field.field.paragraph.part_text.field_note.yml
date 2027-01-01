@@ -1,0 +1,24 @@
+uuid: 7cbe4173-c2f6-49c1-88f1-bf2cc6f0f7fe
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_note
+    - filter.format.guide
+    - paragraphs.paragraphs_type.part_text
+  module:
+    - text
+id: paragraph.part_text.field_note
+field_name: field_note
+entity_type: paragraph
+bundle: part_text
+label: Text
+description: 'Every "Heading 2" shows up under "On this page". Tables are fine too.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - guide
+field_type: text_long

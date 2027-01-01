@@ -1,0 +1,10 @@
+uuid: 28decc44-2a75-4b17-a605-f928e1b58116
+langcode: en
+status: true
+dependencies: {  }
+id: next_links
+label: 'A few places to go next'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

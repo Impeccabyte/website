@@ -1,0 +1,55 @@
+uuid: 308c4ee3-a42b-45bc-8297-054f9e49161a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_device_card.field_art
+    - field.field.paragraph.item_device_card.field_background
+    - field.field.paragraph.item_device_card.field_caption
+    - field.field.paragraph.item_device_card.field_heading
+    - field.field.paragraph.item_device_card.field_text
+    - paragraphs.paragraphs_type.item_device_card
+id: paragraph.item_device_card.default
+targetEntityType: paragraph
+bundle: item_device_card
+mode: default
+content:
+  field_art:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_background:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_caption:
+    type: string_textarea
+    weight: 4
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_text:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

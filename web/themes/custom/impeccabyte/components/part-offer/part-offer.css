@@ -1,0 +1,35 @@
+@layer detail {
+  .s-part-offer {
+    --pad: clamp(22px, 2.6vw, 36px);
+    margin: 2.4em 0;
+    padding: var(--pad);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 190px;
+    gap: 20px;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 24px;
+    h3 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 2.2vw, 32px);
+      letter-spacing: -.03em;
+      line-height: 1.25;
+    }
+    p {
+      margin: 0 0 18px;
+      color: var(--ink-900);
+    }
+    > svg {
+      display: block;
+      width: 100%;
+      align-self: end;
+      margin-bottom: calc(-1 * var(--pad));
+    }
+    @media (max-width: 560px) {
+      grid-template-columns: minmax(0, 1fr);
+      > svg {
+        display: none;
+      }
+    }
+  }
+}

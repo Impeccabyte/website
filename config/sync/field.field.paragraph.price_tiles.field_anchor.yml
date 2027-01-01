@@ -1,0 +1,19 @@
+uuid: da95a95c-822a-4830-8cab-6446c5654da6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_anchor
+    - paragraphs.paragraphs_type.price_tiles
+id: paragraph.price_tiles.field_anchor
+field_name: field_anchor
+entity_type: paragraph
+bundle: price_tiles
+label: 'Link name'
+description: 'Lets a link jump to this section. With the name "compare" the link ends in #compare. Leave it empty if you do not need it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

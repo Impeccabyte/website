@@ -1,0 +1,31 @@
+uuid: 2fd62158-845b-4c09-b23f-427a5d60e9bc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_notes
+    - paragraphs.paragraphs_type.home_hero
+    - paragraphs.paragraphs_type.item_check
+  module:
+    - entity_reference_revisions
+id: paragraph.home_hero.field_notes
+field_name: field_notes
+entity_type: paragraph
+bundle: home_hero
+label: 'Notes in the drawing'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_check: item_check
+    negate: 0
+    target_bundles_drag_drop:
+      item_check:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

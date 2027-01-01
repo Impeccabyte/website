@@ -1,0 +1,13 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-closing-art">
+  <div class="wrap hlp">
+    <div class="s-closing-art__group">
+      <h2 class="big s-closing-art__heading">{{ heading }}</h2>
+      <div class="s-closing-art__group-2">
+        {% for link in links %}
+          <a href="{{ link.url }}" class="ib-btn ib-btn--lg s-closing-art__link">{{ link.title }}</a>
+        {% endfor %}
+      </div>
+    </div>
+    {{ art(art, 's-closing-art__art') }}
+  </div>
+</section>

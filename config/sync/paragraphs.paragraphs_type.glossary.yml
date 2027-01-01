@@ -1,0 +1,10 @@
+uuid: 48643d1c-6c40-46e5-8d36-cbe182db07c3
+langcode: en
+status: true
+dependencies: {  }
+id: glossary
+label: 'Words worth knowing'
+icon_uuid: null
+icon_default: null
+description: 'Lists every word under Structure, Taxonomy, Words worth knowing.'
+behavior_plugins: {  }

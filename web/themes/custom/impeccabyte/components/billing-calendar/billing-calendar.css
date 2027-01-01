@@ -1,0 +1,130 @@
+@layer section {
+  .s-billing-calendar {
+    .bill {
+      display: grid;
+      grid-template-columns: minmax(0,1.2fr) minmax(0,1fr);
+      gap: clamp(36px,5vw,88px);
+      align-items: center;
+    }
+    @media (max-width: 1000px) {
+      .bill {
+        grid-template-columns: minmax(0,1fr);
+      }
+    }
+    .cal {
+      padding: clamp(16px,2.4vw,36px);
+      border-radius: 32px;
+      background: var(--white);
+      color: var(--ink-900);
+    }
+    .cal .g {
+      display: grid;
+      grid-template-columns: repeat(7,minmax(0,1fr));
+      gap: clamp(4px,.6vw,8px);
+    }
+    .cal .d {
+      box-sizing: border-box;
+      min-height: clamp(46px,6.2vw,92px);
+      padding: clamp(5px,.7vw,10px);
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 500;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: var(--ink-900);
+    }
+    .cal .d:not(.on) {
+      background: #FDF3EF;
+    }
+    .cal .k {
+      font-size: clamp(13px,1.5vw,20px);
+      font-weight: 600;
+      letter-spacing: -.02em;
+      line-height: 1.1;
+    }
+    .cal .w {
+      text-align: center;
+      font-size: 14px;
+      font-weight: 500;
+      padding-bottom: 4px;
+    }
+    @media (max-width: 600px) {
+      .cal .k {
+        display: none;
+      }
+      .cal .d.on:after {
+        content: attr(data-n);
+        align-self: flex-end;
+        font-size: 13px;
+        font-weight: 700;
+      }
+    }
+    .key li {
+      display: grid;
+      grid-template-columns: 44px minmax(0,1fr);
+      gap: 16px;
+    }
+    .key .n {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 18px;
+      color: var(--ink-900);
+    }
+  }
+}
+
+@layer detail {
+  .s-billing-calendar {
+    background: #FDEDE5;
+    .s-billing-calendar__inner {
+      padding-block: clamp(72px, 8vw, 128px);
+      display: flex;
+      flex-direction: column;
+      gap: clamp(36px, 4.4vw, 64px);
+    }
+    .s-billing-calendar__group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      text-align: center;
+    }
+    .s-billing-calendar__heading {
+      font-size: clamp(40px, 6vw, 92px);
+      max-width: 11em;
+    }
+    .s-billing-calendar__lead {
+      margin: 0;
+      max-width: 48ch;
+      color: var(--ink-700);
+    }
+    .s-billing-calendar__group-2 {
+      margin-bottom: 20px;
+      font-size: clamp(30px, 3.6vw, 54px);
+      letter-spacing: -.035em;
+      line-height: 1;
+    }
+    .s-billing-calendar__caption {
+      margin: 16px 0 0;
+      color: var(--ink-900);
+    }
+    .s-billing-calendar__key {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .s-billing-calendar__item-heading {
+      margin: 0 0 4px;
+      color: var(--ink-900);
+    }
+    .s-billing-calendar__item-text {
+      margin: 0;
+      color: var(--ink-700);
+    }
+  }
+}

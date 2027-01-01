@@ -1,0 +1,21 @@
+uuid: d31df5d1-be04-4a81-b059-fb47776a8f05
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.fork.field_anchor
+    - field.field.paragraph.fork.field_heading
+    - field.field.paragraph.fork.field_items
+    - field.field.paragraph.fork.field_lead
+    - paragraphs.paragraphs_type.fork
+id: paragraph.fork.default
+targetEntityType: paragraph
+bundle: fork
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  search_api_excerpt: true

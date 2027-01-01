@@ -1,0 +1,24 @@
+uuid: f6d99b4e-ed71-4de9-a789-fa50fa58bb53
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_photo
+    - media.type.image
+    - node.type.guide
+id: node.guide.field_photo
+field_name: field_photo
+entity_type: node
+bundle: guide
+label: 'Or a cover photo'
+description: 'Takes the place of the drawing. Wide photos look best, 3 to 2.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+field_type: entity_reference

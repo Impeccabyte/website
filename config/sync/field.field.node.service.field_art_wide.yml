@@ -1,0 +1,21 @@
+uuid: 7f8c7ae5-26e9-4a82-bb73-6747748cf001
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_art_wide
+    - node.type.service
+  module:
+    - options
+id: node.service.field_art_wide
+field_name: field_art_wide
+entity_type: node
+bundle: service
+label: 'Drawing on a wide card'
+description: 'From "Services, cards". Only the section "Services with wide drawings" uses it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

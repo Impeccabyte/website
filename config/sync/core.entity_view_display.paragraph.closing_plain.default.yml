@@ -1,0 +1,23 @@
+uuid: f6a376db-803f-4523-ac54-9067deca5eb0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.closing_plain.field_anchor
+    - field.field.paragraph.closing_plain.field_background
+    - field.field.paragraph.closing_plain.field_heading
+    - field.field.paragraph.closing_plain.field_lead
+    - field.field.paragraph.closing_plain.field_links
+    - paragraphs.paragraphs_type.closing_plain
+id: paragraph.closing_plain.default
+targetEntityType: paragraph
+bundle: closing_plain
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_background: true
+  field_heading: true
+  field_lead: true
+  field_links: true
+  search_api_excerpt: true

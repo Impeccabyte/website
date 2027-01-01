@@ -1,0 +1,27 @@
+uuid: 4c999b64-21a1-4069-9096-192cf99dac3b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_checked_by
+    - node.type.author
+    - node.type.guide
+id: node.guide.field_checked_by
+field_name: field_checked_by
+entity_type: node
+bundle: guide
+label: 'Checked by'
+description: 'Someone other than the writer.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      author: author
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

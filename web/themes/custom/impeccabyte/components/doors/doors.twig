@@ -1,0 +1,21 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-doors">
+  <h2 class="big s-doors__heading">{{ heading }}</h2>
+  <ul class="list doors">
+    {% for item in items %}
+      <li>
+        <a href="{{ item.link.url }}" class="{{ bg(item.background) }}">
+          {{ art(item.art, 's-doors__item-art') }}
+          <span>
+            <span class="h3 s-doors__item-heading">{{ item.heading }}</span>
+            {% if item.text %}
+              <span class="body-sm s-doors__item-text">{{ item.text }}</span>
+            {% endif %}
+          </span>
+          <span class="go">
+            {{ art('icon-corner', 's-doors__art') }}
+          </span>
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

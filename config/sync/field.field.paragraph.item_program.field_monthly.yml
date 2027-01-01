@@ -1,0 +1,19 @@
+uuid: 8498dbe0-b6ff-45d5-bc4d-3a8a679d1a0b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_monthly
+    - paragraphs.paragraphs_type.item_program
+id: paragraph.item_program.field_monthly
+field_name: field_monthly
+entity_type: paragraph
+bundle: item_program
+label: 'Monthly price'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

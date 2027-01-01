@@ -1,0 +1,21 @@
+uuid: 1555d9c3-8160-4431-943e-0566471af93e
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_band_heading
+field_name: field_band_heading
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

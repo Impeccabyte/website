@@ -1,0 +1,19 @@
+uuid: aeace23f-4c02-4480-933a-324927b800d2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_anchor
+    - paragraphs.paragraphs_type.road_trip
+id: paragraph.road_trip.field_anchor
+field_name: field_anchor
+entity_type: paragraph
+bundle: road_trip
+label: 'Link name'
+description: 'Lets a link jump to this section. With the name "compare" the link ends in #compare. Leave it empty if you do not need it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

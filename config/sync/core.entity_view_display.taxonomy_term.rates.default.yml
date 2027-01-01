@@ -1,0 +1,26 @@
+uuid: 8d5767e7-be9c-4956-bc51-059e9110a83f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.rates.field_key
+    - field.field.taxonomy_term.rates.field_value
+    - taxonomy.vocabulary.rates
+  module:
+    - text
+id: taxonomy_term.rates.default
+targetEntityType: taxonomy_term
+bundle: rates
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_key: true
+  field_value: true
+  search_api_excerpt: true

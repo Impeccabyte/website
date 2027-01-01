@@ -1,0 +1,19 @@
+uuid: 5f87d3e4-e0fb-46bd-a1ba-a79ba2f9dcb0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lead
+    - paragraphs.paragraphs_type.deposits_hero
+id: paragraph.deposits_hero.field_lead
+field_name: field_lead
+entity_type: paragraph
+bundle: deposits_hero
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

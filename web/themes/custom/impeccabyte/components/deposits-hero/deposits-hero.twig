@@ -1,0 +1,31 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="dark lit s-deposits-hero">
+  <div class="wrap s-deposits-hero__inner">
+    {% if back %}
+      <a href="{{ back.url }}" class="label link s-deposits-hero__back">{{ art('icon-back', 's-deposits-hero__iconback') }}{{ back.title }}</a>
+    {% endif %}
+    <div class="s-deposits-hero__group">
+      <h1 class="big s-deposits-hero__heading">{{ heading }}</h1>
+      <div class="s-deposits-hero__group-2">
+        {% if lead %}
+          <p class="lead s-deposits-hero__lead">{{ lead }}</p>
+        {% endif %}
+        {% if link %}
+          <a href="{{ link.url }}" class="ib-btn ib-btn--lg ib-btn--primary s-deposits-hero__link">{{ link.title }}</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+  <ol class="list pan">
+    {% for item in items %}
+      <li>
+        {{ art(item.art, 's-deposits-hero__item-art') }}
+        <div>
+          <h2>{{ item.heading }}</h2>
+          {% if item.text %}
+            <p class="body s-deposits-hero__item-text">{{ item.text }}</p>
+          {% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ol>
+</section>

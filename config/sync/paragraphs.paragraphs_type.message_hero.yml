@@ -1,0 +1,10 @@
+uuid: 3a60c1f2-4e4b-40cf-bed3-7caa5c47608e
+langcode: en
+status: true
+dependencies: {  }
+id: message_hero
+label: 'Short message with a scene'
+icon_uuid: null
+icon_default: null
+description: 'For pages such as "Page not found" and "Thank you".'
+behavior_plugins: {  }

@@ -1,0 +1,19 @@
+uuid: c65dfd20-66f6-4d8d-a6c5-04acd37de555
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lead
+    - paragraphs.paragraphs_type.settings_picker
+id: paragraph.settings_picker.field_lead
+field_name: field_lead
+entity_type: paragraph
+bundle: settings_picker
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

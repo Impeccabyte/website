@@ -1,0 +1,318 @@
+@layer section {
+  .s-road-trip {
+    .trip {
+      --ease: cubic-bezier(.5,0,.2,1);
+      position: relative;
+      height: 360px;
+      margin-top: clamp(8px,2vw,28px);
+      overflow: hidden;
+    }
+    .trip:before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 19.5%;
+      background: var(--ink-900);
+    }
+    .world,
+    .hills {
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      height: 100%;
+      max-width: none;
+      overflow: visible;
+      transition: transform var(--t) var(--ease) var(--w);
+    }
+    .world {
+      width: 5600px;
+      transform: translateX(calc((800 + var(--at)*1000)/5600*-100%));
+    }
+    .hills {
+      width: 3200px;
+      transform: translateX(calc((1200 + var(--at)*200)/3200*-100%));
+    }
+    .stops {
+      display: grid;
+      grid-template-columns: repeat(5,minmax(0,1fr));
+      gap: 8px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .stop {
+      min-height: 72px;
+      box-sizing: border-box;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border: 0;
+      border-radius: 16px;
+      background: var(--white);
+      font-family: inherit;
+      color: var(--text-body);
+      text-align: left;
+      cursor: pointer;
+      transition: background .25s;
+    }
+    .stop .title-md {
+      font-size: 17px;
+    }
+    .stop i {
+      flex: none;
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      background: var(--ink-400);
+    }
+    .stop.free i {
+      background: var(--brand);
+    }
+    .stop:hover {
+      background: var(--ink-50);
+    }
+    .stop[aria-pressed=true] {
+      background: var(--ink-900);
+    }
+    .stop[aria-pressed=true] span {
+      color: var(--white)!important;
+    }
+    .stop:focus-visible {
+      outline: 3px solid var(--ink-900);
+      outline-offset: 3px;
+    }
+    .van {
+      position: absolute;
+      z-index: 2;
+      left: 50%;
+      bottom: 32px;
+      width: 200px;
+      height: 120px;
+      margin-left: -100px;
+      overflow: visible;
+      transition: transform .4s ease-in-out;
+    }
+    .back .van,
+    .back .vl {
+      transform: scaleX(-1);
+    }
+    .van .vl {
+      transform-box: fill-box;
+      transform-origin: center;
+      transition: transform .4s ease-in-out;
+    }
+    .van .wh {
+      transform-box: fill-box;
+      transform-origin: center;
+      transition: rotate var(--t) var(--ease) var(--w);
+      rotate: calc(var(--km)*3600deg);
+    }
+    .shell {
+      transform-box: fill-box;
+      transform-origin: 50% 100%;
+    }
+    .dust {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .lm {
+      transform-box: fill-box;
+      transform-origin: 50% 100%;
+    }
+    @media (max-width: 960px) {
+      .stops {
+        grid-template-columns: repeat(6,minmax(0,1fr));
+      }
+      .stop {
+        grid-column: span 2;
+        justify-content: center;
+        padding: 12px 8px;
+        text-align: center;
+      }
+      .stop:nth-child(n+4) {
+        grid-column: span 3;
+      }
+      .stop i {
+        display: none;
+      }
+      .stop .title-md {
+        font-size: 16px;
+      }
+    }
+    @media (max-width: 760px) {
+      .trip {
+        height: 270px;
+      }
+      .world {
+        width: 4200px;
+      }
+      .hills {
+        width: 2400px;
+      }
+      .van {
+        width: 150px;
+        height: 90px;
+        margin-left: -75px;
+        bottom: 24px;
+      }
+    }
+    [data-live] & .trip:not([data-seen]) {
+      --at: 0!important;
+      --km: 0!important;
+    }
+    [data-live] & .trip:not([data-seen]) * {
+      transition: none;
+    }
+    [data-live] & .trip[data-seen].go0 .shell {
+      animation: road-trip-lean0 var(--t) linear var(--w);
+    }
+    [data-live] & .trip[data-seen].go1 .shell {
+      animation: road-trip-lean1 var(--t) linear var(--w);
+    }
+    [data-live] & .trip[data-seen].go0 .dust {
+      animation: road-trip-dust0 .66s ease-out calc(var(--w) + var(--i)*.22s) 2;
+    }
+    [data-live] & .trip[data-seen].go1 .dust {
+      animation: road-trip-dust1 .66s ease-out calc(var(--w) + var(--i)*.22s) 2;
+    }
+    [data-live] & .trip[data-seen] .city[data-on=true] .lm {
+      animation: hop .6s cubic-bezier(.3,.7,.4,1) calc(var(--t)*.8 + var(--w));
+    }
+  }
+}
+
+@layer detail {
+  .s-road-trip {
+    background: linear-gradient(to top, var(--surface-page), #DCEAF0 240px);
+    .s-road-trip__inner {
+      padding-block: clamp(80px, 9vw, 144px) 0;
+    }
+    .s-road-trip__group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      text-align: center;
+    }
+    .s-road-trip__heading {
+      font-size: clamp(40px, 6vw, 92px);
+    }
+    .s-road-trip__lead {
+      margin: 0;
+      max-width: 50ch;
+      color: var(--ink-700);
+    }
+    .s-road-trip__trip {
+      --at: 2;
+      --km: 2;
+      --t: 2.7s;
+      --w: 0s;
+    }
+    .s-road-trip__inner-2 {
+      padding-block: 24px clamp(80px, 9vw, 144px);
+    }
+    .s-road-trip__item-heading {
+      display: block;
+      color: var(--text-strong);
+    }
+    .s-road-trip__text {
+      margin: 36px auto 0;
+      max-width: 64ch;
+      text-align: center;
+      color: var(--text-strong);
+      text-wrap: balance;
+    }
+    .s-road-trip__note {
+      margin: 12px auto 0;
+      max-width: 84ch;
+      text-wrap: balance;
+      text-align: center;
+      color: var(--ink-700);
+    }
+  }
+}
+
+@keyframes road-trip-lean0 {
+  0%,100% {
+    transform: none;
+  }
+  10% {
+    transform: rotate(-2.4deg);
+  }
+  24% {
+    transform: translateY(-2px) rotate(-1deg);
+  }
+  32% {
+    transform: translateY(1px);
+  }
+  40% {
+    transform: translateY(-2px);
+  }
+  50% {
+    transform: rotate(1.8deg);
+  }
+  72% {
+    transform: rotate(.8deg);
+  }
+  84% {
+    transform: rotate(-.9deg);
+  }
+  93% {
+    transform: rotate(.3deg);
+  }
+}
+
+@keyframes road-trip-lean1 {
+  0%,100% {
+    transform: none;
+  }
+  10% {
+    transform: rotate(-2.4deg);
+  }
+  24% {
+    transform: translateY(-2px) rotate(-1deg);
+  }
+  32% {
+    transform: translateY(1px);
+  }
+  40% {
+    transform: translateY(-2px);
+  }
+  50% {
+    transform: rotate(1.8deg);
+  }
+  72% {
+    transform: rotate(.8deg);
+  }
+  84% {
+    transform: rotate(-.9deg);
+  }
+  93% {
+    transform: rotate(.3deg);
+  }
+}
+
+@keyframes road-trip-dust0 {
+  0% {
+    opacity: .9;
+    transform: scale(.5);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-64px,-16px) scale(2.2);
+  }
+}
+
+@keyframes road-trip-dust1 {
+  0% {
+    opacity: .9;
+    transform: scale(.5);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-64px,-16px) scale(2.2);
+  }
+}

@@ -1,0 +1,90 @@
+@layer section {
+  .s-rate-rows {
+    .h3 {
+      margin: 0;
+      font-weight: 400;
+      letter-spacing: -.03em;
+      line-height: 1.08;
+      text-wrap: balance;
+    }
+    .rate {
+      display: grid;
+      grid-template-columns: minmax(0,1fr) minmax(0,1.75fr) minmax(0,.62fr);
+      gap: 12px 40px;
+      align-items: end;
+      padding-block: clamp(28px,3vw,44px);
+      border-top: 1px solid #465761;
+    }
+    @media (max-width: 900px) {
+      .rate {
+        grid-template-columns: minmax(0,1fr);
+        gap: 16px;
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-rate-rows {
+    background: var(--ink-900);
+    .s-rate-rows__inner {
+      padding-block: clamp(72px, 8vw, 128px);
+    }
+    .s-rate-rows__group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: clamp(36px, 4vw, 64px);
+    }
+    .s-rate-rows__heading {
+      font-size: clamp(40px, 5.6vw, 84px);
+      max-width: 10em;
+      color: var(--white);
+    }
+    .s-rate-rows__inner a:not(.ib-btn) {
+      color: var(--white);
+    }
+    .s-rate-rows__link {
+      text-decoration: none;
+      background: var(--white);
+      color: var(--ink-900);
+    }
+    .s-rate-rows__item-heading {
+      font-size: clamp(26px, 2.4vw, 36px);
+      color: var(--white);
+    }
+    .s-rate-rows__item-text {
+      margin: 8px 0 0;
+      max-width: 34ch;
+      color: #D9E0E4;
+    }
+    .s-rate-rows__text {
+      margin: 0;
+      color: var(--white);
+    }
+    .s-rate-rows__item-price-label,
+    .s-rate-rows__item-monthly-label {
+      display: block;
+      margin-bottom: 8px;
+      color: #D9E0E4;
+    }
+    .s-rate-rows__item-price {
+      font-size: clamp(38px, 5vw, 78px);
+      line-height: 1;
+      letter-spacing: -.045em;
+    }
+    .s-rate-rows__item-monthly {
+      font-size: clamp(30px, 3.2vw, 50px);
+      line-height: 1;
+      letter-spacing: -.04em;
+    }
+    .s-rate-rows__note {
+      margin: 0;
+      padding-top: 28px;
+      border-top: 1px solid #465761;
+      color: #D9E0E4;
+    }
+  }
+}

@@ -1,0 +1,10 @@
+uuid: 9519c8e9-4174-4ee0-93cd-32fbd6fc178b
+langcode: en
+status: true
+dependencies: {  }
+id: item_point
+label: Point
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,19 @@
+uuid: a79d1945-5739-4576-a8f8-239928c0074a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_price_details
+    - node.type.service
+id: node.service.field_price_details
+field_name: field_price_details
+entity_type: node
+bundle: service
+label: 'Words after the price, on this page'
+description: 'Only when they differ from the words in lists.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

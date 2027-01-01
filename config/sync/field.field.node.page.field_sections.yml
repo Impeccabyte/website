@@ -1,0 +1,456 @@
+uuid: 3ea280d0-83a3-466a-b4fe-61d7d36b7938
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sections
+    - node.type.page
+    - paragraphs.paragraphs_type.account_flow
+    - paragraphs.paragraphs_type.billing_calendar
+    - paragraphs.paragraphs_type.checked_list
+    - paragraphs.paragraphs_type.checkerboard
+    - paragraphs.paragraphs_type.closing_art
+    - paragraphs.paragraphs_type.closing_night
+    - paragraphs.paragraphs_type.closing_plain
+    - paragraphs.paragraphs_type.closing_row
+    - paragraphs.paragraphs_type.closing_scene
+    - paragraphs.paragraphs_type.compare
+    - paragraphs.paragraphs_type.compare_types
+    - paragraphs.paragraphs_type.connect_hero
+    - paragraphs.paragraphs_type.cost_breakdown
+    - paragraphs.paragraphs_type.deposit_match
+    - paragraphs.paragraphs_type.deposits_hero
+    - paragraphs.paragraphs_type.device_catalog
+    - paragraphs.paragraphs_type.differences
+    - paragraphs.paragraphs_type.dispute_path
+    - paragraphs.paragraphs_type.doors
+    - paragraphs.paragraphs_type.every_setup
+    - paragraphs.paragraphs_type.faq
+    - paragraphs.paragraphs_type.fee_receipt
+    - paragraphs.paragraphs_type.fee_table
+    - paragraphs.paragraphs_type.folders
+    - paragraphs.paragraphs_type.fork
+    - paragraphs.paragraphs_type.four_ways
+    - paragraphs.paragraphs_type.glossary
+    - paragraphs.paragraphs_type.guide_latest
+    - paragraphs.paragraphs_type.guide_picks
+    - paragraphs.paragraphs_type.guide_search
+    - paragraphs.paragraphs_type.guide_series
+    - paragraphs.paragraphs_type.guide_signup
+    - paragraphs.paragraphs_type.guide_topics
+    - paragraphs.paragraphs_type.guides_hero
+    - paragraphs.paragraphs_type.habits
+    - paragraphs.paragraphs_type.home_hero
+    - paragraphs.paragraphs_type.how_it_works
+    - paragraphs.paragraphs_type.index_list
+    - paragraphs.paragraphs_type.industry_picker
+    - paragraphs.paragraphs_type.keep_gateway
+    - paragraphs.paragraphs_type.legal_page
+    - paragraphs.paragraphs_type.letter
+    - paragraphs.paragraphs_type.markup_parts
+    - paragraphs.paragraphs_type.message_hero
+    - paragraphs.paragraphs_type.next_links
+    - paragraphs.paragraphs_type.notes_scene
+    - paragraphs.paragraphs_type.numbered_band
+    - paragraphs.paragraphs_type.numbered_steps
+    - paragraphs.paragraphs_type.online_hero
+    - paragraphs.paragraphs_type.paper_pile
+    - paragraphs.paragraphs_type.person_hero
+    - paragraphs.paragraphs_type.pointer
+    - paragraphs.paragraphs_type.popular_devices
+    - paragraphs.paragraphs_type.prevent
+    - paragraphs.paragraphs_type.price_receipt
+    - paragraphs.paragraphs_type.price_tiles
+    - paragraphs.paragraphs_type.rate_calculator
+    - paragraphs.paragraphs_type.rate_rows
+    - paragraphs.paragraphs_type.readers
+    - paragraphs.paragraphs_type.road_trip
+    - paragraphs.paragraphs_type.sale_hero
+    - paragraphs.paragraphs_type.scene_hero
+    - paragraphs.paragraphs_type.service_cards
+    - paragraphs.paragraphs_type.service_list_art
+    - paragraphs.paragraphs_type.service_rows
+    - paragraphs.paragraphs_type.service_scenes
+    - paragraphs.paragraphs_type.settings_picker
+    - paragraphs.paragraphs_type.simple_hero
+    - paragraphs.paragraphs_type.site_search
+    - paragraphs.paragraphs_type.small_print
+    - paragraphs.paragraphs_type.software_groups
+    - paragraphs.paragraphs_type.specialty_hero
+    - paragraphs.paragraphs_type.statement
+    - paragraphs.paragraphs_type.statement_steps
+    - paragraphs.paragraphs_type.steps_hero
+    - paragraphs.paragraphs_type.text
+    - paragraphs.paragraphs_type.timing
+    - paragraphs.paragraphs_type.trades
+    - paragraphs.paragraphs_type.two_lists
+    - paragraphs.paragraphs_type.two_prices
+    - paragraphs.paragraphs_type.visit_line
+    - paragraphs.paragraphs_type.visit_zones
+    - paragraphs.paragraphs_type.walk
+    - paragraphs.paragraphs_type.ways_to_sell
+    - paragraphs.paragraphs_type.write_to_us
+    - paragraphs.paragraphs_type.year_hero
+  module:
+    - entity_reference_revisions
+id: node.page.field_sections
+field_name: field_sections
+entity_type: node
+bundle: page
+label: Sections
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      text: text
+      next_links: next_links
+      billing_calendar: billing_calendar
+      checkerboard: checkerboard
+      checked_list: checked_list
+      statement_steps: statement_steps
+      closing_row: closing_row
+      closing_plain: closing_plain
+      statement: statement
+      closing_night: closing_night
+      closing_art: closing_art
+      closing_scene: closing_scene
+      habits: habits
+      compare_types: compare_types
+      compare: compare
+      cost_breakdown: cost_breakdown
+      popular_devices: popular_devices
+      walk: walk
+      doors: doors
+      guide_signup: guide_signup
+      readers: readers
+      four_ways: four_ways
+      every_setup: every_setup
+      differences: differences
+      prevent: prevent
+      guide_picks: guide_picks
+      guide_series: guide_series
+      guide_topics: guide_topics
+      guide_latest: guide_latest
+      guides_hero: guides_hero
+      guide_search: guide_search
+      specialty_hero: specialty_hero
+      online_hero: online_hero
+      sale_hero: sale_hero
+      year_hero: year_hero
+      steps_hero: steps_hero
+      device_catalog: device_catalog
+      deposits_hero: deposits_hero
+      scene_hero: scene_hero
+      industry_picker: industry_picker
+      simple_hero: simple_hero
+      person_hero: person_hero
+      connect_hero: connect_hero
+      rate_calculator: rate_calculator
+      home_hero: home_hero
+      account_flow: account_flow
+      keep_gateway: keep_gateway
+      numbered_band: numbered_band
+      pointer: pointer
+      price_receipt: price_receipt
+      legal_page: legal_page
+      letter: letter
+      index_list: index_list
+      numbered_steps: numbered_steps
+      visit_line: visit_line
+      visit_zones: visit_zones
+      fork: fork
+      paper_pile: paper_pile
+      fee_table: fee_table
+      two_prices: two_prices
+      rate_rows: rate_rows
+      faq: faq
+      fee_receipt: fee_receipt
+      deposit_match: deposit_match
+      road_trip: road_trip
+      site_search: site_search
+      service_cards: service_cards
+      price_tiles: price_tiles
+      service_list_art: service_list_art
+      service_rows: service_rows
+      service_scenes: service_scenes
+      settings_picker: settings_picker
+      message_hero: message_hero
+      small_print: small_print
+      software_groups: software_groups
+      dispute_path: dispute_path
+      folders: folders
+      how_it_works: how_it_works
+      ways_to_sell: ways_to_sell
+      notes_scene: notes_scene
+      markup_parts: markup_parts
+      trades: trades
+      two_lists: two_lists
+      timing: timing
+      glossary: glossary
+      write_to_us: write_to_us
+    negate: 0
+    target_bundles_drag_drop:
+      account_flow:
+        weight: 45
+        enabled: true
+      billing_calendar:
+        weight: 2
+        enabled: true
+      checked_list:
+        weight: 4
+        enabled: true
+      checkerboard:
+        weight: 3
+        enabled: true
+      closing_art:
+        weight: 10
+        enabled: true
+      closing_night:
+        weight: 9
+        enabled: true
+      closing_plain:
+        weight: 7
+        enabled: true
+      closing_row:
+        weight: 6
+        enabled: true
+      closing_scene:
+        weight: 11
+        enabled: true
+      compare:
+        weight: 14
+        enabled: true
+      compare_types:
+        weight: 13
+        enabled: true
+      connect_hero:
+        weight: 42
+        enabled: true
+      cost_breakdown:
+        weight: 15
+        enabled: true
+      deposit_match:
+        weight: 63
+        enabled: true
+      deposits_hero:
+        weight: 37
+        enabled: true
+      device_catalog:
+        weight: 36
+        enabled: true
+      differences:
+        weight: 23
+        enabled: true
+      dispute_path:
+        weight: 75
+        enabled: true
+      doors:
+        weight: 18
+        enabled: true
+      every_setup:
+        weight: 22
+        enabled: true
+      faq:
+        weight: 61
+        enabled: true
+      fee_receipt:
+        weight: 62
+        enabled: true
+      fee_table:
+        weight: 58
+        enabled: true
+      folders:
+        weight: 76
+        enabled: true
+      fork:
+        weight: 56
+        enabled: true
+      four_ways:
+        weight: 21
+        enabled: true
+      glossary:
+        weight: 84
+        enabled: true
+      guide_latest:
+        weight: 28
+        enabled: true
+      guide_picks:
+        weight: 25
+        enabled: true
+      guide_search:
+        weight: 30
+        enabled: true
+      guide_series:
+        weight: 26
+        enabled: true
+      guide_signup:
+        weight: 19
+        enabled: true
+      guide_topics:
+        weight: 27
+        enabled: true
+      guides_hero:
+        weight: 29
+        enabled: true
+      habits:
+        weight: 12
+        enabled: true
+      home_hero:
+        weight: 44
+        enabled: true
+      how_it_works:
+        weight: 77
+        enabled: true
+      index_list:
+        weight: 52
+        enabled: true
+      industry_picker:
+        weight: 39
+        enabled: true
+      keep_gateway:
+        weight: 46
+        enabled: true
+      legal_page:
+        weight: 50
+        enabled: true
+      letter:
+        weight: 51
+        enabled: true
+      markup_parts:
+        weight: 80
+        enabled: true
+      message_hero:
+        weight: 72
+        enabled: true
+      next_links:
+        weight: 1
+        enabled: true
+      notes_scene:
+        weight: 79
+        enabled: true
+      numbered_band:
+        weight: 47
+        enabled: true
+      numbered_steps:
+        weight: 53
+        enabled: true
+      online_hero:
+        weight: 32
+        enabled: true
+      paper_pile:
+        weight: 57
+        enabled: true
+      person_hero:
+        weight: 41
+        enabled: true
+      pointer:
+        weight: 48
+        enabled: true
+      popular_devices:
+        weight: 16
+        enabled: true
+      prevent:
+        weight: 24
+        enabled: true
+      price_receipt:
+        weight: 49
+        enabled: true
+      price_tiles:
+        weight: 67
+        enabled: true
+      rate_calculator:
+        weight: 43
+        enabled: true
+      rate_rows:
+        weight: 60
+        enabled: true
+      readers:
+        weight: 20
+        enabled: true
+      road_trip:
+        weight: 64
+        enabled: true
+      sale_hero:
+        weight: 33
+        enabled: true
+      scene_hero:
+        weight: 38
+        enabled: true
+      service_cards:
+        weight: 66
+        enabled: true
+      service_list_art:
+        weight: 68
+        enabled: true
+      service_rows:
+        weight: 69
+        enabled: true
+      service_scenes:
+        weight: 70
+        enabled: true
+      settings_picker:
+        weight: 71
+        enabled: true
+      simple_hero:
+        weight: 40
+        enabled: true
+      site_search:
+        weight: 65
+        enabled: true
+      small_print:
+        weight: 73
+        enabled: true
+      software_groups:
+        weight: 74
+        enabled: true
+      specialty_hero:
+        weight: 31
+        enabled: true
+      statement:
+        weight: 8
+        enabled: true
+      statement_steps:
+        weight: 5
+        enabled: true
+      steps_hero:
+        weight: 35
+        enabled: true
+      text:
+        weight: 0
+        enabled: true
+      timing:
+        weight: 83
+        enabled: true
+      trades:
+        weight: 81
+        enabled: true
+      two_lists:
+        weight: 82
+        enabled: true
+      two_prices:
+        weight: 59
+        enabled: true
+      visit_line:
+        weight: 54
+        enabled: true
+      visit_zones:
+        weight: 55
+        enabled: true
+      walk:
+        weight: 17
+        enabled: true
+      ways_to_sell:
+        weight: 78
+        enabled: true
+      write_to_us:
+        weight: 85
+        enabled: true
+      year_hero:
+        weight: 34
+        enabled: true
+field_type: entity_reference_revisions

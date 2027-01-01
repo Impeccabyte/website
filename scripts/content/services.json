@@ -1,0 +1,1324 @@
+[
+  {
+    "path": "/services/llc",
+    "title": "LLC",
+    "category": "Start a business",
+    "heading": "Form an LLC",
+    "lead": "The usual choice for a small business. It keeps what you own separate from what the business owes.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Start my LLC"
+    },
+    "layout": "wide",
+    "background": "peach",
+    "art": "service-llc",
+    "caption": "The business pictured is a made-up example.",
+    "price": "$249",
+    "price_note": "+ state fee",
+    "price_details": "+ state fee. Tax ID and first year of registered agent included.",
+    "extras": [
+      {
+        "label": "State fee",
+        "value": "Set by your state"
+      },
+      {
+        "label": "Expedited filing, optional",
+        "value": "[rate:expedited] + any rush fee"
+      }
+    ],
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "Your formation papers, prepared and filed with the state",
+      "A federal tax ID",
+      "A registered agent for the first year",
+      "Copies of everything in your account",
+      "Reminders for what’s due next"
+    ],
+    "needs": [
+      {
+        "art": "need-two-signs",
+        "text": "The name you want, and a second choice"
+      },
+      {
+        "art": "need-person-card",
+        "text": "Each owner’s name and address"
+      },
+      {
+        "art": "need-shop-pin",
+        "text": "A business address"
+      },
+      {
+        "art": "need-pots-and-tools",
+        "text": "What the business does"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "Your state sets the pace",
+    "band_lead": "Filings can take up to 4 weeks, depending on the state. Expedited filing can bring that down to about 3 days. Our fee is $99, plus any rush fee your state charges.",
+    "band_points": [
+      {
+        "heading": "You’ll need a registered agent",
+        "text": "Every LLC has one. You can be your own in most states, or use ours. The first year is included, then it’s $199 a year."
+      },
+      {
+        "heading": "An LLC is not a tax type",
+        "text": "Profits usually go on the owners’ personal returns. You can ask the IRS to tax it as an S corp later."
+      }
+    ],
+    "questions": [
+      "can-i-file-this-myself",
+      "should-i-form-in-delaware-or-my-home-state",
+      "what-if-my-name-is-taken",
+      "how-long-does-a-filing-take",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "license-research",
+      "operating-agreement",
+      "s-corp-election"
+    ],
+    "art_small": "small-llc",
+    "closing_heading": "Not sure which type to form?",
+    "links": [
+      {
+        "uri": "internal:/start#compare",
+        "title": "Compare types"
+      },
+      {
+        "uri": "mailto:howdy@impeccabyte.com",
+        "title": "Ask a person"
+      }
+    ]
+  },
+  {
+    "path": "/services/corporation",
+    "title": "Corporation",
+    "category": "Start a business",
+    "heading": "Form a corporation",
+    "lead": "Built for stock, investors and a board. Choose it when you plan to raise money or share ownership widely.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Start my corporation"
+    },
+    "layout": "wide",
+    "background": "peach",
+    "art": "service-corporation",
+    "caption": "The business pictured is a made-up example.",
+    "price": "$249",
+    "price_note": "+ state fee",
+    "price_details": "+ state fee. Tax ID and first year of registered agent included.",
+    "extras": [
+      {
+        "label": "State fee",
+        "value": "Set by your state"
+      },
+      {
+        "label": "Expedited filing, optional",
+        "value": "[rate:expedited] + any rush fee"
+      }
+    ],
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "Your incorporation papers, prepared and filed",
+      "A federal tax ID",
+      "A registered agent for the first year",
+      "Copies of everything in your account",
+      "Reminders for what’s due next"
+    ],
+    "needs": [
+      {
+        "art": "need-two-signs",
+        "text": "The name you want, and a second choice"
+      },
+      {
+        "art": "need-shares",
+        "text": "How many shares to authorize, and their value"
+      },
+      {
+        "art": "need-board",
+        "text": "The names of your directors"
+      },
+      {
+        "art": "need-shop-pin",
+        "text": "A business address"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "It can be taxed twice",
+    "band_lead": "The corporation pays tax on profit, and shareholders pay again on dividends. An S corp election can change that if you qualify.",
+    "band_points": [
+      {
+        "heading": "It comes with upkeep",
+        "text": "Expect bylaws, a board, yearly meetings and written minutes."
+      },
+      {
+        "heading": "You’ll need a registered agent",
+        "text": "Someone at a street address in the state who can accept legal mail. Ours is included for the first year, then $199 a year."
+      }
+    ],
+    "questions": [
+      "llc-or-corporation",
+      "can-i-file-this-myself-2",
+      "can-i-switch-from-an-llc-later",
+      "how-long-does-a-filing-take",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "s-corp-election",
+      "license-research",
+      "trademark"
+    ],
+    "closing_heading": "Not sure which type to form?",
+    "links": [
+      {
+        "uri": "internal:/start#compare",
+        "title": "Compare types"
+      },
+      {
+        "uri": "mailto:howdy@impeccabyte.com",
+        "title": "Ask a person"
+      }
+    ]
+  },
+  {
+    "path": "/services/nonprofit",
+    "title": "Nonprofit",
+    "category": "Start a business",
+    "heading": "Form a nonprofit",
+    "lead": "Set up the organization behind your cause, with a board instead of owners.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Start my nonprofit"
+    },
+    "layout": "wide",
+    "background": "peach",
+    "art": "service-nonprofit",
+    "price": "$249",
+    "price_note": "+ state fee",
+    "price_details": "+ state fee. Tax ID and first year of registered agent included.",
+    "extras": [
+      {
+        "label": "State fee",
+        "value": "Set by your state"
+      },
+      {
+        "label": "Expedited filing, optional",
+        "value": "[rate:expedited] + any rush fee"
+      }
+    ],
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "Your state formation papers, prepared and filed",
+      "A federal tax ID",
+      "A registered agent for the first year",
+      "Copies of everything in your account",
+      "Reminders for what’s due next"
+    ],
+    "needs": [
+      {
+        "art": "need-two-signs",
+        "text": "The name you want, and a second choice"
+      },
+      {
+        "art": "need-mission",
+        "text": "Your mission, in a sentence or two"
+      },
+      {
+        "art": "need-board",
+        "text": "Names and addresses of your directors"
+      },
+      {
+        "art": "need-shop-pin",
+        "text": "A business address"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "Tax exemption is a separate step",
+    "band_lead": "Forming the nonprofit does not make it tax exempt. You apply to the IRS for that, and it isn’t part of this service.",
+    "band_points": [
+      {
+        "heading": "The IRS charges its own fee",
+        "text": "$275 for the short application or $600 for the full one, paid to the IRS."
+      },
+      {
+        "heading": "Nobody owns it",
+        "text": "A board runs it, and any surplus stays with the mission."
+      }
+    ],
+    "questions": [
+      "can-donors-deduct-their-gifts",
+      "how-many-directors-do-i-need",
+      "can-i-pay-myself",
+      "how-long-does-a-filing-take",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "license-research",
+      "annual-report",
+      "certificate-of-good-standing"
+    ],
+    "closing_heading": "Not sure which type to form?",
+    "links": [
+      {
+        "uri": "internal:/start#compare",
+        "title": "Compare types"
+      },
+      {
+        "uri": "mailto:howdy@impeccabyte.com",
+        "title": "Ask a person"
+      }
+    ]
+  },
+  {
+    "path": "/services/tax-id",
+    "title": "Tax ID",
+    "category": "Start a business",
+    "heading": "Get a tax ID for your business",
+    "lead": "Also called an EIN. You need one to hire, and most banks ask for it.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Get my tax ID"
+    },
+    "layout": "split",
+    "background": "sun",
+    "art": "service-tax-id",
+    "caption": "A made-up example of the IRS letter, with the number 00-0000000.",
+    "price": "$89",
+    "price_note": "one time",
+    "price_details": "one time. Free if you apply yourself on the IRS website.",
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "Your application, filled in and sent to the IRS",
+      "The confirmation letter, saved to your account",
+      "A check of your details before it goes"
+    ],
+    "needs": [
+      {
+        "art": "need-company-papers",
+        "text": "Your company’s legal name and address"
+      },
+      {
+        "art": "need-private-details",
+        "text": "The name and Social Security number or ITIN of the person in charge"
+      },
+      {
+        "art": "need-first-use",
+        "text": "When the business started"
+      },
+      {
+        "art": "need-hiring",
+        "text": "How many people you expect to hire"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "The IRS gives these out for free",
+    "band_lead": "You can apply on the IRS website and pay nothing. Our fee is for doing it for you.",
+    "band_points": [
+      {
+        "heading": "It’s included when you form with us",
+        "text": "If you start your company here, don’t buy this separately."
+      },
+      {
+        "heading": "Living outside the US?",
+        "text": "The IRS takes those applications by phone, fax or mail, so they take longer."
+      }
+    ],
+    "questions": [
+      "do-i-need-one-if-i-have-no-employees",
+      "is-this-the-same-as-a-sales-tax-permit",
+      "i-lost-my-number-can-you-help",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "llc",
+      "license-research",
+      "s-corp-election"
+    ],
+    "summary": "Included when you form with us",
+    "art_small": "small-tax-id"
+  },
+  {
+    "path": "/services/operating-agreement",
+    "title": "Operating agreement",
+    "category": "Start a business",
+    "heading": "Put your LLC’s rules in writing",
+    "lead": "Who owns what, who decides, and what happens if someone leaves.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Get my agreement"
+    },
+    "layout": "split",
+    "background": "sun",
+    "art": "service-operating-agreement",
+    "caption": "A made-up example: Elena Ruiz owns 60%, Daniel Ruiz owns 40%, and both sign.",
+    "price": "$119",
+    "price_note": "one time",
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "An agreement filled in with your details",
+      "A copy you can edit and sign",
+      "A place to keep the signed version"
+    ],
+    "needs": [
+      {
+        "art": "need-person-card",
+        "text": "Each owner’s name and share"
+      },
+      {
+        "art": "need-key",
+        "text": "Who runs things day to day"
+      },
+      {
+        "art": "need-split",
+        "text": "How you’ll split profits"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "It’s a starting point, not legal advice",
+    "band_lead": "If you have partners, outside money or anything unusual, have a lawyer read it.",
+    "band_points": [
+      {
+        "heading": "You keep it, the state doesn’t",
+        "text": "It usually isn’t filed anywhere, but banks and partners often ask to see it."
+      },
+      {
+        "heading": "Corporations use bylaws",
+        "text": "This one is for LLCs."
+      }
+    ],
+    "questions": [
+      "i-m-the-only-owner-do-i-need-one",
+      "can-i-change-it-later",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "llc",
+      "s-corp-election",
+      "amendment"
+    ],
+    "summary": "Your LLC’s rules, in writing",
+    "art_small": "small-operating-agreement"
+  },
+  {
+    "path": "/services/s-corp-election",
+    "title": "S corp election",
+    "category": "Start a business",
+    "heading": "Ask to be taxed as an S corp",
+    "lead": "It can lower self-employment tax once profits are steady. We prepare the form and send it to the IRS.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Start my election"
+    },
+    "layout": "split",
+    "background": "sun",
+    "art": "service-s-corp-election",
+    "caption": "Example: if your tax year starts January 1, 2027, file Form 2553 by March 15.",
+    "price": "$65",
+    "price_note": "one time",
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "IRS Form 2553, prepared with your details",
+      "Filing with the IRS once every owner has signed",
+      "A copy in your account"
+    ],
+    "needs": [
+      {
+        "art": "need-tax-id",
+        "text": "Your tax ID"
+      },
+      {
+        "art": "need-private-details",
+        "text": "Every owner’s name, address, Social Security number and share"
+      },
+      {
+        "art": "need-signature",
+        "text": "A signature from each owner"
+      },
+      {
+        "art": "need-start-date",
+        "text": "The date you want it to start"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "Not everyone qualifies",
+    "band_lead": "You need 100 owners or fewer, one class of stock, and no owners who are nonresident aliens, partnerships or corporations.",
+    "band_points": [
+      {
+        "heading": "The deadline is early",
+        "text": "File within two months and 15 days of the start of the tax year, or any time the year before."
+      },
+      {
+        "heading": "You’ll run payroll",
+        "text": "Owners who work in the business must take a reasonable wage."
+      }
+    ],
+    "questions": [
+      "is-it-worth-it-for-me",
+      "can-i-file-it-myself",
+      "how-long-does-the-irs-take",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "llc",
+      "tax-id",
+      "operating-agreement"
+    ],
+    "summary": "A different way to be taxed",
+    "art_small": "small-s-corp-election"
+  },
+  {
+    "path": "/services/business-name",
+    "title": "Business name (DBA)",
+    "category": "Start a business",
+    "heading": "Do business under another name",
+    "lead": "Register the name on your sign when it isn’t the name on your paperwork.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Register my name"
+    },
+    "layout": "wide",
+    "background": "peach",
+    "art": "service-business-name",
+    "caption": "The business pictured is a made-up example.",
+    "price": "From $129",
+    "price_note": "+ state or county fee",
+    "price_full": "$129, or $389 in Delaware, Nevada, Wisconsin and Wyoming",
+    "extras": [
+      {
+        "label": "State or county fee",
+        "value": "Set where you file"
+      }
+    ],
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "A check for the same name in your area",
+      "Your registration, prepared and filed",
+      "A copy to show your bank"
+    ],
+    "needs": [
+      {
+        "art": "need-company-papers",
+        "text": "Your legal company name, or your own if you have no company"
+      },
+      {
+        "art": "need-two-signs",
+        "text": "The name you want to use"
+      },
+      {
+        "art": "need-map",
+        "text": "The counties where you do business"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "It doesn’t protect the name",
+    "band_lead": "Someone else may still be able to use it. A trademark is what protects a name.",
+    "band_points": [
+      {
+        "heading": "It isn’t a company",
+        "text": "A DBA doesn’t separate your money from the business’s. An LLC does."
+      },
+      {
+        "heading": "Rules change by place",
+        "text": "Some states file it, others leave it to each county, and some ask you to publish a notice."
+      }
+    ],
+    "questions": [
+      "do-i-need-one-for-my-website",
+      "does-it-expire",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "trademark",
+      "llc",
+      "license-research"
+    ],
+    "summary": "Trade under another name",
+    "art_small": "small-business-name"
+  },
+  {
+    "path": "/services/license-research",
+    "title": "License research",
+    "category": "Start a business",
+    "heading": "Find out which licenses you need",
+    "lead": "City, county, state and federal rules, in one list made for your business.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Get my list"
+    },
+    "layout": "wide",
+    "background": "sage",
+    "art": "service-license-research",
+    "caption": "Four places to check: city, county, state and federal. You may not need a permit from each.",
+    "price": "$129",
+    "price_note": "one time",
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "A report on the licenses and permits for your work and location",
+      "The application forms",
+      "What each one costs and what to send with it"
+    ],
+    "needs": [
+      {
+        "art": "need-speech",
+        "text": "What you do, in plain words"
+      },
+      {
+        "art": "need-shop-pin",
+        "text": "Where you’ll do it"
+      },
+      {
+        "art": "need-food-drink",
+        "text": "Whether you’ll hire, or sell food, alcohol or other regulated goods"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "You send in the applications",
+    "band_lead": "We find what you need and give you the forms. You complete and file them.",
+    "band_points": [
+      {
+        "heading": "Permit fees are separate",
+        "text": "You pay each office directly."
+      },
+      {
+        "heading": "Moving or adding something new?",
+        "text": "Your list may change, so check again."
+      }
+    ],
+    "questions": [
+      "could-i-look-this-up-myself",
+      "does-this-include-a-sales-tax-permit",
+      "how-long-does-it-take",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "business-name",
+      "tax-id",
+      "business-address"
+    ],
+    "summary": "What you need and how to apply",
+    "art_small": "small-license-research"
+  },
+  {
+    "path": "/services/business-address",
+    "title": "Business address",
+    "category": "Start a business",
+    "heading": "Keep your home address private",
+    "lead": "A real street address for your business mail, scanned so you can read it anywhere.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Get an address"
+    },
+    "layout": "split-flip",
+    "background": "sky",
+    "art": "service-business-address",
+    "caption": "A made-up example: the mail goes to number 214, not to the house.",
+    "price": "$39",
+    "price_note": "a month",
+    "price_details": "a month. Cancel any time.",
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "A street address, not a PO box",
+      "Letters scanned to your account",
+      "A message when mail arrives"
+    ],
+    "needs": [
+      {
+        "art": "need-two-ids",
+        "text": "Two forms of ID, one with your photo"
+      },
+      {
+        "art": "need-envelope-check",
+        "text": "A signed postal form that lets us open your mail"
+      },
+      {
+        "art": "need-proof-of-address",
+        "text": "Proof of your current address"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "Letters only",
+    "band_lead": "It can’t take packages, and you can’t visit.",
+    "band_points": [
+      {
+        "heading": "It can’t be your registered agent address",
+        "text": "That’s a separate service with its own rules."
+      },
+      {
+        "heading": "Some banks won’t accept it",
+        "text": "Mercury, for one, asks for an address where you really work. Keep that handy when you apply."
+      }
+    ],
+    "questions": [
+      "can-i-use-it-on-my-website",
+      "what-happens-to-the-paper",
+      "can-i-cancel",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "registered-agent",
+      "llc",
+      "license-research"
+    ],
+    "summary": "A street address for your mail",
+    "art_small": "small-business-address"
+  },
+  {
+    "path": "/services/trademark",
+    "title": "Trademark",
+    "category": "Start a business",
+    "heading": "Protect your name or logo",
+    "lead": "Apply for a federal trademark with help from an attorney.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Start my application"
+    },
+    "layout": "wide",
+    "background": "peach",
+    "art": "service-trademark",
+    "caption": "The business pictured is a made-up example.",
+    "price": "$519",
+    "price_note": "+ federal filing fee",
+    "extras": [
+      {
+        "label": "Federal filing fee",
+        "value": "Set by the trademark office"
+      }
+    ],
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "A search for names that could get in the way",
+      "A review with a partner attorney",
+      "Your application, filed with the US Patent and Trademark Office"
+    ],
+    "needs": [
+      {
+        "art": "need-logo-tag",
+        "text": "The name or logo"
+      },
+      {
+        "art": "need-product-bag",
+        "text": "What you sell under it"
+      },
+      {
+        "art": "need-first-use",
+        "text": "When you first used it, if you have"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "Approval isn’t guaranteed",
+    "band_lead": "An examiner decides, and it often takes a year or more.",
+    "band_points": [
+      {
+        "heading": "The federal fee is separate",
+        "text": "It’s charged for each category of goods or services you list."
+      },
+      {
+        "heading": "You have to keep it up",
+        "text": "A first renewal filing is due between years five and six."
+      }
+    ],
+    "questions": [
+      "isn-t-my-company-name-already-protected",
+      "can-i-use-the-symbol-now",
+      "what-if-the-office-has-questions",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "business-name",
+      "llc",
+      "license-research"
+    ],
+    "summary": "Protect a name or logo",
+    "art_small": "small-trademark"
+  },
+  {
+    "path": "/services/annual-report",
+    "title": "Annual report",
+    "category": "Run a business",
+    "heading": "File your annual report on time",
+    "lead": "Most states want a yearly check-in. Miss it and you can face late fees or lose your good standing.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "File my report"
+    },
+    "layout": "split",
+    "background": "sun",
+    "art": "service-annual-report",
+    "caption": "Example: in Texas, the 2027 report is due Monday, May 17.",
+    "price": "$159",
+    "price_note": "a year + state fee",
+    "extras": [
+      {
+        "label": "State fee",
+        "value": "Set by your state"
+      },
+      {
+        "label": "Expedited filing, optional",
+        "value": "[rate:expedited] + any rush fee"
+      }
+    ],
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "Your report, prepared and filed",
+      "Proof of filing in your account",
+      "A reminder before the next one"
+    ],
+    "needs": [
+      {
+        "art": "need-company-papers",
+        "text": "Your company’s legal name and state"
+      },
+      {
+        "art": "need-board",
+        "text": "Current owners or officers"
+      },
+      {
+        "art": "need-moving",
+        "text": "Any change of address"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "In Texas, it works differently",
+    "band_lead": "Texas LLCs send a public information report to the Comptroller with their franchise tax report, due May 15, or the next business day when that falls on a weekend. In 2027 that’s May 17. Ask us what’s covered before you order.",
+    "band_points": [
+      {
+        "heading": "Not every state asks every year",
+        "text": "A few want it every two years, and some don’t ask LLCs at all."
+      },
+      {
+        "heading": "It isn’t a tax return",
+        "text": "Income and sales tax are filed separately."
+      }
+    ],
+    "questions": [
+      "i-missed-the-date-now-what",
+      "can-i-file-it-myself-2",
+      "will-you-file-next-year-s-without-asking",
+      "how-long-does-a-filing-take",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "registered-agent",
+      "certificate-of-good-standing",
+      "reinstatement"
+    ],
+    "summary": "Your yearly check-in with the state",
+    "art_small": "small-annual-report"
+  },
+  {
+    "path": "/services/registered-agent",
+    "title": "Registered agent",
+    "category": "Run a business",
+    "heading": "A registered agent for your company",
+    "lead": "Someone has to be there when legal mail arrives. We make sure it’s opened, scanned and in front of you.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Add a registered agent"
+    },
+    "layout": "split-flip",
+    "background": "sky",
+    "art": "service-registered-agent",
+    "caption": "A made-up example: a notice from the Secretary of State, scanned to your phone.",
+    "price": "$199",
+    "price_note": "a year",
+    "price_details": "a year. For each state. Renews yearly.",
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "A street address in your state to list on your filings",
+      "Legal and state mail scanned to your account",
+      "A text and an email when something arrives",
+      "Reminders for your state deadlines"
+    ],
+    "needs": [
+      {
+        "art": "need-company-papers",
+        "text": "Your company’s legal name and state"
+      },
+      {
+        "art": "need-file-number",
+        "text": "Its state file number, if it’s already formed"
+      },
+      {
+        "art": "need-phone-email",
+        "text": "A phone number and email for alerts"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "We don’t answer the mail for you",
+    "band_lead": "We get it to you quickly. Replying to a lawsuit or a notice is up to you or your lawyer.",
+    "band_points": [
+      {
+        "heading": "You need one in every state you register in",
+        "text": "The price is per state."
+      },
+      {
+        "heading": "It renews every year",
+        "text": "We’ll remind you first. To stop, name a new agent with the state, then tell us before the renewal date."
+      }
+    ],
+    "questions": [
+      "can-i-be-my-own-agent",
+      "can-i-switch-to-you-from-someone-else",
+      "is-this-a-mailing-address",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "switch-registered-agent",
+      "business-address",
+      "annual-report"
+    ],
+    "summary": "First year included when you form with us",
+    "art_small": "small-registered-agent"
+  },
+  {
+    "path": "/services/certificate-of-good-standing",
+    "title": "Certificate of good standing",
+    "category": "Run a business",
+    "heading": "Show that your company is in good standing",
+    "lead": "A short certificate from the state. Banks, landlords and investors often ask for it.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Order a certificate"
+    },
+    "layout": "split",
+    "background": "sun",
+    "art": "service-certificate-of-good-standing",
+    "caption": "A made-up example: a certificate of status dated January 4, 2027.",
+    "price": "$129",
+    "price_note": "+ state fee",
+    "extras": [
+      {
+        "label": "State fee",
+        "value": "Set by your state"
+      }
+    ],
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "Your order, placed with the state",
+      "The certificate, saved to your account"
+    ],
+    "needs": [
+      {
+        "art": "need-company-papers",
+        "text": "Your company’s legal name"
+      },
+      {
+        "art": "need-file-number",
+        "text": "Its state and file number"
+      },
+      {
+        "art": "need-question",
+        "text": "Who’s asking, if they need a certain kind"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "You have to be up to date first",
+    "band_lead": "If reports or taxes are late, the state won’t issue it until they’re settled.",
+    "band_points": [
+      {
+        "heading": "It’s dated",
+        "text": "Many banks want one from the last 30 to 90 days, so order it when you need it."
+      },
+      {
+        "heading": "States call it different things",
+        "text": "Certificate of status, existence or fact are often the same idea."
+      }
+    ],
+    "questions": [
+      "do-i-need-one-every-year",
+      "can-i-order-it-myself",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "annual-report",
+      "another-state",
+      "reinstatement"
+    ],
+    "summary": "Proof for banks and landlords",
+    "art_small": "small-good-standing"
+  },
+  {
+    "path": "/services/amendment",
+    "title": "Amend your filing",
+    "category": "Run a business",
+    "heading": "Change your company’s details",
+    "lead": "New name, new address, new owner? Tell the state, and keep your records matching.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Make a change"
+    },
+    "layout": "wide",
+    "background": "peach",
+    "art": "service-amendment",
+    "caption": "The business pictured is a made-up example.",
+    "price": "$129",
+    "price_note": "+ state fee",
+    "extras": [
+      {
+        "label": "State fee",
+        "value": "Set by your state"
+      },
+      {
+        "label": "Expedited filing, optional",
+        "value": "[rate:expedited] + any rush fee"
+      }
+    ],
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "Your amendment, prepared and filed",
+      "Proof of the change in your account",
+      "A list of who else to tell, such as the IRS and your bank"
+    ],
+    "needs": [
+      {
+        "art": "need-old-wording",
+        "text": "The wording on file now"
+      },
+      {
+        "art": "need-new-wording",
+        "text": "What it should say"
+      },
+      {
+        "art": "need-calendar-check",
+        "text": "The date the owners or board approved it"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "Not every change needs one",
+    "band_lead": "Some states take a new address on the annual report. We’ll check before you pay.",
+    "band_points": [
+      {
+        "heading": "Timing is up to the state",
+        "text": "It can take several weeks."
+      },
+      {
+        "heading": "Tell your payment provider",
+        "text": "If your legal name or owners change, your merchant account needs to know."
+      }
+    ],
+    "questions": [
+      "do-i-need-a-new-tax-id",
+      "can-i-change-my-llc-into-a-corporation-this-way",
+      "how-long-does-a-filing-take",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "business-name",
+      "switch-registered-agent",
+      "certificate-of-good-standing"
+    ],
+    "summary": "A new name, address or owner",
+    "art_small": "small-amendment"
+  },
+  {
+    "path": "/services/another-state",
+    "title": "Work in another state",
+    "category": "Run a business",
+    "heading": "Register in another state",
+    "lead": "Opening a location or hiring across the line? You may need permission from that state too.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Register in a state"
+    },
+    "layout": "wide",
+    "background": "sage",
+    "art": "service-another-state",
+    "caption": "A made-up example: a Texas bakery opens a second shop in Oklahoma.",
+    "price": "$415",
+    "price_note": "a state + state fee",
+    "extras": [
+      {
+        "label": "State fee",
+        "value": "Set by your state"
+      },
+      {
+        "label": "Expedited filing, optional",
+        "value": "[rate:expedited] + any rush fee"
+      }
+    ],
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "A check that your name is free in the new state",
+      "Your registration, prepared and filed",
+      "Reminders for the new state’s deadlines"
+    ],
+    "needs": [
+      {
+        "art": "need-file-number",
+        "text": "Your home state and file number"
+      },
+      {
+        "art": "need-certificate",
+        "text": "A recent certificate of good standing"
+      },
+      {
+        "art": "need-shop-flag",
+        "text": "What you’ll be doing there"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "It adds yearly upkeep",
+    "band_lead": "Expect an annual report, and possibly taxes, in each state.",
+    "band_points": [
+      {
+        "heading": "You’ll need a registered agent there",
+        "text": "Ours is included for the first year, then $199 a year for each state."
+      },
+      {
+        "heading": "Selling online may not count",
+        "text": "Shipping to customers usually isn’t enough on its own, but sales tax is a separate question."
+      }
+    ],
+    "questions": [
+      "how-do-i-know-if-i-need-this",
+      "should-i-form-a-second-company-instead",
+      "how-long-does-a-filing-take",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "registered-agent",
+      "certificate-of-good-standing",
+      "annual-report"
+    ],
+    "summary": "Open or hire across state lines",
+    "art_small": "small-another-state"
+  },
+  {
+    "path": "/services/switch-registered-agent",
+    "title": "Switch registered agent",
+    "category": "Run a business",
+    "heading": "Move your registered agent to us",
+    "lead": "We prepare the change for your state, then start watching for your mail.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Switch to us"
+    },
+    "layout": "split-flip",
+    "background": "sky",
+    "art": "service-switch-registered-agent",
+    "caption": "Keep your old agent until the state confirms the new one.",
+    "price": "$285",
+    "price_note": "a state + state fee",
+    "price_details": "for the first year + state fee",
+    "extras": [
+      {
+        "label": "State fee",
+        "value": "Set by your state"
+      },
+      {
+        "label": "Expedited filing, optional",
+        "value": "[rate:expedited] + any rush fee"
+      }
+    ],
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "The change form, prepared and filed",
+      "Registered agent service for the first year, then $199 a year",
+      "Mail scans and alerts from day one"
+    ],
+    "needs": [
+      {
+        "art": "need-file-number",
+        "text": "Your company’s legal name and file number"
+      },
+      {
+        "art": "need-mailbox",
+        "text": "Who your agent is now"
+      },
+      {
+        "art": "need-capitol",
+        "text": "Your state"
+      }
+    ],
+    "band_background": "ink",
+    "band_heading": "Cancel the old one yourself",
+    "band_lead": "Wait until the state confirms the change, so you’re never without an agent.",
+    "band_points": [
+      {
+        "heading": "States may charge for the change",
+        "text": "It’s often small, and we’ll show it before you pay."
+      },
+      {
+        "heading": "One change for each state",
+        "text": "If you’re registered in three states, that’s three filings."
+      }
+    ],
+    "questions": [
+      "will-i-miss-any-mail",
+      "can-i-switch-in-the-middle-of-a-year",
+      "how-long-does-a-filing-take",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "registered-agent",
+      "annual-report",
+      "amendment"
+    ],
+    "summary": "Move to us, paperwork included",
+    "art_small": "small-switch-agent"
+  },
+  {
+    "path": "/services/reinstatement",
+    "title": "Reinstate a company",
+    "category": "Run a business",
+    "heading": "Bring your company back",
+    "lead": "Missed reports or taxes can get a company closed by the state. Many states let you apply to reopen it.",
+    "link": {
+      "uri": "mailto:howdy@impeccabyte.com",
+      "title": "Get a quote"
+    },
+    "layout": "dark",
+    "art": "service-reinstatement",
+    "price": "From $259",
+    "price_note": "+ state fee",
+    "price_details": "+ the state’s fee and anything you owe it",
+    "price_full": "From $259",
+    "receipt_note": "You’ll see the full total before we start.",
+    "includes": [
+      "A look at why it was closed and what’s owed",
+      "Your reinstatement, prepared and filed",
+      "Reminders so it doesn’t happen twice"
+    ],
+    "needs": [
+      {
+        "art": "need-company-papers",
+        "text": "Your company’s legal name and state"
+      },
+      {
+        "art": "need-letters",
+        "text": "Any letters the state sent you"
+      },
+      {
+        "art": "need-late-report",
+        "text": "Reports or taxes you know are late"
+      }
+    ],
+    "band_background": "peach",
+    "band_heading": "The cost depends on what’s owed",
+    "band_lead": "Late reports, taxes and penalties add up differently for everyone. You’ll get a full price before we start.",
+    "band_points": [
+      {
+        "heading": "You may have to pay taxes first",
+        "text": "Some states want a tax clearance letter."
+      },
+      {
+        "heading": "Your name might be gone",
+        "text": "If someone took it while you were closed, you’ll need a new one."
+      }
+    ],
+    "questions": [
+      "is-it-easier-to-start-over",
+      "can-i-keep-doing-business-meanwhile",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "annual-report",
+      "certificate-of-good-standing",
+      "close-a-company"
+    ],
+    "summary": "Reopen a company the state closed",
+    "art_small": "small-reinstatement",
+    "art_wide": "wide-reinstatement",
+    "closing_heading": "Not sure where you stand? Ask us.",
+    "links": [
+      {
+        "uri": "mailto:howdy@impeccabyte.com",
+        "title": "Ask a person"
+      },
+      {
+        "uri": "internal:/manage",
+        "title": "See all services"
+      }
+    ],
+    "extras": [
+      {
+        "label": "State fee, back taxes and penalties",
+        "value": "Set by your state"
+      }
+    ]
+  },
+  {
+    "path": "/services/close-a-company",
+    "title": "Close a company",
+    "category": "Run a business",
+    "heading": "Close your company properly",
+    "lead": "End it on paper, so the fees and filings stop.",
+    "link": {
+      "uri": "internal:/start",
+      "title": "Close my company"
+    },
+    "layout": "dark",
+    "art": "service-close-a-company",
+    "price": "From $259",
+    "price_note": "+ state fee",
+    "price_full": "$259, or $325 in Texas",
+    "extras": [
+      {
+        "label": "State fee",
+        "value": "Set by your state"
+      },
+      {
+        "label": "Expedited filing, optional",
+        "value": "[rate:expedited] + any rush fee"
+      }
+    ],
+    "receipt_note": "You’ll see the total before you pay.",
+    "includes": [
+      "Your closing papers, prepared and filed",
+      "Proof from the state in your account",
+      "A checklist for the parts only you can do"
+    ],
+    "needs": [
+      {
+        "art": "need-company-papers",
+        "text": "Your company’s legal name and state"
+      },
+      {
+        "art": "need-calendar-check",
+        "text": "The date the owners agreed"
+      },
+      {
+        "art": "need-bill",
+        "text": "Whether any bills or taxes are still open"
+      }
+    ],
+    "band_background": "peach",
+    "band_heading": "You still file a last tax return",
+    "band_lead": "Mark it as final. That part is between you and your accountant.",
+    "band_points": [
+      {
+        "heading": "Settle up first",
+        "text": "Pay what you owe and collect what you’re owed before you file."
+      },
+      {
+        "heading": "Close your accounts last",
+        "text": "Keep your bank and merchant accounts open until refunds and disputes have cleared."
+      }
+    ],
+    "questions": [
+      "what-if-i-just-stop",
+      "can-i-reopen-later",
+      "how-long-does-a-filing-take",
+      "can-i-get-a-refund"
+    ],
+    "services": [
+      "reinstatement",
+      "amendment",
+      "annual-report"
+    ],
+    "summary": "End it on paper",
+    "art_small": "small-close-a-company",
+    "art_wide": "wide-close-a-company",
+    "closing_heading": "Not sure where you stand? Ask us.",
+    "links": [
+      {
+        "uri": "mailto:howdy@impeccabyte.com",
+        "title": "Ask a person"
+      },
+      {
+        "uri": "internal:/manage",
+        "title": "See all services"
+      }
+    ]
+  }
+]

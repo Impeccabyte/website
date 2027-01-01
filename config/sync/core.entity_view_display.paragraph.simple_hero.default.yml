@@ -1,0 +1,25 @@
+uuid: 79f91f13-986a-4af5-9bcc-87f291aa84a4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.simple_hero.field_anchor
+    - field.field.paragraph.simple_hero.field_art
+    - field.field.paragraph.simple_hero.field_back
+    - field.field.paragraph.simple_hero.field_heading
+    - field.field.paragraph.simple_hero.field_lead
+    - field.field.paragraph.simple_hero.field_links
+    - paragraphs.paragraphs_type.simple_hero
+id: paragraph.simple_hero.default
+targetEntityType: paragraph
+bundle: simple_hero
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_art: true
+  field_back: true
+  field_heading: true
+  field_lead: true
+  field_links: true
+  search_api_excerpt: true

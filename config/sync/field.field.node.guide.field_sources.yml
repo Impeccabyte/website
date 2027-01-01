@@ -1,0 +1,31 @@
+uuid: d7b26271-a4e3-42bc-b270-71101e2f97b2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sources
+    - node.type.guide
+    - paragraphs.paragraphs_type.item_source
+  module:
+    - entity_reference_revisions
+id: node.guide.field_sources
+field_name: field_sources
+entity_type: node
+bundle: guide
+label: Sources
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_source: item_source
+    negate: 0
+    target_bundles_drag_drop:
+      item_source:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

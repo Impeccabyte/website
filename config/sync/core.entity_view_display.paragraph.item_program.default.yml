@@ -1,0 +1,25 @@
+uuid: 13fe461f-fc5b-4f20-9ae2-61b655a1e816
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_program.field_heading
+    - field.field.paragraph.item_program.field_monthly
+    - field.field.paragraph.item_program.field_monthly_label
+    - field.field.paragraph.item_program.field_price
+    - field.field.paragraph.item_program.field_price_label
+    - field.field.paragraph.item_program.field_text
+    - paragraphs.paragraphs_type.item_program
+id: paragraph.item_program.default
+targetEntityType: paragraph
+bundle: item_program
+mode: default
+content: {  }
+hidden:
+  field_heading: true
+  field_monthly: true
+  field_monthly_label: true
+  field_price: true
+  field_price_label: true
+  field_text: true
+  search_api_excerpt: true

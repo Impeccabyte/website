@@ -1,0 +1,21 @@
+uuid: 625e4c9c-dcb4-4867-96ac-5e68794950ac
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - taxonomy
+id: taxonomy_term.field_scene
+field_name: field_scene
+entity_type: taxonomy_term
+type: list_string
+settings:
+  allowed_values: {  }
+  allowed_values_function: impeccabyte_site_art_options
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

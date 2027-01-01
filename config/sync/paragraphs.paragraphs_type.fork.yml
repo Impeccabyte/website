@@ -1,0 +1,10 @@
+uuid: f5cb739c-43d8-4010-b079-0f625beceddd
+langcode: en
+status: true
+dependencies: {  }
+id: fork
+label: 'One question, three answers'
+icon_uuid: null
+icon_default: null
+description: 'Works best with exactly three answers.'
+behavior_plugins: {  }

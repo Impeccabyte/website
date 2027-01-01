@@ -1,0 +1,19 @@
+uuid: de6ba99c-d6df-4a27-9952-dd066f0ed51c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_label
+    - paragraphs.paragraphs_type.item_series_guide
+id: paragraph.item_series_guide.field_label
+field_name: field_label
+entity_type: paragraph
+bundle: item_series_guide
+label: 'Short name'
+description: 'For example: Get a tax ID'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

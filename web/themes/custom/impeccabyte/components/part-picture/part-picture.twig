@@ -1,0 +1,10 @@
+<figure class="s-part-picture">
+  {% if photo %}
+    <img src="{{ photo.url }}" width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.alt }}" loading="lazy">
+  {% else %}
+    {{ include('impeccabyte:guide-cover', {guide: {art: art, background: background}}, with_context = false) }}
+  {% endif %}
+  {% if caption %}
+    <figcaption>{{ caption }}</figcaption>
+  {% endif %}
+</figure>

@@ -1,0 +1,21 @@
+uuid: cae40768-00d9-4baa-9d9f-ccb4248aea1b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.notes_scene
+  module:
+    - options
+id: paragraph.notes_scene.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: notes_scene
+label: Drawing
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,24 @@
+uuid: 1c4749f7-79f9-4ab9-907f-e298a9008d3e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_note
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.road_trip
+  module:
+    - text
+id: paragraph.road_trip.field_note
+field_name: field_note
+entity_type: paragraph
+bundle: road_trip
+label: Note
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long
