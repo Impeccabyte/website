@@ -269,7 +269,7 @@ foreach ([
 $mails->save();
 $closed = \Drupal::configFactory()->getEditable('system.maintenance');
 if (str_contains((string) $closed->get('message'), 'currently under maintenance')) {
-  $closed->set('message', 'We’re working on the site and it’ll be back shortly. Card payments at your counter don’t run through this site, so keep selling.')->save();
+  $closed->set('message', 'Our website is closed while we work on it. Card payments at your counter don’t run through this site, so you can keep selling.')->save();
 }
 
 // Addresses keep every word of a title, so they never change its meaning.

@@ -152,6 +152,14 @@ them up with:
 docker compose exec -T drupal vendor/bin/drush sql:dump > backup.sql
 ```
 
+## Closing the site for a while
+
+Log in, go to Configuration, Development, Maintenance mode, tick the box and
+save. Every page then shows the maintenance page with the message from that
+form, and people who are logged in as an administrator still see the site. The
+heading is in `templates/maintenance-page.html.twig`. Untick the box to open up
+again. Keep it short, because search engines drop pages that stay closed.
+
 ## Production
 
 On a server the code lives inside the image, and only the database and the
