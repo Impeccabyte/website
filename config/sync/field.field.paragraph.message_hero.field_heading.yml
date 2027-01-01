@@ -1,0 +1,19 @@
+uuid: de3eeacc-f15f-41f2-aac3-7fbbf88a4cf8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.message_hero
+id: paragraph.message_hero.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: message_hero
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

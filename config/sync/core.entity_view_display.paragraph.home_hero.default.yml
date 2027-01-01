@@ -1,0 +1,25 @@
+uuid: de3b99ff-b658-43e1-bb09-0a005e92707b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.home_hero.field_anchor
+    - field.field.paragraph.home_hero.field_heading
+    - field.field.paragraph.home_hero.field_items
+    - field.field.paragraph.home_hero.field_lead
+    - field.field.paragraph.home_hero.field_link
+    - field.field.paragraph.home_hero.field_notes
+    - paragraphs.paragraphs_type.home_hero
+id: paragraph.home_hero.default
+targetEntityType: paragraph
+bundle: home_hero
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  field_link: true
+  field_notes: true
+  search_api_excerpt: true

@@ -1,0 +1,19 @@
+uuid: 9671aa0b-39e9-4919-9256-2580899b9242
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_price
+    - paragraphs.paragraphs_type.item_way
+id: paragraph.item_way.field_price
+field_name: field_price
+entity_type: paragraph
+bundle: item_way
+label: Price
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

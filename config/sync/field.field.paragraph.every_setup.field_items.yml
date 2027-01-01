@@ -1,0 +1,31 @@
+uuid: 068fab23-fe8d-4fe9-8135-564a1ebfbcd4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.every_setup
+    - paragraphs.paragraphs_type.item_picture_text
+  module:
+    - entity_reference_revisions
+id: paragraph.every_setup.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: every_setup
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_picture_text: item_picture_text
+    negate: 0
+    target_bundles_drag_drop:
+      item_picture_text:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

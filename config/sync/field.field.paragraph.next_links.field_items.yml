@@ -1,0 +1,31 @@
+uuid: 05585e44-3d05-49a1-97e7-c0f65f05aa80
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.item_link_card
+    - paragraphs.paragraphs_type.next_links
+  module:
+    - entity_reference_revisions
+id: paragraph.next_links.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: next_links
+label: Links
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_link_card: item_link_card
+    negate: 0
+    target_bundles_drag_drop:
+      item_link_card:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

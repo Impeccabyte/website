@@ -1,0 +1,32 @@
+uuid: a420a4e9-2cd7-43e6-a396-657d977f68f3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.guide_search.field_anchor
+    - field.field.paragraph.guide_search.field_heading
+    - paragraphs.paragraphs_type.guide_search
+id: paragraph.guide_search.default
+targetEntityType: paragraph
+bundle: guide_search
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

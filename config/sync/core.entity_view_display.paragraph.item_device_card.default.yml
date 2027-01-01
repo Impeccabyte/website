@@ -1,0 +1,23 @@
+uuid: dbaabfb7-c45d-4629-9594-1b4682a3f7de
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_device_card.field_art
+    - field.field.paragraph.item_device_card.field_background
+    - field.field.paragraph.item_device_card.field_caption
+    - field.field.paragraph.item_device_card.field_heading
+    - field.field.paragraph.item_device_card.field_text
+    - paragraphs.paragraphs_type.item_device_card
+id: paragraph.item_device_card.default
+targetEntityType: paragraph
+bundle: item_device_card
+mode: default
+content: {  }
+hidden:
+  field_art: true
+  field_background: true
+  field_caption: true
+  field_heading: true
+  field_text: true
+  search_api_excerpt: true

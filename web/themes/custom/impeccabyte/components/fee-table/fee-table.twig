@@ -1,0 +1,38 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-fee-table">
+  <div class="wrap s-fee-table__inner">
+    <div class="s-fee-table__group">
+      <h2 class="big s-fee-table__heading">{{ heading }}</h2>
+      {% if lead %}
+        <p class="lead s-fee-table__lead">{{ lead }}</p>
+      {% endif %}
+    </div>
+    <table class="fee">
+      <thead>
+        <tr>
+          {% for line in columns %}
+            <th scope="col" class="label s-fee-table__cell-head">{{ line }}</th>
+          {% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for item in items %}
+          <tr>
+            <th scope="row">{{ item.heading }}</th>
+            {% if item.price %}
+              <td>{{ item.price }}</td>
+            {% endif %}
+            {% if item.monthly %}
+              <td>{{ item.monthly }}</td>
+            {% endif %}
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% if note %}
+      <div class="body rich s-fee-table__note">{{ note }}</div>
+    {% endif %}
+    {% if details %}
+      <div class="body rich s-fee-table__details">{{ details }}</div>
+    {% endif %}
+  </div>
+</section>

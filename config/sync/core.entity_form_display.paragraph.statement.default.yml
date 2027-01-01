@@ -1,0 +1,61 @@
+uuid: 8bb30b54-0dcf-4a36-af3d-6329be840a44
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.statement.field_anchor
+    - field.field.paragraph.statement.field_caption
+    - field.field.paragraph.statement.field_heading
+    - field.field.paragraph.statement.field_lead
+    - field.field.paragraph.statement.field_links
+    - paragraphs.paragraphs_type.statement
+  module:
+    - link
+id: paragraph.statement.default
+targetEntityType: paragraph
+bundle: statement
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_caption:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_lead:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_links:
+    type: link_default
+    weight: 2
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

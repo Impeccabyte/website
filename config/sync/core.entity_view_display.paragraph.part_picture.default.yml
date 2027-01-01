@@ -1,0 +1,21 @@
+uuid: a3ad18ae-d26c-45be-b9f9-8237dc91a091
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.part_picture.field_art
+    - field.field.paragraph.part_picture.field_background
+    - field.field.paragraph.part_picture.field_caption
+    - field.field.paragraph.part_picture.field_photo
+    - paragraphs.paragraphs_type.part_picture
+id: paragraph.part_picture.default
+targetEntityType: paragraph
+bundle: part_picture
+mode: default
+content: {  }
+hidden:
+  field_art: true
+  field_background: true
+  field_caption: true
+  field_photo: true
+  search_api_excerpt: true

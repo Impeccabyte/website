@@ -1,0 +1,50 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-guide-search" data-finder>
+  <div class="bg-blush">
+    <div class="wrap s-guide-search__top">
+      <a href="{{ back.url }}" class="label link s-guide-search__back">{{ art('icon-back') }}{{ back.title }}</a>
+      <h1 class="big s-guide-search__heading">{{ heading }}</h1>
+      {{ include('impeccabyte:search-field', {action: action, label: 'Search the guides'|t, value: q, wide: true, form_id: 'find'}, with_context = false) }}
+    </div>
+  </div>
+  <div class="wrap s-guide-search__grid">
+    <div>
+      <button type="button" class="chip s-guide-search__toggle" aria-expanded="false" aria-controls="find-filters" hidden>{{ 'Filter the list'|t }}</button>
+      <div id="find-filters" class="s-guide-search__filters">
+        {% for name, set in {topic: {label: 'Topic'|t, options: topics}, kind: {label: 'Kind'|t, options: kinds}} %}
+          <fieldset>
+            <legend>{{ set.label }}</legend>
+            {% for option in set.options %}
+              <label><input type="checkbox" form="find" name="{{ name }}[]" value="{{ option.id }}"{{ option.on ? ' checked' }}>{{ option.title }}</label>
+            {% endfor %}
+          </fieldset>
+        {% endfor %}
+        <button type="submit" form="find" class="ib-btn ib-btn--strong" data-finder-submit>{{ 'Show these'|t }}</button>
+      </div>
+    </div>
+    <div>
+      <div class="s-guide-search__count">
+        <h2 class="title-lg" aria-live="polite" data-finder-part="count">{{ count }}</h2>
+        <div data-finder-part="clear">
+          {% if dirty %}<a href="{{ action }}" class="chip" data-finder-clear>{{ 'Clear everything'|t }}</a>{% endif %}
+        </div>
+      </div>
+      <div data-finder-part="results">
+        {% if guides %}
+          <ul class="list s-guide-search__list">
+            {% for guide in guides %}
+              <li>{{ include('impeccabyte:guide-row', {guide: guide}, with_context = false) }}</li>
+            {% endfor %}
+          </ul>
+          {{ pager }}
+        {% else %}
+          <div class="bg-sky s-guide-search__none">
+            {{ art('nothing-found') }}
+            <h3>{{ wording.guide_search_heading }}</h3>
+            <p class="body">{{ wording.guide_search_text }}</p>
+            <a href="mailto:howdy@impeccabyte.com" class="ib-btn ib-btn--lg ib-btn--strong">{{ 'Ask a person'|t }}</a>
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>

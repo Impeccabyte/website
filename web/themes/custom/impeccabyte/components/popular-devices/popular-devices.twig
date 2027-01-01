@@ -1,0 +1,31 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-popular-devices">
+  <div class="wrap s-popular-devices__inner">
+    <div class="s-popular-devices__group">
+      <h2 class="big s-popular-devices__heading">{{ heading }}</h2>
+      {% if link %}
+        <a href="{{ link.url }}" class="ib-btn ib-btn--lg s-popular-devices__link">{{ link.title }}</a>
+      {% endif %}
+    </div>
+    <ul class="list shelf">
+      {% for device in devices %}
+        <li class="s-popular-devices__device">
+          <div class="ds">
+            <img src="{{ device.photo.url }}" alt="" decoding="async" loading="lazy" class="s-popular-devices__group-2{{ device.type.small_photo ? ' is-small' }}">
+          </div>
+          <div class="bd"></div>
+          <div class="tagp">
+            {% if device.title %}
+              <h3 class="title-md s-popular-devices__device-title">{{ device.title }}</h3>
+            {% endif %}
+            {% if device.text %}
+              <p class="body s-popular-devices__device-text">{{ device.text }}</p>
+            {% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+    {% if note %}
+      <div class="body rich s-popular-devices__note">{{ note }}</div>
+    {% endif %}
+  </div>
+</section>

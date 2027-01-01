@@ -1,0 +1,18 @@
+uuid: 60a56aa4-93b5-45e5-b1b4-3e2482520d81
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_needs_check
+field_name: field_needs_check
+entity_type: node
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,19 @@
+uuid: 9278eea4-817f-4ce2-a48e-35d3fceccda1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.numbered_band.field_anchor
+    - field.field.paragraph.numbered_band.field_heading
+    - field.field.paragraph.numbered_band.field_items
+    - paragraphs.paragraphs_type.numbered_band
+id: paragraph.numbered_band.default
+targetEntityType: paragraph
+bundle: numbered_band
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  search_api_excerpt: true

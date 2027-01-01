@@ -1,0 +1,31 @@
+uuid: 7478ca4f-766e-4e23-af7d-185d83d069f8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_extras
+    - node.type.service
+    - paragraphs.paragraphs_type.item_amount
+  module:
+    - entity_reference_revisions
+id: node.service.field_extras
+field_name: field_extras
+entity_type: node
+bundle: service
+label: 'Other lines on the receipt'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_amount: item_amount
+    negate: 0
+    target_bundles_drag_drop:
+      item_amount:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

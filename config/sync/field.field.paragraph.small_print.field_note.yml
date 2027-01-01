@@ -1,0 +1,24 @@
+uuid: 8e84a16f-5725-4b17-8441-1918e3981a73
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_note
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.small_print
+  module:
+    - text
+id: paragraph.small_print.field_note
+field_name: field_note
+entity_type: paragraph
+bundle: small_print
+label: Note
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

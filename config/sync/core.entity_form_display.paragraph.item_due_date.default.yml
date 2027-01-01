@@ -1,0 +1,48 @@
+uuid: bf137d01-641a-41b2-8052-c35c19b0ec7b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_due_date.field_day
+    - field.field.paragraph.item_due_date.field_heading
+    - field.field.paragraph.item_due_date.field_month
+    - field.field.paragraph.item_due_date.field_text
+    - paragraphs.paragraphs_type.item_due_date
+id: paragraph.item_due_date.default
+targetEntityType: paragraph
+bundle: item_due_date
+mode: default
+content:
+  field_day:
+    type: number
+    weight: 2
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_month:
+    type: number
+    weight: 1
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_text:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

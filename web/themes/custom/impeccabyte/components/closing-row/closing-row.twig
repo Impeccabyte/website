@@ -1,0 +1,10 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="{{ bg(background ?: 'blush') }} s-closing-row">
+  <div class="wrap s-closing-row__inner">
+    <h2 class="big s-closing-row__heading">{{ heading }}</h2>
+    <div class="s-closing-row__group">
+      {% for link in links %}
+        <a href="{{ link.url }}" class="ib-btn ib-btn--lg s-closing-row__link">{{ link.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+</section>

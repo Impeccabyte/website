@@ -1,0 +1,19 @@
+uuid: 65eef334-39d0-4a26-b1ec-4467086c2c5d
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - paragraphs
+id: paragraph.field_back
+field_name: field_back
+entity_type: paragraph
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

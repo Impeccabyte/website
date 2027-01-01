@@ -1,0 +1,19 @@
+uuid: 2e69ab4e-6032-42d7-b7ab-a3a616ddddd9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_columns
+    - paragraphs.paragraphs_type.cost_breakdown
+id: paragraph.cost_breakdown.field_columns
+field_name: field_columns
+entity_type: paragraph
+bundle: cost_breakdown
+label: 'Column names'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,10 @@
+uuid: 2dd0c1d5-fd9f-47e5-a9f1-f050c536c6c0
+langcode: en
+status: true
+dependencies: {  }
+id: statement
+label: 'Closing: send a statement'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

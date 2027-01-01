@@ -1,0 +1,17 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-walk">
+  <div class="wrap s-walk__inner">
+    <h2 class="big s-walk__heading">{{ heading }}</h2>
+    {{ art('walk-leash', 'lead2') }}
+    <ol class="list walk s-walk__walk">
+      {% for item in items %}
+        <li>
+          <h3 class="title-lg s-walk__item-heading">{{ item.heading }}</h3>
+          {% if item.text %}
+            <p class="body s-walk__item-text">{{ item.text }}</p>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ol>
+    {{ art('walk-dog', 'vdog') }}
+  </div>
+</section>

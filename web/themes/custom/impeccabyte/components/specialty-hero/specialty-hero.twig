@@ -1,0 +1,22 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="hero2 s-specialty-hero">
+  <div class="wrap s-specialty-hero__inner">
+    <div class="s-specialty-hero__group">
+      {% if back %}
+        <a href="{{ back.url }}" class="label link s-specialty-hero__back">{{ art('icon-back', 's-specialty-hero__iconback') }}{{ back.title }}</a>
+      {% endif %}
+      <h1 class="big s-specialty-hero__heading">{{ heading }}</h1>
+      {% if lead %}
+        <p class="lead s-specialty-hero__lead">{{ lead }}</p>
+      {% endif %}
+      {% if text %}
+        <p class="body s-specialty-hero__text">{{ text }}</p>
+      {% endif %}
+      {% if link %}
+        <a href="{{ link.url }}" class="ib-btn ib-btn--lg s-specialty-hero__link">{{ link.title }}</a>
+      {% endif %}
+    </div>
+    <div class="s-specialty-hero__group-2">
+      {{ art(art, 's-specialty-hero__art') }}
+    </div>
+  </div>
+</section>

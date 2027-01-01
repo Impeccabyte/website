@@ -1,0 +1,9 @@
+uuid: e0b29466-07ac-427c-935f-eda1bd3474e3
+langcode: en
+status: true
+dependencies: {  }
+name: 'Words worth knowing'
+vid: glossary
+description: 'The short list of words on the Guides page. Drag to change the order.'
+weight: 0
+new_revision: false

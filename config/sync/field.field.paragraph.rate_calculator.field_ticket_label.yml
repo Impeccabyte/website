@@ -1,0 +1,19 @@
+uuid: f33604cc-a29e-4cd7-aee7-86499e097a23
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_ticket_label
+    - paragraphs.paragraphs_type.rate_calculator
+id: paragraph.rate_calculator.field_ticket_label
+field_name: field_ticket_label
+entity_type: paragraph
+bundle: rate_calculator
+label: 'Second slider: label'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,19 @@
+uuid: e683c91b-3e64-4f0c-b8fb-f9a2a9cdf378
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lead
+    - paragraphs.paragraphs_type.device_catalog
+id: paragraph.device_catalog.field_lead
+field_name: field_lead
+entity_type: paragraph
+bundle: device_catalog
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

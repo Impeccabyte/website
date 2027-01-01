@@ -1,0 +1,19 @@
+uuid: 5a68268a-2d49-4726-809e-c7579eb7ae53
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_anchor
+    - paragraphs.paragraphs_type.device_catalog
+id: paragraph.device_catalog.field_anchor
+field_name: field_anchor
+entity_type: paragraph
+bundle: device_catalog
+label: 'Link name'
+description: 'Lets a link jump to this section. With the name "compare" the link ends in #compare. Leave it empty if you do not need it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

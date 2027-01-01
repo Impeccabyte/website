@@ -1,0 +1,25 @@
+uuid: 521f89a0-fd58-4bd2-a13d-c9e089e002d1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_topic
+    - node.type.guide
+    - taxonomy.vocabulary.guide_topic
+id: node.guide.field_topic
+field_name: field_topic
+entity_type: node
+bundle: guide
+label: Topic
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      guide_topic: guide_topic
+    auto_create: false
+field_type: entity_reference

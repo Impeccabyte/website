@@ -1,0 +1,102 @@
+@layer section {
+  .s-fee-receipt {
+    .rece {
+      display: grid;
+      grid-template-columns: minmax(0,460px) minmax(0,1fr);
+      gap: clamp(40px,6vw,104px);
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .rece {
+        grid-template-columns: minmax(0,1fr);
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-fee-receipt {
+    background: var(--surface-sunken);
+    .s-fee-receipt__inner {
+      padding-block: clamp(72px, 8vw, 128px);
+    }
+    .s-fee-receipt__prn {
+      transform: none;
+    }
+    .s-fee-receipt__rec {
+      width: 100%;
+    }
+    .s-fee-receipt__receipt-heading {
+      margin: 0;
+      text-align: center;
+      color: var(--text-strong);
+    }
+    .s-fee-receipt__receipt-caption {
+      margin: 4px 0 24px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+    .s-fee-receipt__item {
+      padding: 12px 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      border-top: 2px dashed var(--ink-200);
+    }
+    .s-fee-receipt__item-label {
+      font-weight: 400;
+      color: var(--text-strong);
+    }
+    .s-fee-receipt__item-value {
+      flex: 0 0 auto;
+      max-width: 62%;
+      text-align: right;
+      font-weight: 400;
+      color: var(--text-strong);
+    }
+    .s-fee-receipt__group {
+      margin-top: 12px;
+      padding: 18px 0;
+      border-top: 3px solid var(--ink-900);
+    }
+    .s-fee-receipt__group-2 {
+      padding: 12px 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      border-top: 0;
+    }
+    .s-fee-receipt__total-label {
+      font-weight: 500;
+      color: var(--text-strong);
+    }
+    .s-fee-receipt__total-value {
+      flex: 0 0 auto;
+      max-width: 62%;
+      text-align: right;
+      font-weight: 500;
+      color: var(--text-strong);
+    }
+    .s-fee-receipt__receipt-note {
+      margin: 0;
+      padding-top: 16px;
+      text-align: center;
+      border-top: 2px dashed var(--ink-200);
+      color: var(--ink-600);
+    }
+    .s-fee-receipt__group-3 {
+      position: sticky;
+      top: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .s-fee-receipt__heading {
+      font-size: clamp(38px, 5vw, 76px);
+    }
+    .s-fee-receipt__note {
+      margin: 0;
+      max-width: 40ch;
+    }
+  }
+}

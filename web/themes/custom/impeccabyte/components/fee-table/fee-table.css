@@ -1,0 +1,77 @@
+@layer section {
+  .s-fee-table {
+    .fee {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+    .fee th,
+    .fee td {
+      padding: 22px 20px 22px 0;
+      vertical-align: baseline;
+      border-top: 1px solid var(--border-default);
+      color: var(--ink-900);
+    }
+    .fee thead th {
+      border: 0;
+      padding-block: 0 14px;
+      color: var(--ink-600);
+    }
+    .fee tbody th {
+      font-weight: 400;
+      font-size: clamp(18px,2.2vw,30px);
+      letter-spacing: -.02em;
+      line-height: 1.15;
+    }
+    .fee td {
+      font-size: clamp(16px,2.2vw,30px);
+      letter-spacing: -.02em;
+      line-height: 1.2;
+    }
+    @media (max-width: 600px) {
+      .fee th,
+      .fee td {
+        padding-right: 10px;
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-fee-table {
+    .s-fee-table__inner {
+      padding-block: clamp(72px, 8vw, 128px) 0;
+      max-width: 1120px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+    .s-fee-table__group {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .s-fee-table__heading {
+      font-size: clamp(40px, 6vw, 92px);
+    }
+    .s-fee-table__lead {
+      margin: 0;
+      max-width: 46ch;
+      color: var(--ink-700);
+    }
+    .s-fee-table__cell-head {
+      width: 36%;
+    }
+    .s-fee-table__cell-head + .s-fee-table__cell-head {
+      width: 38%;
+    }
+    .s-fee-table__cell-head:last-child {
+      width: 26%;
+    }
+    .s-fee-table__note,
+    .s-fee-table__details {
+      margin: 0;
+      color: var(--ink-900);
+    }
+  }
+}

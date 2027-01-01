@@ -1,0 +1,10 @@
+uuid: 5c67bc9c-4da3-4ce0-a71b-2e629af186d7
+langcode: en
+status: true
+dependencies: {  }
+id: guide_search
+label: 'Guides: search page'
+icon_uuid: null
+icon_default: null
+description: 'The search field, the filters and the results. They fill themselves.'
+behavior_plugins: {  }

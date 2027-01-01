@@ -1,0 +1,21 @@
+uuid: f81efc6e-ac22-4e46-bee1-0c4a0c626649
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background
+    - paragraphs.paragraphs_type.closing_scene
+  module:
+    - options
+id: paragraph.closing_scene.field_background
+field_name: field_background
+entity_type: paragraph
+bundle: closing_scene
+label: 'Background color'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,20 @@
+@layer detail {
+  .s-trail {
+    ol {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 10px;
+    }
+    li {
+      display: flex;
+      align-items: center;
+      color: var(--ink-900);
+    }
+    :is(a, span) {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      color: var(--ink-900);
+    }
+  }
+}

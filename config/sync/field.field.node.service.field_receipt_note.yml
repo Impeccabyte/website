@@ -1,0 +1,19 @@
+uuid: 183e0aa0-5930-4874-a2cd-5490bb27fbab
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_receipt_note
+    - node.type.service
+id: node.service.field_receipt_note
+field_name: field_receipt_note
+entity_type: node
+bundle: service
+label: 'Note at the end of the receipt'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

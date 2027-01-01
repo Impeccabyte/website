@@ -1,0 +1,31 @@
+uuid: a42d28e3-d57d-4c1f-acaf-7320cc3cb00b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_points
+    - paragraphs.paragraphs_type.item_point
+    - paragraphs.paragraphs_type.two_prices
+  module:
+    - entity_reference_revisions
+id: paragraph.two_prices.field_points
+field_name: field_points
+entity_type: paragraph
+bundle: two_prices
+label: 'Points below'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_point: item_point
+    negate: 0
+    target_bundles_drag_drop:
+      item_point:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

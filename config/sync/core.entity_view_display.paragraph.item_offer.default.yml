@@ -1,0 +1,21 @@
+uuid: cf316c3a-7c66-4112-8e1c-0287448675ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_offer.field_art
+    - field.field.paragraph.item_offer.field_background
+    - field.field.paragraph.item_offer.field_heading
+    - field.field.paragraph.item_offer.field_link
+    - paragraphs.paragraphs_type.item_offer
+id: paragraph.item_offer.default
+targetEntityType: paragraph
+bundle: item_offer
+mode: default
+content: {  }
+hidden:
+  field_art: true
+  field_background: true
+  field_heading: true
+  field_link: true
+  search_api_excerpt: true

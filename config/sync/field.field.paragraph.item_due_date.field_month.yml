@@ -1,0 +1,23 @@
+uuid: 8e32cd9b-678d-4faf-ba2b-19f111dbf654
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_month
+    - paragraphs.paragraphs_type.item_due_date
+id: paragraph.item_due_date.field_month
+field_name: field_month
+entity_type: paragraph
+bundle: item_due_date
+label: Month
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

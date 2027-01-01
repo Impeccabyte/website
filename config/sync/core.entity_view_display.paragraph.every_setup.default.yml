@@ -1,0 +1,19 @@
+uuid: 0174b494-669f-4e0a-96fe-eaa03864ff70
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.every_setup.field_anchor
+    - field.field.paragraph.every_setup.field_heading
+    - field.field.paragraph.every_setup.field_items
+    - paragraphs.paragraphs_type.every_setup
+id: paragraph.every_setup.default
+targetEntityType: paragraph
+bundle: every_setup
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  search_api_excerpt: true

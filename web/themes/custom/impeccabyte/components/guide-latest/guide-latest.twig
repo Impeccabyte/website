@@ -1,0 +1,24 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-guide-latest">
+  <div class="s-guide-latest__top">
+    <h2 class="big s-guide-latest__heading">{{ heading }}</h2>
+    <div class="chips" role="group" aria-label="{{ 'Show a topic'|t }}">
+      <a href="{{ search }}" class="chip" data-topic="">{{ 'Everything'|t }}</a>
+      {% for topic in topics %}
+        <a href="{{ topic.url }}" class="chip" data-topic="{{ topic.id }}">{{ topic.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+  <p class="body s-guide-latest__count" role="status">{{ 'The newest guides on everything'|t }}</p>
+  <div class="thirds">
+    {% for guide in guides %}
+      <div data-topic="{{ guide.topic.id }}"{{ loop.index > 6 ? ' hidden' }}>
+        {{ include('impeccabyte:guide-card', {guide: guide}, with_context = false) }}
+      </div>
+    {% endfor %}
+  </div>
+  {% if guides|length > 6 %}
+    <div class="s-guide-latest__more">
+      <a href="{{ search }}" class="ib-btn ib-btn--lg ib-btn--strong">{{ 'Show more guides'|t }}</a>
+    </div>
+  {% endif %}
+</section>

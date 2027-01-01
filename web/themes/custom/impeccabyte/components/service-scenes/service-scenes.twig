@@ -1,0 +1,24 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-service-scenes">
+  <h2 class="big s-service-scenes__heading">{{ heading }}</h2>
+  {% if lead %}
+    <p class="lead s-service-scenes__lead">{{ lead }}</p>
+  {% endif %}
+  <div class="ends">
+    {% for service in services %}
+      <a href="{{ service.url }}" class="{{ bg(loop.index is odd ? 'sky' : 'fog') }}">
+        {{ art(service.art_wide, 's-service-scenes__service-art') }}
+        <span class="s-service-scenes__text">
+          {% if service.title %}
+            <span class="s-service-scenes__service-title">{{ service.title }}</span>
+          {% endif %}
+          {% if service.summary %}
+            <span class="body s-service-scenes__service-summary">{{ service.summary }}</span>
+          {% endif %}
+          {% if service.price %}
+            <span class="s-service-scenes__service-price">{{ service.price }} {% if service.price_note %}<span class="body s-service-scenes__service-price-note">{{ service.price_note }}</span>{% endif %}</span>
+          {% endif %}
+        </span>
+      </a>
+    {% endfor %}
+  </div>
+</section>

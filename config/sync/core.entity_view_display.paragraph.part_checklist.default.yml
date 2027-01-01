@@ -1,0 +1,17 @@
+uuid: 6ce0fca1-41f2-4ca5-a83b-4edc61337bdf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.part_checklist.field_heading
+    - field.field.paragraph.part_checklist.field_lines
+    - paragraphs.paragraphs_type.part_checklist
+id: paragraph.part_checklist.default
+targetEntityType: paragraph
+bundle: part_checklist
+mode: default
+content: {  }
+hidden:
+  field_heading: true
+  field_lines: true
+  search_api_excerpt: true

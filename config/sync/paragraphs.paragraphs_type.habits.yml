@@ -1,0 +1,10 @@
+uuid: 873f8bc7-2c00-4ed7-862b-7671d17439e1
+langcode: en
+status: true
+dependencies: {  }
+id: habits
+label: 'Color cards'
+icon_uuid: null
+icon_default: null
+description: 'Two rows of colored cards.'
+behavior_plugins: {  }

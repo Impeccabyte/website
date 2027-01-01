@@ -1,0 +1,36 @@
+uuid: 89f6c911-35ae-4fad-98cd-8430933c255c
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.basic_html
+    - filter.format.guide
+    - node.type.guide
+    - workflows.workflow.guides
+  module:
+    - content_moderation
+    - filter
+    - media
+    - node
+    - system
+    - toolbar
+id: guide_writer
+label: 'Guide writer'
+weight: 4
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access content overview'
+  - 'access media overview'
+  - 'access toolbar'
+  - 'create guide content'
+  - 'create media'
+  - 'edit own guide content'
+  - 'use guides transition check'
+  - 'use guides transition create_new_draft'
+  - 'use text format basic_html'
+  - 'use text format guide'
+  - 'view guide revisions'
+  - 'view latest version'
+  - 'view own unpublished content'
+  - 'view the administration theme'

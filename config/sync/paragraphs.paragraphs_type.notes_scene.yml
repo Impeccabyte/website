@@ -1,0 +1,10 @@
+uuid: eeaa780f-dea5-412f-80f8-6c56af48cbfa
+langcode: en
+status: true
+dependencies: {  }
+id: notes_scene
+label: 'Three notes above a drawing'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

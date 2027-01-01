@@ -1,0 +1,10 @@
+uuid: 87cbccaa-67e3-468a-9965-4e6c5eb75a55
+langcode: en
+status: true
+dependencies: {  }
+id: readers
+label: 'Four cards with a footnote'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

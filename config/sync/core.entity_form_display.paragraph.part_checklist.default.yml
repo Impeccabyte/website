@@ -1,0 +1,32 @@
+uuid: 5da81aa0-c3bf-45e9-b088-c99a2bb36d9c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.part_checklist.field_heading
+    - field.field.paragraph.part_checklist.field_lines
+    - paragraphs.paragraphs_type.part_checklist
+id: paragraph.part_checklist.default
+targetEntityType: paragraph
+bundle: part_checklist
+mode: default
+content:
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_lines:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 1
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

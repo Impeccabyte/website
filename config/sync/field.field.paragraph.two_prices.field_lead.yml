@@ -1,0 +1,19 @@
+uuid: 81eabd5a-a5d9-48e9-a21c-e6eb22e4f8df
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lead
+    - paragraphs.paragraphs_type.two_prices
+id: paragraph.two_prices.field_lead
+field_name: field_lead
+entity_type: paragraph
+bundle: two_prices
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

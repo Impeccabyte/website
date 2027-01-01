@@ -1,0 +1,10 @@
+uuid: fb73a3ed-443e-462e-8322-7aab6133dc85
+langcode: en
+status: true
+dependencies: {  }
+id: deposits_hero
+label: 'Hero: four panels'
+icon_uuid: null
+icon_default: null
+description: 'Works best with four.'
+behavior_plugins: {  }

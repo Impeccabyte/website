@@ -1,0 +1,21 @@
+uuid: 8f2e3e01-c103-42b4-8f76-4872f67e9271
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_background
+    - node.type.guide
+  module:
+    - options
+id: node.guide.field_background
+field_name: field_background
+entity_type: node
+bundle: guide
+label: 'Color behind the cover'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,10 @@
+uuid: cb5bf8bc-aaf8-4d75-ba1b-5a05768d183c
+langcode: en
+status: true
+dependencies: {  }
+id: account_flow
+label: 'How money moves'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,19 @@
+uuid: 91548b55-bea1-4b48-92ae-f912473ea094
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.software_groups.field_anchor
+    - field.field.paragraph.software_groups.field_heading
+    - field.field.paragraph.software_groups.field_items
+    - paragraphs.paragraphs_type.software_groups
+id: paragraph.software_groups.default
+targetEntityType: paragraph
+bundle: software_groups
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  search_api_excerpt: true

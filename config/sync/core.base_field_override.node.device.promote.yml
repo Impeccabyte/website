@@ -1,0 +1,22 @@
+uuid: ee456c1d-853b-4113-97d8-475d344bb587
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.device
+id: node.device.promote
+field_name: promote
+entity_type: node
+bundle: device
+label: Promoted
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

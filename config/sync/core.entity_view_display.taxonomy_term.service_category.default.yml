@@ -1,0 +1,24 @@
+uuid: 22abae45-4b04-4bc3-a8ef-2cd66e33b583
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.service_category.field_link
+    - taxonomy.vocabulary.service_category
+  module:
+    - text
+id: taxonomy_term.service_category.default
+targetEntityType: taxonomy_term
+bundle: service_category
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_link: true
+  search_api_excerpt: true

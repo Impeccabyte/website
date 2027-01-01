@@ -1,0 +1,44 @@
+@layer detail {
+  .s-message-hero {
+    &.bg-sky {
+      --far: #C3D9E3;
+    }
+    .s-message-hero__top {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      padding-block: clamp(44px, 5vw, 84px) clamp(16px, 2vw, 32px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 22px;
+      text-align: center;
+    }
+    .s-message-hero__heading {
+      max-width: 11em;
+      font-size: clamp(46px, 7.4vw, 112px);
+      line-height: .95;
+    }
+    .s-message-hero__lead {
+      margin: 0;
+      max-width: 46ch;
+      color: var(--ink-900);
+    }
+    .s-message-hero__links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .s-message-hero__label {
+      margin: 0;
+      color: var(--ink-900);
+    }
+    .s-message-hero__art {
+      height: clamp(270px, 23vw, 520px);
+    }
+    &.on-dark :is(.s-message-hero__heading, .s-message-hero__lead, .s-message-hero__label) {
+      color: var(--white);
+    }
+  }
+}

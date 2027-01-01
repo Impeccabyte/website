@@ -1,0 +1,17 @@
+uuid: 58f5d865-22f9-4c22-b024-54c215a7bb2b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.guide_topics.field_anchor
+    - field.field.paragraph.guide_topics.field_heading
+    - paragraphs.paragraphs_type.guide_topics
+id: paragraph.guide_topics.default
+targetEntityType: paragraph
+bundle: guide_topics
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  search_api_excerpt: true

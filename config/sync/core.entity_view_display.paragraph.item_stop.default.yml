@@ -1,0 +1,21 @@
+uuid: aa16054d-6883-4a61-9e1a-ae2b566fd89b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_stop.field_confirmed
+    - field.field.paragraph.item_stop.field_heading
+    - field.field.paragraph.item_stop.field_price
+    - field.field.paragraph.item_stop.field_text
+    - paragraphs.paragraphs_type.item_stop
+id: paragraph.item_stop.default
+targetEntityType: paragraph
+bundle: item_stop
+mode: default
+content: {  }
+hidden:
+  field_confirmed: true
+  field_heading: true
+  field_price: true
+  field_text: true
+  search_api_excerpt: true

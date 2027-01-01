@@ -1,0 +1,52 @@
+uuid: a9ba0a63-e289-4c3e-a96e-35cb402da02b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.price_tiles.field_anchor
+    - field.field.paragraph.price_tiles.field_heading
+    - field.field.paragraph.price_tiles.field_lead
+    - field.field.paragraph.price_tiles.field_services
+    - paragraphs.paragraphs_type.price_tiles
+id: paragraph.price_tiles.default
+targetEntityType: paragraph
+bundle: price_tiles
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_lead:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_services:
+    type: entity_reference_autocomplete
+    weight: 2
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 20
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

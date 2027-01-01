@@ -1,0 +1,36 @@
+uuid: 9d5878ad-370e-4ddf-bd51-fc8f57c9e71b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.guide_topic.field_art
+    - field.field.taxonomy_term.guide_topic.field_background
+    - field.field.taxonomy_term.guide_topic.field_groups
+    - field.field.taxonomy_term.guide_topic.field_lead
+    - field.field.taxonomy_term.guide_topic.field_offers
+    - field.field.taxonomy_term.guide_topic.field_scene
+    - field.field.taxonomy_term.guide_topic.field_start
+    - taxonomy.vocabulary.guide_topic
+  module:
+    - text
+id: taxonomy_term.guide_topic.default
+targetEntityType: taxonomy_term
+bundle: guide_topic
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_art: true
+  field_background: true
+  field_groups: true
+  field_lead: true
+  field_offers: true
+  field_scene: true
+  field_start: true
+  search_api_excerpt: true

@@ -1,0 +1,24 @@
+uuid: 21dc97c3-8e6d-4f59-85ba-15196ffce658
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_note
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.popular_devices
+  module:
+    - text
+id: paragraph.popular_devices.field_note
+field_name: field_note
+entity_type: paragraph
+bundle: popular_devices
+label: Note
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

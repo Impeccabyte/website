@@ -1,0 +1,19 @@
+uuid: 0e8de14d-be71-4cf8-bcb5-10d4a6ea5370
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_habits_heading
+    - node.type.author
+id: node.author.field_habits_heading
+field_name: field_habits_heading
+entity_type: node
+bundle: author
+label: Heading
+description: 'The color band at the end of their page. Leave it empty to hide the band.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

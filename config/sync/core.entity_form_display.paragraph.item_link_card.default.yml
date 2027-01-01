@@ -1,0 +1,32 @@
+uuid: 187d0735-0b5a-4f7d-94e4-f28dc93dbf47
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_link_card.field_background
+    - field.field.paragraph.item_link_card.field_link
+    - paragraphs.paragraphs_type.item_link_card
+  module:
+    - link
+id: paragraph.item_link_card.default
+targetEntityType: paragraph
+bundle: item_link_card
+mode: default
+content:
+  field_background:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_link:
+    type: link_default
+    weight: 1
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

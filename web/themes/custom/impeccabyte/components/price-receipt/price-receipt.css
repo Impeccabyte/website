@@ -1,0 +1,76 @@
+@layer detail {
+  .s-price-receipt {
+    overflow: hidden;
+    background: var(--brand);
+    color: var(--white);
+    .s-price-receipt__inner {
+      padding-block: clamp(64px, 7vw, 112px);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 56px;
+    }
+    .s-price-receipt__group {
+      flex: 1 1 420px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 28px;
+    }
+    .s-price-receipt__heading {
+      font-size: clamp(60px, 11vw, 176px);
+      line-height: .88;
+      color: var(--white);
+    }
+    .s-price-receipt__lead {
+      margin: 0;
+      max-width: 34ch;
+      color: var(--white);
+    }
+    .s-price-receipt__link {
+      background: var(--white);
+      color: var(--ink-900);
+      text-decoration: none;
+    }
+    .s-price-receipt__prn {
+      flex: 0 1 460px;
+    }
+    .s-price-receipt__receipt-heading {
+      margin: 0;
+      text-align: center;
+      color: var(--text-strong);
+    }
+    .s-price-receipt__receipt-caption {
+      margin: 4px 0 24px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+    .s-price-receipt__list {
+      margin: 0;
+    }
+    .s-price-receipt__item {
+      padding: 13px 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      border-top: 2px dashed var(--ink-200);
+    }
+    .s-price-receipt__item-label {
+      color: var(--text-body);
+    }
+    .s-price-receipt__item-value {
+      margin: 0;
+      text-align: right;
+      font-weight: 500;
+      color: var(--text-strong);
+    }
+    .s-price-receipt__receipt-note {
+      margin: 0;
+      padding-top: 18px;
+      text-align: center;
+      border-top: 2px dashed var(--ink-200);
+      color: var(--text-muted);
+    }
+  }
+}

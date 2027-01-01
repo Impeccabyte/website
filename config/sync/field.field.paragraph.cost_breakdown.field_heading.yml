@@ -1,0 +1,19 @@
+uuid: 32f6c64b-b1ca-4159-af23-7db2ca23c45e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.cost_breakdown
+id: paragraph.cost_breakdown.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: cost_breakdown
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,21 @@
+uuid: 17077d33-6706-434c-9ca2-d74fb6902f51
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.item_picture_link
+  module:
+    - options
+id: paragraph.item_picture_link.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: item_picture_link
+label: Drawing
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

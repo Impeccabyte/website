@@ -1,0 +1,19 @@
+uuid: 093decfb-8597-470e-be82-59cc4c809f62
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.numbered_steps.field_anchor
+    - field.field.paragraph.numbered_steps.field_heading
+    - field.field.paragraph.numbered_steps.field_items
+    - paragraphs.paragraphs_type.numbered_steps
+id: paragraph.numbered_steps.default
+targetEntityType: paragraph
+bundle: numbered_steps
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  search_api_excerpt: true

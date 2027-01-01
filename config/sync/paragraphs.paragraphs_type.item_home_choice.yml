@@ -1,0 +1,10 @@
+uuid: 00b0afdd-55d0-4ecf-87d3-5354eb1673b0
+langcode: en
+status: true
+dependencies: {  }
+id: item_home_choice
+label: Choice
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

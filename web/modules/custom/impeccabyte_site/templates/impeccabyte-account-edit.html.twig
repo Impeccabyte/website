@@ -1,0 +1,11 @@
+{#
+  Your own account.
+#}
+{{ include('impeccabyte:account-edit', {
+  messages: {'#type': 'status_messages'},
+  logout: path('user.logout.confirm'),
+  about: [form.field_name, form.account.mail, form.actions],
+  password: [form.account.current_pass, form.account.pass, form.change],
+  site: form['#site_settings'] ? [form.account.name, form.account.roles] : [],
+  rest: form|without('field_name', 'account', 'actions', 'change'),
+}, with_context = false) }}

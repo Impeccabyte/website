@@ -1,0 +1,19 @@
+uuid: 5fba294f-ed14-4121-8454-35b85458f43f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.industry_picker
+id: paragraph.industry_picker.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: industry_picker
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

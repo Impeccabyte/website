@@ -1,0 +1,21 @@
+uuid: e5f4b57c-d113-4da8-8095-11fa79576c42
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.scene_hero
+  module:
+    - options
+id: paragraph.scene_hero.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: scene_hero
+label: Drawing
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

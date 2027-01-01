@@ -1,0 +1,10 @@
+uuid: ea97df5c-a6db-46e3-94db-56d8b878c1c3
+langcode: en
+status: true
+dependencies: {  }
+id: statement_steps
+label: 'Closing: numbered cards'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

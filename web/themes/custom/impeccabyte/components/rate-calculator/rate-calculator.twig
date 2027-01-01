@@ -1,0 +1,59 @@
+{#
+  The estimate itself is worked out in rate-calculator.js, with the numbers in
+  the "Rates and fees" vocabulary.
+#}
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-rate-calculator" data-rates="{{ rates|json_encode }}">
+  <div class="wrap s-rate-calculator__inner">
+    <div>
+      {% if back %}
+        <a href="{{ back.url }}" class="label link s-rate-calculator__back">{{ art('icon-back', 's-rate-calculator__iconback') }}{{ back.title }}</a>
+      {% endif %}
+      <h1 class="big s-rate-calculator__heading">{{ heading }}</h1>
+    </div>
+    <div class="est card s-rate-calculator__est">
+      <div class="s-rate-calculator__group">
+        <div>
+          <div class="s-rate-calculator__group-2">
+            <label for="rate-volume" class="title-md s-rate-calculator__volume-label">{{ volume_label }}</label>
+            <output for="rate-volume" class="s-rate-calculator__group-3" data-volume>$30,000</output>
+          </div>
+          <input id="rate-volume" type="range" min="2000" max="100000" step="1000" aria-valuetext="$30,000" value="30000" autocomplete="off" class="s-rate-calculator__group-4">
+        </div>
+        <div>
+          <div class="s-rate-calculator__group-2">
+            <label for="rate-ticket" class="title-md s-rate-calculator__ticket-label">{{ ticket_label }}</label>
+            <output for="rate-ticket" class="s-rate-calculator__group-3" data-ticket>$50</output>
+          </div>
+          <input id="rate-ticket" type="range" min="5" max="200" step="5" aria-valuetext="$50" value="50" autocomplete="off" class="s-rate-calculator__group-4">
+        </div>
+      </div>
+      <div class="dark s-rate-calculator__group-5">
+        {% if results_heading %}
+          <h2 class="title-md s-rate-calculator__results-heading">{{ results_heading }}</h2>
+        {% endif %}
+        {% for program in ['simple', 'pro', 'cash'] %}
+          <div class="s-rate-calculator__item" data-program="{{ program }}" data-name="{{ items[loop.index0].heading }}">
+            <div class="s-rate-calculator__group-6">
+              <span class="title-lg s-rate-calculator__item-heading">{{ items[loop.index0].heading }}</span>
+              <span class="s-rate-calculator__text" data-cost></span>
+            </div>
+            <div class="s-rate-calculator__group-7"><div class="s-rate-calculator__group-8" data-bar></div></div>
+            <span class="body s-rate-calculator__item-text" data-note="{{ items[loop.index0].text }}">{{ items[loop.index0].text }}</span>
+          </div>
+        {% endfor %}
+        <p class="body s-rate-calculator__text-2" data-verdict></p>
+        <p class="body-sm s-rate-calculator__text-3" aria-live="polite" data-said></p>
+      </div>
+    </div>
+    <div class="s-rate-calculator__group-9">
+      {% if text %}
+        <p class="body s-rate-calculator__text-4">{{ text }}</p>
+      {% endif %}
+      <div class="s-rate-calculator__group-10">
+        {% for link in links %}
+          <a href="{{ link.url }}" class="ib-btn ib-btn--lg s-rate-calculator__link">{{ link.title }}</a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,27 @@
+uuid: 925ef221-df8b-43c5-9bd7-ce8e87107ce9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.connect_hero.field_anchor
+    - field.field.paragraph.connect_hero.field_back
+    - field.field.paragraph.connect_hero.field_heading
+    - field.field.paragraph.connect_hero.field_items
+    - field.field.paragraph.connect_hero.field_label
+    - field.field.paragraph.connect_hero.field_lead
+    - field.field.paragraph.connect_hero.field_link
+    - paragraphs.paragraphs_type.connect_hero
+id: paragraph.connect_hero.default
+targetEntityType: paragraph
+bundle: connect_hero
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_back: true
+  field_heading: true
+  field_items: true
+  field_label: true
+  field_lead: true
+  field_link: true
+  search_api_excerpt: true

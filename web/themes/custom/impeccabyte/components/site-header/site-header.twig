@@ -1,0 +1,96 @@
+{#
+  menus: one entry for each top-level link of the Main navigation menu.
+    title, url, id, art, groups (title, url, columns (title, links)), notes.
+    An entry without groups is a plain link.
+#}
+{% macro group(group) %}
+  <h2 class="s-site-header__group-heading">
+    {% if group.url %}
+      <a href="{{ group.url }}" class="hub">{{ group.title }}{{ art('icon-arrow-right') }}</a>
+    {% else %}
+      <span class="hub">{{ group.title }}</span>
+    {% endif %}
+  </h2>
+  <div class="s-site-header__columns" style="--columns: {{ group.columns|length }}">
+    {% for column in group.columns %}
+      <div>
+        {% if column.title %}
+          <h3 class="label s-site-header__column-heading">{{ column.title }}</h3>
+        {% endif %}
+        <ul>
+          {% for link in column.links %}
+            <li>
+              {% if link.description %}
+                <a href="{{ link.url }}" class="s-site-header__described">
+                  <span class="body">{{ link.title }}</span>
+                  <span class="body-sm">{{ link.description }}</span>
+                </a>
+              {% else %}
+                <a href="{{ link.url }}" class="body s-site-header__plain">{{ link.title }}</a>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% endfor %}
+  </div>
+{% endmacro %}
+<header class="s-site-header">
+  <div class="wrap s-site-header__bar">
+    <a href="{{ home }}" class="s-site-header__home" rel="home" aria-label="{{ '@site home'|t({'@site': site_name}) }}">{{ art('logo', 'ib-logo') }}</a>
+    <div class="ondesk s-site-header__menus">
+      {% for menu in menus %}
+        {% if menu.groups %}
+          <button type="button" class="label tb" aria-expanded="false" aria-controls="menu-{{ menu.id }}">{{ menu.title }}{{ art('icon-select') }}</button>
+          <div class="mega" id="menu-{{ menu.id }}" hidden>
+            <nav aria-label="{{ menu.title }}">
+              <div class="wrap halves">
+                {% for group in menu.groups %}
+                  <div class="half">{{ _self.group(group) }}</div>
+                {% endfor %}
+              </div>
+              {% if menu.notes %}
+                <div class="s-site-header__strip">
+                  <div class="wrap">
+                    <div class="mstrip">
+                      {% for note in menu.notes %}
+                        <p class="body-sm">{{ note.description }} <a href="{{ note.url }}" class="label">{{ note.title }}</a></p>
+                      {% endfor %}
+                    </div>
+                    {{ art(menu.art, 'lit mart') }}
+                  </div>
+                </div>
+              {% endif %}
+            </nav>
+          </div>
+        {% else %}
+          <a href="{{ menu.url }}" class="label tb">{{ menu.title }}</a>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <div class="s-site-header__buttons">
+      {% for button in buttons %}
+        <a href="{{ button.url }}" class="ondesk {{ loop.last ? 'ib-btn ib-btn--strong' : 'label tb' }}">{{ button.title }}</a>
+      {% endfor %}
+      <button type="button" aria-expanded="false" aria-controls="menu-phone" class="ib-btn ib-btn--secondary onphone" data-close="{{ 'Close'|t }}">{{ 'Menu'|t }}</button>
+    </div>
+  </div>
+  <button type="button" class="scrim ondesk" aria-label="{{ 'Close menu'|t }}" tabindex="-1" hidden></button>
+  <nav class="onphone wrap s-site-header__phone" id="menu-phone" aria-label="{{ 'Menu'|t }}" hidden>
+    {% for menu in menus %}
+      {% if menu.groups %}
+        <details>
+          <summary class="title-md">{{ menu.title }}{{ art('icon-select') }}</summary>
+          {% for group in menu.groups %}
+            <div class="s-site-header__phone-group">{{ _self.group(group) }}</div>
+          {% endfor %}
+        </details>
+      {% else %}
+        <a href="{{ menu.url }}" class="title-md s-site-header__phone-link">{{ menu.title }}</a>
+      {% endif %}
+    {% endfor %}
+    {% for button in buttons %}
+      <a href="{{ button.url }}" class="{{ loop.last ? 'ib-btn ib-btn--strong ib-btn--lg' : 'title-md s-site-header__phone-link' }}">{{ button.title }}</a>
+    {% endfor %}
+  </nav>
+</header>

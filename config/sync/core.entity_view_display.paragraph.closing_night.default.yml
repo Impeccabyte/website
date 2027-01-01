@@ -1,0 +1,21 @@
+uuid: b0a2c899-eb2e-4480-9707-0798ccd42ce4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.closing_night.field_anchor
+    - field.field.paragraph.closing_night.field_art
+    - field.field.paragraph.closing_night.field_heading
+    - field.field.paragraph.closing_night.field_links
+    - paragraphs.paragraphs_type.closing_night
+id: paragraph.closing_night.default
+targetEntityType: paragraph
+bundle: closing_night
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_art: true
+  field_heading: true
+  field_links: true
+  search_api_excerpt: true

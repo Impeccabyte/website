@@ -1,0 +1,21 @@
+uuid: 087062f6-7d8c-48b5-a722-974b31280de4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.part_tip
+  module:
+    - options
+id: paragraph.part_tip.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: part_tip
+label: Drawing
+description: 'Leave it empty for the light bulb.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

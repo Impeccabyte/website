@@ -1,0 +1,19 @@
+uuid: 6a5dead3-a073-4434-8825-424455a937d3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.item_offer
+id: paragraph.item_offer.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: item_offer
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

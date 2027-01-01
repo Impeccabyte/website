@@ -1,0 +1,19 @@
+uuid: becc9b3f-f835-47a7-8535-1766bbf53bb3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_label
+    - paragraphs.paragraphs_type.item_place
+id: paragraph.item_place.field_label
+field_name: field_label
+entity_type: paragraph
+bundle: item_place
+label: Label
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

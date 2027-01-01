@@ -1,0 +1,16 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-letter">
+  <div class="wrap s-letter__inner">
+    <article class="letter" data-in>
+      <h2 class="title-lg s-letter__heading">{{ heading }}</h2>
+      {% for line in lines %}
+        <p>{{ line }}</p>
+      {% endfor %}
+      {% if value %}
+        <p class="s-letter__value">{{ value }}</p>
+      {% endif %}
+      {% if caption %}
+        <p class="body s-letter__caption">{{ caption }}</p>
+      {% endif %}
+    </article>
+  </div>
+</section>

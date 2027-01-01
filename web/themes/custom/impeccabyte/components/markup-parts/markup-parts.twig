@@ -1,0 +1,24 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-markup-parts">
+  <div>
+    {{ art('pie-parts', 's-markup-parts__art') }}
+    {% if caption %}
+      <p class="body-sm s-markup-parts__caption">{{ caption }}</p>
+    {% endif %}
+  </div>
+  <div class="s-markup-parts__group">
+    <h2 class="big s-markup-parts__heading">{{ heading }}</h2>
+    <ol class="list s-markup-parts__list">
+      {% for item in items %}
+        <li class="s-markup-parts__item">
+          <span class="label {{ bg(item.background) }} s-markup-parts__text">{{ loop.index }}</span>
+          <span>
+            <span class="title-lg s-markup-parts__item-heading">{{ item.heading }}</span>
+            {% if item.text %}
+              <span class="body">{{ item.text }}</span>
+            {% endif %}
+          </span>
+        </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>

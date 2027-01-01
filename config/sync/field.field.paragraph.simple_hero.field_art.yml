@@ -1,0 +1,21 @@
+uuid: e978948f-9433-4f50-9044-8e306157a677
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.simple_hero
+  module:
+    - options
+id: paragraph.simple_hero.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: simple_hero
+label: Drawing
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

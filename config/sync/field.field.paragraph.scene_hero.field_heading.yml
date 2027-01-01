@@ -1,0 +1,19 @@
+uuid: 8e49e131-834e-4c00-a144-218c49adba2c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.scene_hero
+id: paragraph.scene_hero.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: scene_hero
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,10 @@
+uuid: 73d8581c-e513-46f9-a385-f0736652fdf5
+langcode: en
+status: true
+dependencies: {  }
+id: trades
+label: Trades
+icon_uuid: null
+icon_default: null
+description: 'Works best with five. The buildings in the street drawing point here in the same order.'
+behavior_plugins: {  }

@@ -1,0 +1,19 @@
+uuid: dcff2ccf-9803-4e8d-9244-578e6c94f9b1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_band_heading
+    - node.type.service
+id: node.service.field_band_heading
+field_name: field_band_heading
+entity_type: node
+bundle: service
+label: Heading
+description: 'Leave it empty to hide the color band.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

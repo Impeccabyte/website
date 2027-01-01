@@ -1,0 +1,10 @@
+uuid: e4c0a28c-16e3-43dc-890e-802002554bd9
+langcode: en
+status: true
+dependencies: {  }
+id: item_way
+label: 'Large card'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

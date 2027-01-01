@@ -1,0 +1,19 @@
+uuid: 10edf7b9-8a74-4a37-943a-5acb83dce788
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.specialty_hero
+id: paragraph.specialty_hero.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: specialty_hero
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

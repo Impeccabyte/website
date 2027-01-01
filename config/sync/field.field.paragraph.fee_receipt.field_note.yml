@@ -1,0 +1,24 @@
+uuid: a6378083-8735-4dd1-9a5c-b84e68e24fd4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_note
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.fee_receipt
+  module:
+    - text
+id: paragraph.fee_receipt.field_note
+field_name: field_note
+entity_type: paragraph
+bundle: fee_receipt
+label: Note
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

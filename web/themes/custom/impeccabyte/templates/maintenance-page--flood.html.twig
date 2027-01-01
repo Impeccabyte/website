@@ -1,0 +1,16 @@
+{#
+  After too many wrong passwords.
+#}
+{% set content %}
+  {{ include('impeccabyte:account-page', {
+    heading: 'Too many tries'|t,
+    lead: 'We’ve paused log-ins for this account to keep it safe. You can try again later, or reset your password now.'|t,
+    links: [
+      {title: 'Reset your password'|t, url: path('user.pass'), kind: 'ib-btn--primary'},
+      {title: 'Back to the website'|t, url: path('<front>'), kind: 'ib-btn--line'},
+    ],
+    background: 'coral',
+    art: 'account-locked',
+  }, with_context = false) }}
+{% endset %}
+{{ include('impeccabyte:notice-page', {content: content}, with_context = false) }}

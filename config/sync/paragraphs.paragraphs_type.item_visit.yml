@@ -1,0 +1,10 @@
+uuid: d76e4d08-3556-44ea-a758-4d50209dfade
+langcode: en
+status: true
+dependencies: {  }
+id: item_visit
+label: 'Visit plan'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

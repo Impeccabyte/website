@@ -1,0 +1,25 @@
+uuid: 818dbcfd-029c-4597-9047-ebea83a35b05
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.part_text.field_note
+    - paragraphs.paragraphs_type.part_text
+  module:
+    - text
+id: paragraph.part_text.default
+targetEntityType: paragraph
+bundle: part_text
+mode: default
+content:
+  field_note:
+    type: text_textarea
+    weight: 0
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

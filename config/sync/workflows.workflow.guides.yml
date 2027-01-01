@@ -1,0 +1,88 @@
+uuid: 0f056b2c-3d64-4470-bc55-b6f1f3364e78
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.guide
+  module:
+    - content_moderation
+id: guides
+label: Guides
+type: content_moderation
+type_settings:
+  states:
+    archived:
+      label: Archived
+      weight: 4
+      published: false
+      default_revision: true
+    draft:
+      label: Draft
+      weight: 0
+      published: false
+      default_revision: false
+    fact_check:
+      label: 'Fact check'
+      weight: 1
+      published: false
+      default_revision: false
+    published:
+      label: Published
+      weight: 3
+      published: true
+      default_revision: true
+    ready:
+      label: Ready
+      weight: 2
+      published: false
+      default_revision: false
+  transitions:
+    archive:
+      label: 'Take off the site'
+      from:
+        - published
+      to: archived
+      weight: 9
+    check:
+      label: 'Send to fact check'
+      from:
+        - draft
+        - fact_check
+      to: fact_check
+      weight: 6
+    create_new_draft:
+      label: 'Keep as a draft'
+      from:
+        - draft
+        - fact_check
+        - ready
+        - published
+        - archived
+      to: draft
+      weight: 5
+    publish:
+      label: Publish
+      from:
+        - draft
+        - fact_check
+        - ready
+        - published
+      to: published
+      weight: 8
+    ready:
+      label: 'Mark as ready'
+      from:
+        - fact_check
+        - ready
+      to: ready
+      weight: 7
+    restore:
+      label: 'Put back on the site'
+      from:
+        - archived
+      to: published
+      weight: 10
+  entity_types:
+    node:
+      - guide
+  default_moderation_state: draft

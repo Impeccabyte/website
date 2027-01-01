@@ -1,0 +1,22 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-timing">
+  <div class="wrap s-timing__inner">
+    <h2 class="big s-timing__heading">{{ heading }}</h2>
+    <div class="tm">
+      {% for item in items %}
+        <div{{ loop.first ? ' class="a"' : (loop.index == 2 ? ' class="b"') }}>
+          {% if loop.first %}
+            {{ art('day-close', 's-timing__art') }}
+          {% elseif loop.index == 2 %}
+            <div class="wk" aria-hidden="true">{% for day in ['Mon'|t, 'Tue'|t, 'Wed'|t, 'Thu'|t, 'Fri'|t, 'Sat'|t, 'Sun'|t] %}<i>{{ day }}</i>{% endfor %}</div>
+          {% endif %}
+          <div class="{{ loop.first ? 's-timing__group' : 's-timing__plain' }}">
+            <h3 class="title-lg s-timing__item-heading">{{ item.heading }}</h3>
+            {% for line in item.lines %}
+              <p class="body s-timing__text">{{ line }}</p>
+            {% endfor %}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

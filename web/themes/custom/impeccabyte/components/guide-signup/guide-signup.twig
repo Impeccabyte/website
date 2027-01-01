@@ -1,0 +1,21 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="bg-green dark on-dark s-guide-signup">
+  <div class="wrap s-guide-signup__inner">
+    <div>
+      <h2 class="big s-guide-signup__heading">{{ heading }}</h2>
+      {% if lead %}
+        <p class="lead s-guide-signup__lead">{{ lead }}</p>
+      {% endif %}
+    </div>
+    <form action="{{ action }}" method="post">
+      <label for="signup-email" class="title-md s-guide-signup__label">{{ 'Email address'|t }}</label>
+      <div class="s-guide-signup__row">
+        <input id="signup-email" type="email" name="email" autocomplete="email" maxlength="254" required>
+        <button type="submit" class="ib-btn ib-btn--lg s-guide-signup__button">{{ 'Sign me up'|t }}</button>
+      </div>
+      <div class="visually-hidden" aria-hidden="true">
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-label="{{ 'Leave this empty'|t }}">
+      </div>
+      <p class="body-sm s-guide-signup__status" role="status"></p>
+    </form>
+  </div>
+</section>

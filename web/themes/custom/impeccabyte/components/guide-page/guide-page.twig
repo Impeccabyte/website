@@ -1,0 +1,145 @@
+{% set toc %}
+  {% for id, title in contents %}
+    <li><a href="#{{ id }}">{{ title }}</a></li>
+  {% endfor %}
+{% endset %}
+<article class="s-guide-page">
+  <header class="sky {{ photo and not scene ? 'bg-sky' : bg(background) }} s-guide-page__header">
+    <div class="wrap s-guide-page__top">
+      {{ include('impeccabyte:trail', {links: [guides, topic]|filter(link => link)}, with_context = false) }}
+      <div class="s-guide-page__intro">
+        <h1 class="big s-guide-page__heading">{{ title }}</h1>
+        <p class="lead s-guide-page__lead">{{ summary }}</p>
+        <div class="body s-guide-page__by">
+          {% if author %}
+            <a href="{{ author.url }}">{{ include('impeccabyte:guide-portrait', {person: author, size: 44}, with_context = false) }}{{ author.title }}</a>
+          {% endif %}
+          <span>{{ 'Updated'|t }} <time datetime="{{ updated|date('Y-m-d') }}">{{ updated|date('F j, Y') }}</time></span>
+          {% if minutes %}
+            <span>{{ '@n min read'|t({'@n': minutes}) }}</span>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+    {% if scene %}
+      {{ art(scene, 'scene s-guide-page__scene') }}
+    {% else %}
+      <div class="wrap"><div class="s-guide-page__cover">{{ include('impeccabyte:guide-cover', {guide: {photo: photo, art: art, background: background}}, with_context = false) }}</div></div>
+    {% endif %}
+  </header>
+  <div class="wrap s-guide-page__grid">
+    {% if contents %}
+      <nav class="s-guide-page__toc" aria-label="{{ words.guide_contents }}">
+        <p class="label s-guide-page__small">{{ words.guide_contents }}</p>
+        <ul class="list">{{ toc }}</ul>
+      </nav>
+    {% endif %}
+    <div class="s-guide-page__text">
+      {% if contents %}
+        <details class="s-guide-page__toc-phone">
+          <summary class="title-md">{{ words.guide_contents }}</summary>
+          <ul class="list">{{ toc }}</ul>
+        </details>
+      {% endif %}
+      {% if takeaways %}
+        <div class="s-guide-page__short">
+          <h2>{{ words.guide_short }}</h2>
+          <ul class="list">
+            {% for line in takeaways %}
+              <li>{{ art('mark') }}<span>{{ line }}</span></li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endif %}
+      {% for part in parts %}
+        {{ include('impeccabyte:' ~ part.bundle|replace({'_': '-'}), part, with_context = false) }}
+      {% else %}
+        <div class="message message--care">{{ art('icon-alert') }}<p>{{ words.guide_unwritten }}</p></div>
+      {% endfor %}
+      {% if written and questions %}
+        <h2 id="questions">{{ words.questions_heading }}</h2>
+        {% for question in questions %}
+          <h3>{{ question.title }}</h3>
+          {{ question.answer }}
+        {% endfor %}
+      {% endif %}
+      {% if written and sources %}
+        <h2 id="sources">{{ words.guide_sources }}</h2>
+        {% if checked_line %}
+          <p>{{ checked_line }}</p>
+        {% endif %}
+        <ul class="list s-guide-page__sources">
+          {% for source in sources %}
+            <li><a href="{{ source.link.url }}">{{ source.link.title ?: source.link.url }}</a>{% if source.label %}, {{ source.label }}{% endif %}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+      {% if written and needs_check %}
+        <p class="body-sm s-guide-page__disclaimer">{{ words.guide_disclaimer }}</p>
+      {% endif %}
+      {% if author %}
+        <div class="s-guide-page__author">
+          {{ include('impeccabyte:guide-portrait', {person: author, size: 96}, with_context = false) }}
+          <div>
+            <p class="title-lg">{{ 'Written by'|t }} <a href="{{ author.url }}">{{ author.title }}</a></p>
+            <p class="body">{{ author.role }}.{% if checked_by %} {{ 'Checked by @name, @role.'|t({'@name': checked_by.title, '@role': checked_by.role}) }}{% endif %}</p>
+          </div>
+        </div>
+      {% endif %}
+      {% if written %}
+        <div class="s-guide-page__help" data-yes="{{ feedback.yes }}" data-no="{{ feedback.no }}" hidden>
+          <p class="title-md" id="helped">{{ words.guide_question }}</p>
+          <div class="chips" role="group" aria-labelledby="helped">
+            <button type="button" class="chip" aria-pressed="false" data-answer="yes" data-thanks="{{ words.guide_yes }}">{{ 'Yes'|t }}</button>
+            <button type="button" class="chip" aria-pressed="false" data-answer="no" data-thanks="{{ words.guide_no }}">{{ 'Not really'|t }}</button>
+          </div>
+          <p class="body" role="status"></p>
+        </div>
+      {% endif %}
+    </div>
+    <div class="s-guide-page__rail">
+      <div class="s-guide-page__handy" hidden>
+        <p class="label s-guide-page__small">{{ 'Keep it handy'|t }}</p>
+        <div class="chips">
+          <button type="button" class="chip" data-copy data-done="{{ 'Copied'|t }}">{{ 'Copy link'|t }}</button>
+          <button type="button" class="chip" data-print>{{ 'Print'|t }}</button>
+        </div>
+      </div>
+      {% if series %}
+        <nav class="s-guide-page__series" aria-label="{{ series.title }}">
+          <p class="label">{{ series.title }}</p>
+          <p class="body-sm">{{ 'Guide @n of @count'|t({'@n': series.current, '@count': series.items|length}) }}</p>
+          <ol class="list">
+            {% for item in series.items %}
+              <li>{% if loop.index == series.current %}<strong class="body-sm" aria-current="page">{{ item.label }}</strong>{% else %}<a class="body-sm" href="{{ item.guide.url }}">{{ item.label }}</a>{% endif %}</li>
+            {% endfor %}
+          </ol>
+        </nav>
+      {% endif %}
+    </div>
+  </div>
+</article>
+{% if series.next or related %}
+  <section class="wrap s-guide-page-next">
+    {% if series.next %}
+      {% set next = series.next %}
+      <a href="{{ next.url }}" class="{{ bg('gold') }} s-guide-page-next__card">
+        <span class="s-guide-page-next__text">
+          <span class="title-md">{{ 'Next in @series'|t({'@series': series.inline}) }}</span>
+          <h2 class="big s-guide-page-next__heading">{{ next.title }}</h2>
+          <span class="body">{{ [next.kind.title, next.minutes ? '@n min read'|t({'@n': next.minutes})]|filter(v => v)|join(' · ') }}</span>
+        </span>
+        {{ include('impeccabyte:guide-cover', {guide: next, fill: true}, with_context = false) }}
+      </a>
+    {% endif %}
+    {% if related %}
+      <h2 class="big s-guide-page-next__related">{{ words.guide_related }}</h2>
+      <div class="thirds">
+        {% for guide in related %}
+          {{ include('impeccabyte:guide-card', {guide: guide}, with_context = false) }}
+        {% endfor %}
+      </div>
+    {% endif %}
+  </section>
+{% endif %}
+{{ include('impeccabyte:guide-signup', signup, with_context = false) }}

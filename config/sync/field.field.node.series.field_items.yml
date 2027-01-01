@@ -1,0 +1,31 @@
+uuid: 7a3346c7-008c-4ab3-8d4b-7acd88b39677
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_items
+    - node.type.series
+    - paragraphs.paragraphs_type.item_series_guide
+  module:
+    - entity_reference_revisions
+id: node.series.field_items
+field_name: field_items
+entity_type: node
+bundle: series
+label: 'Guides in order'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_series_guide: item_series_guide
+    negate: 0
+    target_bundles_drag_drop:
+      item_series_guide:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

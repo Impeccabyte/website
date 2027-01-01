@@ -1,0 +1,19 @@
+uuid: a4418f96-407f-4945-8544-0f63da57cf43
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_field_label
+    - paragraphs.paragraphs_type.item_home_choice
+id: paragraph.item_home_choice.field_field_label
+field_name: field_field_label
+entity_type: paragraph
+bundle: item_home_choice
+label: 'Label of the list to pick from'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

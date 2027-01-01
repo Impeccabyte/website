@@ -1,0 +1,23 @@
+uuid: c70040ac-db8c-4749-937d-2ecb9df98b19
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_layout
+    - node.type.service
+  module:
+    - options
+id: node.service.field_layout
+field_name: field_layout
+entity_type: node
+bundle: service
+label: Layout
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: wide
+default_value_callback: ''
+settings: {  }
+field_type: list_string

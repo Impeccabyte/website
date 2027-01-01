@@ -1,0 +1,19 @@
+uuid: f4fa993e-11d8-4cfb-ba44-cefe6d70d3fe
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.doors.field_anchor
+    - field.field.paragraph.doors.field_heading
+    - field.field.paragraph.doors.field_items
+    - paragraphs.paragraphs_type.doors
+id: paragraph.doors.default
+targetEntityType: paragraph
+bundle: doors
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  search_api_excerpt: true

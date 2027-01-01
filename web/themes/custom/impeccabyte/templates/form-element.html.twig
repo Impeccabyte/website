@@ -1,0 +1,20 @@
+{#
+  One field of a form: label, field, hint and error.
+#}
+{% set id = element['#id'] %}
+<div{{ attributes.addClass('form-item', is_check ? 'field-check', disabled == 'disabled' ? 'is-disabled') }}>
+  {% if label_display in ['before', 'invisible'] %}{{ label }}{% endif %}
+  {% if prefix is not empty %}<span>{{ prefix }}</span>{% endif %}
+  {% if description_display == 'before' and description.content %}
+    <div{{ description.attributes.addClass('field-hint') }}>{{ description.content }}</div>
+  {% endif %}
+  {% if type == 'password' %}<div class="field-peek">{{ children }}</div>{% else %}{{ children }}{% endif %}
+  {% if suffix is not empty %}<span>{{ suffix }}</span>{% endif %}
+  {% if label_display == 'after' %}{{ label }}{% endif %}
+  {% if description_display in ['after', 'invisible'] and description.content %}
+    <div{{ description.attributes.addClass('field-hint', description_display == 'invisible' ? 'visually-hidden') }}>{{ description.content }}</div>
+  {% endif %}
+  {% if errors %}
+    <p class="field-error" id="{{ id }}--error">{{ art('icon-alert') }}<span>{{ errors }}</span></p>
+  {% endif %}
+</div>

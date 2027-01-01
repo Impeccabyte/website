@@ -1,0 +1,23 @@
+uuid: aeebba6b-73c1-44f0-a2f7-341dd940b5a1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_charge.field_amount
+    - field.field.paragraph.item_charge.field_background
+    - field.field.paragraph.item_charge.field_day
+    - field.field.paragraph.item_charge.field_heading
+    - field.field.paragraph.item_charge.field_text
+    - paragraphs.paragraphs_type.item_charge
+id: paragraph.item_charge.default
+targetEntityType: paragraph
+bundle: item_charge
+mode: default
+content: {  }
+hidden:
+  field_amount: true
+  field_background: true
+  field_day: true
+  field_heading: true
+  field_text: true
+  search_api_excerpt: true

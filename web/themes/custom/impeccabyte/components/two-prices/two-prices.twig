@@ -1,0 +1,40 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-two-prices">
+  <div class="wrap s-two-prices__inner">
+    <div class="s-two-prices__group">
+      <h2 class="big s-two-prices__heading">{{ heading }}</h2>
+      {% if lead %}
+        <p class="lead s-two-prices__lead">{{ lead }}</p>
+      {% endif %}
+    </div>
+    <div class="sw" role="group" aria-label="{{ 'Turn the price tag'|t }}">
+      {% for item in items|slice(0, 2) %}
+        <button type="button" aria-pressed="{{ loop.first ? 'true' : 'false' }}" data-side="{{ loop.first ? 'cash' : 'card' }}">{{ item.button }}</button>
+      {% endfor %}
+    </div>
+    <div class="tag" aria-live="polite">
+      <div class="tin" data-side="cash">
+        {% for item in items|slice(0, 2) %}
+          <div aria-hidden="{{ loop.first ? 'false' : 'true' }}" class="tf {{ bg(item.background) }} s-two-prices__item">
+            <span class="title-md">{{ item.heading }}</span>
+            {% if item.price %}
+              <p class="s-two-prices__item-price">{{ item.price }}</p>
+            {% endif %}
+            {% if item.text %}
+              <p class="body s-two-prices__item-text">{{ item.text }}</p>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="s-two-prices__group-2">
+      {% for item in points %}
+        <div>
+          <h3 class="title-lg s-two-prices__detail-heading">{{ item.heading }}</h3>
+          {% if item.text %}
+            <p class="body s-two-prices__detail-text">{{ item.text }}</p>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

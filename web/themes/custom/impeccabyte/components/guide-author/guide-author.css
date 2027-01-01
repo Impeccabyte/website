@@ -1,0 +1,91 @@
+@layer detail {
+  .s-guide-author {
+    .s-guide-author__hero {
+      width: 100%;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: clamp(24px, 5vw, 88px);
+      align-items: end;
+    }
+    .s-guide-author__text {
+      padding-block: 20px clamp(40px, 6vw, 96px);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .s-guide-author__heading {
+      margin-top: clamp(12px, 4vw, 72px);
+      font-size: clamp(52px, 8vw, 124px);
+      line-height: .92;
+    }
+    .s-guide-author__lead {
+      margin: 0;
+      max-width: 40ch;
+      color: var(--ink-900);
+    }
+    .s-guide-author__art {
+      height: clamp(300px, 42vw, 600px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      > svg {
+        height: 100%;
+      }
+    }
+    .s-guide-author__section {
+      padding-block: clamp(72px, 8vw, 128px);
+    }
+    .s-guide-author__title {
+      margin-bottom: 20px;
+      font-size: clamp(40px, 5.6vw, 88px);
+    }
+    .s-guide-author__title--habits {
+      margin-bottom: clamp(32px, 4vw, 60px);
+    }
+    .s-guide-author__more {
+      margin-top: 40px;
+    }
+    .s-guide-author__habits {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: clamp(20px, 2.4vw, 40px);
+      svg {
+        display: block;
+        width: 84px;
+        height: 84px;
+        margin-bottom: 18px;
+      }
+      h3 {
+        margin: 0 0 8px;
+        color: var(--ink-900);
+      }
+      p {
+        margin: 0;
+        color: var(--ink-900);
+      }
+    }
+    .s-guide-author__note {
+      margin: clamp(32px, 4vw, 56px) 0 0;
+      color: var(--ink-900);
+      a {
+        color: var(--ink-900);
+      }
+    }
+    @media (max-width: 960px) {
+      .s-guide-author__habits {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 860px) {
+      .s-guide-author__hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+    @media (max-width: 520px) {
+      .s-guide-author__habits {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  }
+}

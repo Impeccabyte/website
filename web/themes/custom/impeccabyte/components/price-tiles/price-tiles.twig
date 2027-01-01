@@ -1,0 +1,27 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-price-tiles">
+  <div class="wrap s-price-tiles__inner">
+    <div class="s-price-tiles__group">
+      <h2 class="big s-price-tiles__heading">{{ heading }}</h2>
+      {% if lead %}
+        <p class="lead s-price-tiles__lead">{{ lead }}</p>
+      {% endif %}
+    </div>
+    <div class="tiles">
+      {% for service in services %}
+        <a class="card" href="{{ service.url }}">
+          <span>
+            {% if service.title %}
+              <span class="s-price-tiles__service-title">{{ service.title }}</span>
+            {% endif %}
+            {% if service.summary %}
+              <span class="body s-price-tiles__service-summary">{{ service.summary }}</span>
+            {% endif %}
+          </span>
+          {% if service.price %}
+            <span class="s-price-tiles__service-price">{{ service.price }} {% if service.price_note %}<span class="body s-price-tiles__service-price-note">{{ service.price_note }}</span>{% endif %}</span>
+          {% endif %}
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,23 @@
+{% set tone = bg(background) %}
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="sky {{ tone }} s-message-hero">
+  <div class="wrap s-message-hero__top">
+    <h1 class="big s-message-hero__heading">{{ heading }}</h1>
+    {% if lead %}
+      <p class="lead s-message-hero__lead">{{ lead }}</p>
+    {% endif %}
+    {% if search %}
+      {{ include('impeccabyte:search-field', {action: search_url, label: 'Search the site'|t}, with_context = false) }}
+    {% endif %}
+    {% if links %}
+      <div class="s-message-hero__links">
+        {% for link in links %}
+          <a href="{{ link.url }}" class="ib-btn ib-btn--lg {{ loop.first ? 'ib-btn--strong' : 'ib-btn--white' }}">{{ link.title }}</a>
+        {% endfor %}
+      </div>
+    {% endif %}
+    {% if label %}
+      <p class="body-sm s-message-hero__label">{{ label }}</p>
+    {% endif %}
+  </div>
+  {{ art(art, 'scene s-message-hero__art') }}
+</section>

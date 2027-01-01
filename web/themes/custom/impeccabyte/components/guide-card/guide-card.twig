@@ -1,0 +1,7 @@
+{% set level = level|default('h3') %}
+<a href="{{ guide.url }}" class="s-guide-card">
+  {{ include('impeccabyte:guide-cover', {guide: guide}, with_context = false) }}
+  <span class="body-sm s-guide-card__topic">{{ guide.topic.title }}</span>
+  <{{ level }} class="s-guide-card__title">{{ guide.title }}</{{ level }}>
+  <span class="body-sm s-guide-card__kind">{{ [guide.kind.title, guide.minutes ? '@n min read'|t({'@n': guide.minutes})]|filter(v => v)|join(' · ') }}</span>
+</a>

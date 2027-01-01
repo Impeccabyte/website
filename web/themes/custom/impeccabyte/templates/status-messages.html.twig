@@ -1,0 +1,19 @@
+{#
+  Messages after a save or an error. The icon and the words carry the meaning,
+  so color is never the only clue.
+#}
+{% set kinds = {error: ['message--bad', 'icon-alert'], warning: ['message--care', 'icon-alert']} %}
+<div data-drupal-messages class="wrap above messages">
+  {% for type, messages in message_list %}
+    {% set kind = kinds[type]|default(['message--good', 'icon-done']) %}
+    {% for message in messages %}
+      <div class="message {{ kind[0] }}" role="{{ type == 'error' ? 'alert' : 'status' }}">
+        {{ art(kind[1]) }}
+        {% if status_headings[type] and loop.first %}
+          <h2 class="visually-hidden">{{ status_headings[type] }}</h2>
+        {% endif %}
+        <div>{{ message }}</div>
+      </div>
+    {% endfor %}
+  {% endfor %}
+</div>

@@ -1,0 +1,13 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-index-list">
+  <h2 class="big s-index-list__heading">{{ heading }}</h2>
+  <ul class="list ix">
+    {% for item in items %}
+      <li>
+        <span class="title-md s-index-list__item-heading">{{ item.heading }}</span>
+        {% if item.text %}
+          <span class="body s-index-list__item-text">{{ item.text }}</span>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+</section>

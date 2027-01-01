@@ -1,0 +1,30 @@
+{% set dark = background in ['slate', 'ink'] %}
+<div class="s-notice-page">
+  <header class="s-notice-page__header">
+    <div class="wrap"><a href="/" aria-label="{{ 'Impeccabyte home'|t }}">{{ art('logo') }}</a></div>
+  </header>
+  <main id="main" tabindex="-1">
+    {% if content %}
+      {{ content }}
+    {% else %}
+      <section class="{{ bg(background) }} s-notice-page__scene">
+        <div class="wrap s-notice-page__top">
+          <h1 class="big s-notice-page__heading">{{ heading }}</h1>
+          <p class="lead s-notice-page__lead">{{ lead }}</p>
+          <div class="s-notice-page__links">
+            {% for link in links %}
+              <a href="{{ link.url }}" class="ib-btn ib-btn--lg {{ loop.first ? (dark ? 'ib-btn--white' : 'ib-btn--strong') : 'ib-btn--line' }}">{{ link.title }}</a>
+            {% endfor %}
+          </div>
+          {% if label %}
+            <p class="body-sm s-notice-page__label">{{ label }}</p>
+          {% endif %}
+        </div>
+        {{ art(art, 'scene s-notice-page__art') }}
+      </section>
+    {% endif %}
+  </main>
+  <footer class="wrap s-notice-page__footer">
+    <p class="body-sm">© {{ 'now'|date('Y') }} Impeccabyte, LLC. <a href="mailto:howdy@impeccabyte.com">howdy@impeccabyte.com</a></p>
+  </footer>
+</div>

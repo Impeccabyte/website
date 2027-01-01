@@ -1,0 +1,10 @@
+uuid: dc5d7bce-5386-4add-b291-96dbba483df1
+langcode: en
+status: true
+dependencies: {  }
+id: item_tool_group
+label: 'Group of tools'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

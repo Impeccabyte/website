@@ -1,0 +1,31 @@
+uuid: 0c658094-9ca4-4a9e-9499-a36f08a15406
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.fork
+    - paragraphs.paragraphs_type.item_color_point
+  module:
+    - entity_reference_revisions
+id: paragraph.fork.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: fork
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_color_point: item_color_point
+    negate: 0
+    target_bundles_drag_drop:
+      item_color_point:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

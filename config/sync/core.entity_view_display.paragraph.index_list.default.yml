@@ -1,0 +1,19 @@
+uuid: b72d14a1-6f20-49b7-9063-4c4c3920e717
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.index_list.field_anchor
+    - field.field.paragraph.index_list.field_heading
+    - field.field.paragraph.index_list.field_items
+    - paragraphs.paragraphs_type.index_list
+id: paragraph.index_list.default
+targetEntityType: paragraph
+bundle: index_list
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  search_api_excerpt: true

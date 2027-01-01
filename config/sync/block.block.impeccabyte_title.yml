@@ -1,0 +1,18 @@
+uuid: ce4adaf8-0a14-48db-bb6f-0e8ae5c412f3
+langcode: en
+status: true
+dependencies:
+  theme:
+    - impeccabyte
+id: impeccabyte_title
+theme: impeccabyte
+region: title
+weight: 0
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

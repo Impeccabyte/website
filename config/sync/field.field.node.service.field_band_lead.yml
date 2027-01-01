@@ -1,0 +1,19 @@
+uuid: 6348b7e3-b305-4838-b5b0-6886a59e0e58
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_band_lead
+    - node.type.service
+id: node.service.field_band_lead
+field_name: field_band_lead
+entity_type: node
+bundle: service
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

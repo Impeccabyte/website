@@ -1,0 +1,17 @@
+uuid: ed08d117-21d6-4910-8827-bd2ffa05b0eb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.site_search.field_anchor
+    - field.field.paragraph.site_search.field_heading
+    - paragraphs.paragraphs_type.site_search
+id: paragraph.site_search.default
+targetEntityType: paragraph
+bundle: site_search
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  search_api_excerpt: true

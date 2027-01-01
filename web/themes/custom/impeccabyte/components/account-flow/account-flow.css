@@ -1,0 +1,104 @@
+@layer section {
+  .s-account-flow {
+    .flw {
+      display: grid;
+      grid-template-columns: 1fr 60px 1fr 60px 1fr;
+      align-items: center;
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+    .flw>div {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      text-align: center;
+    }
+    .flw>div svg {
+      width: min(100%,220px);
+      height: auto;
+    }
+    .flw>svg {
+      width: 60px;
+      height: 36px;
+    }
+    @media (max-width: 700px) {
+      .flw {
+        grid-template-columns: minmax(0,1fr);
+        justify-items: center;
+        gap: 12px;
+      }
+      .flw>div svg {
+        width: 150px;
+      }
+      .flw>svg {
+        transform: rotate(90deg);
+      }
+    }
+    .who {
+      display: grid;
+      grid-template-columns: repeat(3,minmax(0,1fr));
+      gap: 16px;
+    }
+    .who>div {
+      box-sizing: border-box;
+      padding: clamp(24px,2.6vw,38px);
+      border-radius: 28px;
+      background: var(--white);
+    }
+    .who li {
+      padding: 12px 0;
+      border-top: 1px solid var(--border-default);
+    }
+    @media (max-width: 860px) {
+      .who {
+        grid-template-columns: minmax(0,1fr);
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-account-flow {
+    background: #0B7457;
+    .s-account-flow__inner {
+      padding-block: clamp(72px, 8vw, 128px);
+    }
+    .s-account-flow__heading {
+      font-size: clamp(42px, 6.4vw, 102px);
+      max-width: 10em;
+      margin: 0 auto 20px;
+      text-align: center;
+      color: var(--white);
+    }
+    .s-account-flow__lead {
+      margin: 0 auto clamp(36px, 4.4vw, 68px);
+      max-width: 52ch;
+      text-align: center;
+      color: var(--white);
+    }
+    .s-account-flow__flow-heading {
+      margin: 0;
+      color: var(--white);
+    }
+    .s-account-flow__flow-text {
+      margin: 0;
+      max-width: 24ch;
+      color: var(--white);
+    }
+    .s-account-flow__who {
+      margin-top: clamp(40px, 5vw, 80px);
+    }
+    .s-account-flow__item-heading {
+      margin: 0 0 18px;
+      font-size: clamp(26px, 2.5vw, 38px);
+      font-weight: 400;
+      letter-spacing: -.03em;
+      line-height: 1.05;
+      color: var(--ink-900);
+    }
+    .s-account-flow__item {
+      color: var(--ink-900);
+    }
+  }
+}

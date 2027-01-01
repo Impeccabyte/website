@@ -1,0 +1,17 @@
+uuid: 150e0c97-2dd6-4010-aa4f-f736b4839481
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: 'main:'
+name: 'Guide series'
+type: series
+description: 'Guides in a fixed order, such as Your first shop. Each guide in it links to the next.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

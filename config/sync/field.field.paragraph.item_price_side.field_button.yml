@@ -1,0 +1,19 @@
+uuid: c1782507-0e5e-4921-be10-ecb94b18bacc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_button
+    - paragraphs.paragraphs_type.item_price_side
+id: paragraph.item_price_side.field_button
+field_name: field_button
+entity_type: paragraph
+bundle: item_price_side
+label: 'Button text'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

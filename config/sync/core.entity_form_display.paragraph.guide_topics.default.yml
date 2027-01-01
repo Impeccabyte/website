@@ -1,0 +1,32 @@
+uuid: 99d45cc5-b5a0-4b37-a6bf-ed33c4f87ea6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.guide_topics.field_anchor
+    - field.field.paragraph.guide_topics.field_heading
+    - paragraphs.paragraphs_type.guide_topics
+id: paragraph.guide_topics.default
+targetEntityType: paragraph
+bundle: guide_topics
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

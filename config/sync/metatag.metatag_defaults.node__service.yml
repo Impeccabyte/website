@@ -1,0 +1,8 @@
+uuid: 4e89073f-2a80-498d-8bed-7cc8b386369b
+langcode: en
+status: true
+dependencies: {  }
+id: node__service
+label: 'Content: Service'
+tags:
+  description: '[node:field_lead]'

@@ -1,0 +1,21 @@
+uuid: 5741e94b-10ae-4eb7-b2a2-876145c33c8a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.item_device_card
+  module:
+    - options
+id: paragraph.item_device_card.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: item_device_card
+label: Drawing
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

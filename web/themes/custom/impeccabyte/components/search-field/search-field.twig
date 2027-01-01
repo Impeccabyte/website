@@ -1,0 +1,10 @@
+{% set id = id|default('q') %}
+<form role="search" action="{{ action }}" method="get" class="s-search-field{{ wide ? ' s-search-field--wide' }}"{% if form_id %} id="{{ form_id }}"{% endif %}>
+  <label for="{{ id }}" class="visually-hidden">{{ label }}</label>
+  {{ art('icon-search', 's-search-field__icon') }}
+  <input id="{{ id }}" type="search" name="q" value="{{ value }}" maxlength="100"{% if value is not defined %} placeholder="{{ label }}"{% endif %} autocomplete="off">
+  {% for name, text in keep %}
+    {% if text %}<input type="hidden" name="{{ name }}" value="{{ text }}">{% endif %}
+  {% endfor %}
+  <button type="submit" class="ib-btn ib-btn--strong">{{ 'Search'|t }}</button>
+</form>

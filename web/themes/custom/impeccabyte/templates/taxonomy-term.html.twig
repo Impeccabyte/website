@@ -1,0 +1,8 @@
+{#
+  A guide topic has a page of its own. Other terms only show up inside pages.
+#}
+{% if data %}
+  {{ include('impeccabyte:guide-topic', data, with_context = false) }}
+{% else %}
+  <div{{ attributes }}>{{ content }}</div>
+{% endif %}

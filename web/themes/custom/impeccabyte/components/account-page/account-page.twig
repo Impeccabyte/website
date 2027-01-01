@@ -1,0 +1,30 @@
+<section class="s-account-page">
+  <div class="s-account-page__text">
+    <h1 class="big s-account-page__heading">{{ heading }}</h1>
+    {{ messages }}
+    {% if lead %}
+      <p class="lead s-account-page__lead">{{ lead }}</p>
+    {% endif %}
+    {% if content %}
+      <div class="fields">{{ content }}</div>
+    {% endif %}
+    {% if lines %}
+      <ul class="list s-account-page__lines">
+        {% for line in lines %}
+          <li class="body">{{ line }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+    {% if links %}
+      <div class="s-account-page__links">
+        {% for link in links %}
+          <a href="{{ link.url }}" class="ib-btn ib-btn--lg {{ link.kind ?: 'ib-btn--strong' }}">{{ link.title }}</a>
+        {% endfor %}
+      </div>
+    {% endif %}
+    {% if after %}
+      <p class="body s-account-page__after">{{ after }}</p>
+    {% endif %}
+  </div>
+  <div class="s-account-page__art {{ bg(background) }}">{{ art(art, 'scene') }}</div>
+</section>

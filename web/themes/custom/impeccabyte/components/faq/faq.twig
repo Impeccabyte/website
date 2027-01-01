@@ -1,0 +1,24 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-faq">
+  <div class="faq s-faq__faq">
+    <h2 class="big s-faq__heading">{{ heading }}</h2>
+    {% for question in questions %}
+      <details{{ loop.first ? ' open' }}>
+        {% if question.title %}
+          <summary class="title-md s-faq__question-title">{{ question.title }}{{ art('icon-plus', 'pm s-faq__iconplus') }}</summary>
+        {% endif %}
+        {% if question.answer %}
+          <div class="body rich s-faq__question-answer">{{ question.answer }}</div>
+        {% endif %}
+      </details>
+    {% endfor %}
+    <div class="s-faq__group">
+      <div class="cup" aria-hidden="true" data-loop data-src="{{ file_url(componentMetadata.path ~ '/coffee.json') }}">
+        {{ art('coffee', 's-faq__art') }}
+        <div></div>
+      </div>
+    </div>
+    {% if contact %}
+      <div class="body rich s-faq__text">{{ contact }}</div>
+    {% endif %}
+  </div>
+</section>

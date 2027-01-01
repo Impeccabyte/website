@@ -1,0 +1,17 @@
+uuid: fde6a8c3-4ae9-446f-9606-86643d25abba
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_picture_text.field_art
+    - field.field.paragraph.item_picture_text.field_text
+    - paragraphs.paragraphs_type.item_picture_text
+id: paragraph.item_picture_text.default
+targetEntityType: paragraph
+bundle: item_picture_text
+mode: default
+content: {  }
+hidden:
+  field_art: true
+  field_text: true
+  search_api_excerpt: true

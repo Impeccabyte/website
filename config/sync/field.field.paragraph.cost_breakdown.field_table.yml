@@ -1,0 +1,31 @@
+uuid: 0ae343e7-7d5d-4d95-a1ed-2261315e1ea3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_table
+    - paragraphs.paragraphs_type.cost_breakdown
+    - paragraphs.paragraphs_type.item_split_row
+  module:
+    - entity_reference_revisions
+id: paragraph.cost_breakdown.field_table
+field_name: field_table
+entity_type: paragraph
+bundle: cost_breakdown
+label: 'Table: rows'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_split_row: item_split_row
+    negate: 0
+    target_bundles_drag_drop:
+      item_split_row:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

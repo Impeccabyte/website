@@ -1,0 +1,19 @@
+uuid: 49d1a529-a9d8-4b4b-8d30-100276dcb91d
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+      - footer
+    parent: 'main:'
+name: Service
+type: service
+description: 'A service with a price, such as LLC or Annual report. It gets its own page and feeds the service lists.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

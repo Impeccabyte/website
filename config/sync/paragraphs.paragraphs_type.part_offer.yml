@@ -1,0 +1,10 @@
+uuid: 870d3b23-0331-432e-a2e6-12bffc170bea
+langcode: en
+status: true
+dependencies: {  }
+id: part_offer
+label: 'Our service'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

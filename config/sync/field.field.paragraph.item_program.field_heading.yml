@@ -1,0 +1,19 @@
+uuid: ff1cd88e-cc4b-455a-86e5-00abe86fa98a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.item_program
+id: paragraph.item_program.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: item_program
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

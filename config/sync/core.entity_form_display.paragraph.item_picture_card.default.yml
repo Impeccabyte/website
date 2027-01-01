@@ -1,0 +1,46 @@
+uuid: 87ed856c-05d1-430d-9979-1180afe1aa7c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_picture_card.field_art
+    - field.field.paragraph.item_picture_card.field_background
+    - field.field.paragraph.item_picture_card.field_heading
+    - field.field.paragraph.item_picture_card.field_text
+    - paragraphs.paragraphs_type.item_picture_card
+id: paragraph.item_picture_card.default
+targetEntityType: paragraph
+bundle: item_picture_card
+mode: default
+content:
+  field_art:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_background:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_text:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

@@ -1,0 +1,66 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="sky s-home-hero">
+  <button type="button" class="pause label" data-pause>{{ 'Pause motion'|t }}</button>
+  <div class="sun"></div>
+  <div class="wrap s-home-hero__inner">
+    <h1 class="big s-home-hero__heading">{{ heading }}</h1>
+    {% if lead %}
+      <p class="lead s-home-hero__lead">{{ lead }}</p>
+    {% endif %}
+    <div id="begin" class="s-home-hero__group">
+      <div class="who s-home-hero__who" role="group" aria-label="{{ 'Where are you?'|t }}">
+        {% for item in items|slice(0, 2) %}
+          <button type="button" aria-pressed="{{ loop.first ? 'true' : 'false' }}" class="label s-home-hero__item-label" data-choice="{{ loop.index0 }}">{{ item.label }}</button>
+        {% endfor %}
+      </div>
+      <div class="s-home-hero__group-2">
+        {% for item in items|slice(0, 2) %}
+          <div class="s-home-hero__group-3" data-panel="{{ loop.index0 }}"{{ loop.first ? '' : ' hidden' }}>
+            <div class="ib-field">
+              <label class="ib-field__label" for="home-need-{{ loop.index }}">{{ item.field_label }}</label>
+              <div class="ib-control">
+                <select id="home-need-{{ loop.index }}">
+                  {% for line in item.lines %}
+                    <option>{{ line }}</option>
+                  {% endfor %}
+                </select>
+                <span class="ib-control__affix">{{ art('icon-select') }}</span>
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+        <div class="s-home-hero__group-4">
+          <div class="ib-field">
+            <label class="ib-field__label" for="home-state">{{ 'State'|t }}</label>
+            <div class="ib-control">
+              <select id="home-state">
+                {% for state in ['Alabama', 'Alaska', 'Arizona', 'Arkansas', 'California', 'Colorado', 'Connecticut', 'Delaware', 'District of Columbia', 'Florida', 'Georgia', 'Hawaii', 'Idaho', 'Illinois', 'Indiana', 'Iowa', 'Kansas', 'Kentucky', 'Louisiana', 'Maine', 'Maryland', 'Massachusetts', 'Michigan', 'Minnesota', 'Mississippi', 'Missouri', 'Montana', 'Nebraska', 'Nevada', 'New Hampshire', 'New Jersey', 'New Mexico', 'New York', 'North Carolina', 'North Dakota', 'Ohio', 'Oklahoma', 'Oregon', 'Pennsylvania', 'Rhode Island', 'South Carolina', 'South Dakota', 'Tennessee', 'Texas', 'Utah', 'Vermont', 'Virginia', 'Washington', 'West Virginia', 'Wisconsin', 'Wyoming'] %}
+                  <option{{ state == 'Texas' ? ' selected' }}>{{ state }}</option>
+                {% endfor %}
+              </select>
+              <span class="ib-control__affix">{{ art('icon-select') }}</span>
+            </div>
+          </div>
+        </div>
+        {% if link %}
+          <a href="{{ link.url }}" class="ib-btn ib-btn--primary s-home-hero__link">{{ items[0].button }}</a>
+        {% endif %}
+      </div>
+      <p role="status" class="body-sm s-home-hero__text">{{ items[0].text|replace({'[state]': 'Texas'}) }}</p>
+      {% for item in items|slice(0, 2) %}
+        <template data-copy="{{ loop.index0 }}" data-button="{{ item.button }}">{{ item.text }}</template>
+      {% endfor %}
+    </div>
+    {% for item in notes|slice(0, 4) %}
+      <div class="note s-home-hero__note s-home-hero__note--{{ loop.index }}" style="--i: {{ loop.index }}">
+        {{ art(item.confirmed ? 'mark' : 'mark-open', 's-home-hero__mark') }}
+        <span class="s-home-hero__text-2">
+          <span class="label s-home-hero__note-heading">{{ item.heading }}</span>
+          {% if item.text %}
+            <span class="body-sm s-home-hero__note-text">{{ item.text }}</span>
+          {% endif %}
+        </span>
+      </div>
+    {% endfor %}
+  </div>
+  {{ art('street-day', 'street') }}
+</section>

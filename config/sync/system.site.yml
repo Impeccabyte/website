@@ -1,0 +1,14 @@
+_core:
+  default_config_hash: z5BsBzb3kCImKtg0mI-4meZ3rMj0gKf28dYRgN0Adug
+langcode: en
+uuid: 82220b15-ff91-4a32-9ba2-1ccf7d70308d
+name: Impeccabyte
+mail: howdy@impeccabyte.com
+slogan: ''
+page:
+  403: /access-denied
+  404: /page-not-found
+  front: /home
+weight_select_max: 100
+default_langcode: en
+mail_notification: null

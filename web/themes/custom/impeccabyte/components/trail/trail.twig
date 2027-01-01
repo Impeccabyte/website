@@ -1,0 +1,8 @@
+<nav class="s-trail" aria-label="{{ 'Breadcrumb'|t }}">
+  <ol class="list">
+    {% for link in links %}
+      {% if not loop.first %}<li aria-hidden="true">/</li>{% endif %}
+      <li>{% if link.url %}<a href="{{ link.url }}" class="label link">{{ link.title }}</a>{% else %}<span class="label">{{ link.title }}</span>{% endif %}</li>
+    {% endfor %}
+  </ol>
+</nav>

@@ -1,0 +1,19 @@
+uuid: dc246e85-455a-41ba-8e42-f7597292fdab
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_anchor
+    - paragraphs.paragraphs_type.price_receipt
+id: paragraph.price_receipt.field_anchor
+field_name: field_anchor
+entity_type: paragraph
+bundle: price_receipt
+label: 'Link name'
+description: 'Lets a link jump to this section. With the name "compare" the link ends in #compare. Leave it empty if you do not need it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

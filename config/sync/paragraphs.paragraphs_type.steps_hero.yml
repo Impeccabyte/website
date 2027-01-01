@@ -1,0 +1,10 @@
+uuid: 8edad2cb-eabf-4101-9cf0-b9c8f2ec6e9e
+langcode: en
+status: true
+dependencies: {  }
+id: steps_hero
+label: 'Hero: build a shop in steps'
+icon_uuid: null
+icon_default: null
+description: 'The drawing has five stages, one for each step.'
+behavior_plugins: {  }

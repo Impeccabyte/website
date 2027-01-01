@@ -1,0 +1,25 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-trades">
+  <div class="wrap s-trades__inner">
+    <h2 class="big s-trades__heading">{{ heading }}</h2>
+    <div class="trades" id="trades" data-in>
+      {% for item in items %}
+        <div class="trade {{ bg(item.background) }} s-trades__item" data-on="{{ loop.first ? 'true' : 'false' }}">
+          <button type="button" aria-expanded="{{ loop.first ? 'true' : 'false' }}" aria-disabled="{{ loop.first ? 'true' : 'false' }}" aria-controls="trade-{{ loop.index0 }}" aria-label="{{ item.label }}"></button>
+          <span class="lab" aria-hidden="true">{{ item.label }}</span>
+          <div class="more" id="trade-{{ loop.index0 }}">
+            <p class="label s-trades__item-label">{{ item.label }}</p>
+            <h3 class="s-trades__item-heading">{{ item.heading }}</h3>
+            <ul class="s-trades__list">
+              {% for line in item.lines %}
+                <li class="body s-trades__item-2" style="--i: {{ loop.index0 }}">{{ art('icon-check', 's-trades__art') }}{{ line }}</li>
+              {% endfor %}
+            </ul>
+          </div>
+          <div class="pic">
+            {{ art(item.art, 's-trades__item-art') }}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

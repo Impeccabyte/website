@@ -1,0 +1,19 @@
+uuid: 6bff1a82-dfd1-43d5-8c2a-2955c0f5b17d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_anchor
+    - paragraphs.paragraphs_type.year_hero
+id: paragraph.year_hero.field_anchor
+field_name: field_anchor
+entity_type: paragraph
+bundle: year_hero
+label: 'Link name'
+description: 'Lets a link jump to this section. With the name "compare" the link ends in #compare. Leave it empty if you do not need it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

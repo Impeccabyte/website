@@ -1,0 +1,19 @@
+uuid: b96a1e64-bdc4-4053-9b0f-652390df7c21
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lead
+    - paragraphs.paragraphs_type.billing_calendar
+id: paragraph.billing_calendar.field_lead
+field_name: field_lead
+entity_type: paragraph
+bundle: billing_calendar
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

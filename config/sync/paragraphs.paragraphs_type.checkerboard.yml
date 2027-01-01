@@ -1,0 +1,10 @@
+uuid: 5fcae08a-e167-486e-bd5d-380b8568add2
+langcode: en
+status: true
+dependencies: {  }
+id: checkerboard
+label: 'Checkerboard of services'
+icon_uuid: null
+icon_default: null
+description: 'Works best with four.'
+behavior_plugins: {  }

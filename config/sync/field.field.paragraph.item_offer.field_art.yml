@@ -1,0 +1,21 @@
+uuid: ec8804bd-2843-4c65-b98d-fa2cf44be375
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.item_offer
+  module:
+    - options
+id: paragraph.item_offer.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: item_offer
+label: Drawing
+description: 'From "Guide details".'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

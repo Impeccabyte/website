@@ -1,0 +1,9 @@
+uuid: 0ce1f09a-4653-44b2-9632-ba229dd0609c
+langcode: en
+status: true
+dependencies: {  }
+name: 'Rates and fees'
+vid: rates
+description: 'Prices that appear on many pages. Change one here and it changes everywhere. In a text, write [rate:key].'
+weight: 0
+new_revision: false

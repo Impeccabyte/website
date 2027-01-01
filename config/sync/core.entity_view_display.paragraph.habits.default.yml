@@ -1,0 +1,21 @@
+uuid: 3ea8ea35-2f8a-4d00-ac8b-e3e3a7710c00
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.habits.field_anchor
+    - field.field.paragraph.habits.field_heading
+    - field.field.paragraph.habits.field_items
+    - field.field.paragraph.habits.field_lead
+    - paragraphs.paragraphs_type.habits
+id: paragraph.habits.default
+targetEntityType: paragraph
+bundle: habits
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  search_api_excerpt: true

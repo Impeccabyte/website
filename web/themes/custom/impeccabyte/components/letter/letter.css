@@ -1,0 +1,43 @@
+@layer section {
+  .s-letter {
+    .letter {
+      position: relative;
+      box-sizing: border-box;
+      max-width: 880px;
+      margin: 0 auto;
+      padding: clamp(28px,5vw,76px);
+      border-radius: 6px;
+      background: var(--white);
+    }
+    .letter p {
+      margin: 0 0 1em;
+      font-size: clamp(19px,1.9vw,27px);
+      line-height: 1.5;
+      letter-spacing: -.01em;
+      color: var(--ink-900);
+    }
+  }
+}
+
+@layer detail {
+  .s-letter {
+    background: var(--brand);
+    .s-letter__inner {
+      padding-block: clamp(72px, 8vw, 128px);
+    }
+    .s-letter__heading {
+      margin: 0 0 1.4em;
+      color: var(--ink-900);
+    }
+    .s-letter__value {
+      margin: 1.6em 0 0;
+      font-size: clamp(30px, 3.2vw, 46px);
+      line-height: 1.1;
+      letter-spacing: -.03em;
+    }
+    .s-letter__caption {
+      margin: 4px 0 0;
+      color: var(--ink-700);
+    }
+  }
+}

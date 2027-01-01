@@ -1,0 +1,31 @@
+uuid: ad290095-e4c1-4cff-8f65-d04bcecaaa13
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.item_tool_group
+    - paragraphs.paragraphs_type.software_groups
+  module:
+    - entity_reference_revisions
+id: paragraph.software_groups.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: software_groups
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_tool_group: item_tool_group
+    negate: 0
+    target_bundles_drag_drop:
+      item_tool_group:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

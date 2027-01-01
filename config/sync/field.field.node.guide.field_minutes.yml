@@ -1,0 +1,23 @@
+uuid: 1cddbfe4-b644-4be9-bf24-1997983bf8e3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_minutes
+    - node.type.guide
+id: node.guide.field_minutes
+field_name: field_minutes
+entity_type: node
+bundle: guide
+label: 'Planned reading time, in minutes'
+description: 'Only used while there is no text. After that, we count the words.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

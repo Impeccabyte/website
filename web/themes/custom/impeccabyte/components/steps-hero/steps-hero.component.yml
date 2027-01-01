@@ -1,0 +1,10 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Hero: build a shop in steps"
+description: "The drawing has five stages, one for each step."
+group: Heroes
+status: stable
+libraryOverrides:
+  dependencies:
+    - core/drupal
+    - core/once
+    - impeccabyte/motion

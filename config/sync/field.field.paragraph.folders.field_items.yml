@@ -1,0 +1,31 @@
+uuid: 1faa6a4c-b3c8-4278-ba5b-f1095c0dbc06
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.folders
+    - paragraphs.paragraphs_type.item_folder
+  module:
+    - entity_reference_revisions
+id: paragraph.folders.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: folders
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_folder: item_folder
+    negate: 0
+    target_bundles_drag_drop:
+      item_folder:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

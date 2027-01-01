@@ -1,0 +1,10 @@
+uuid: 6bdddf8d-79c8-4803-84fb-a1723339545c
+langcode: en
+status: true
+dependencies: {  }
+id: connect_hero
+label: 'Hero: plug in a tool'
+icon_uuid: null
+icon_default: null
+description: 'The four cables in the drawing go with the first four tools.'
+behavior_plugins: {  }

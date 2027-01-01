@@ -1,0 +1,23 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="dark s-statement" data-in>
+  <div class="wrap s-statement__inner">
+    <div class="s-statement__group">
+      <h2 class="big s-statement__heading">{{ heading }}</h2>
+      {% if lead %}
+        <p class="lead s-statement__lead">{{ lead }}</p>
+      {% endif %}
+      <div class="s-statement__group-2">
+        {% for link in links %}
+          <a href="{{ link.url }}" class="ib-btn ib-btn--lg s-statement__link">{{ link.title }}</a>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="s-statement__group-3">
+      {{ art('scene-statement', 's-statement__art') }}
+    </div>
+  </div>
+  <div class="s-statement__group-4">
+    {% if caption %}
+      <p class="wrap body-sm s-statement__caption">{{ caption }}</p>
+    {% endif %}
+  </div>
+</section>

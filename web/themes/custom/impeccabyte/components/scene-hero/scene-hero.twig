@@ -1,0 +1,9 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="sky {{ bg(background) }} s-scene-hero">
+  <div class="wrap s-scene-hero__inner">
+    <h1 class="big s-scene-hero__heading">{{ heading }}</h1>
+    {% if lead %}
+      <p class="lead s-scene-hero__lead">{{ lead }}</p>
+    {% endif %}
+  </div>
+  {{ art(art, 'scene s-scene-hero__art') }}
+</section>

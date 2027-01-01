@@ -1,0 +1,31 @@
+uuid: 4ce12b73-938a-4f37-9272-444820cf6bf7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.fee_table
+    - paragraphs.paragraphs_type.item_fee_row
+  module:
+    - entity_reference_revisions
+id: paragraph.fee_table.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: fee_table
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_fee_row: item_fee_row
+    negate: 0
+    target_bundles_drag_drop:
+      item_fee_row:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

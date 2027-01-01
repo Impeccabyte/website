@@ -1,0 +1,19 @@
+uuid: 09c2929c-dad7-4607-bc92-5b4c096fb93f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.dispute_path
+id: paragraph.dispute_path.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: dispute_path
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

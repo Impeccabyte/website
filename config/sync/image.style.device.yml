@@ -1,0 +1,21 @@
+uuid: f7bbc301-d7a7-4762-88b8-fb460070e2ee
+langcode: en
+status: true
+dependencies: {  }
+name: device
+label: 'Device photo'
+effects:
+  2aa52805-3dbf-4da6-9432-6d72faef30d5:
+    uuid: 2aa52805-3dbf-4da6-9432-6d72faef30d5
+    id: image_scale
+    weight: 0
+    data:
+      width: 720
+      height: 720
+      upscale: false
+  c8285719-d9cd-4967-9465-f7c257785542:
+    uuid: c8285719-d9cd-4967-9465-f7c257785542
+    id: image_convert
+    weight: 1
+    data:
+      extension: webp

@@ -1,0 +1,5 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Services with wide drawings"
+description: "Names and prices come from each service. Give each service a wide drawing first."
+group: Sections
+status: stable

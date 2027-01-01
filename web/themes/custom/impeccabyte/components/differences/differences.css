@@ -1,0 +1,45 @@
+@layer section {
+  .s-differences {
+    .df {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: clamp(40px,5vw,80px) clamp(32px,6vw,112px);
+    }
+    .df h3 {
+      margin: 0 0 12px;
+      font-size: clamp(30px,4vw,60px);
+      font-weight: 400;
+      line-height: 1.02;
+      letter-spacing: -.04em;
+      color: var(--white);
+    }
+    @media (max-width: 760px) {
+      .df {
+        grid-template-columns: minmax(0,1fr);
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-differences {
+    background: #5C1E0D;
+    .s-differences__inner {
+      padding-block: clamp(72px, 8vw, 128px);
+      display: flex;
+      flex-direction: column;
+      gap: clamp(40px, 5vw, 80px);
+    }
+    .s-differences__heading {
+      margin: 0;
+      padding-bottom: 20px;
+      border-bottom: 2px solid #C98B63;
+      color: var(--white);
+    }
+    .s-differences__item-text {
+      margin: 0;
+      max-width: 36ch;
+      color: #FADFD5;
+    }
+  }
+}

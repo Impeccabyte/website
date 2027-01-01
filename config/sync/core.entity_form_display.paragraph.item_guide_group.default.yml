@@ -1,0 +1,34 @@
+uuid: 5085ab43-9378-4743-9be1-3524aa886b07
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_guide_group.field_guides
+    - field.field.paragraph.item_guide_group.field_heading
+    - paragraphs.paragraphs_type.item_guide_group
+id: paragraph.item_guide_group.default
+targetEntityType: paragraph
+bundle: item_guide_group
+mode: default
+content:
+  field_guides:
+    type: entity_reference_autocomplete
+    weight: 1
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 20
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

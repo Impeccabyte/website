@@ -1,0 +1,32 @@
+uuid: bcf1acaf-99e1-4701-8f7c-1b3db5a7a171
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.site_search.field_anchor
+    - field.field.paragraph.site_search.field_heading
+    - paragraphs.paragraphs_type.site_search
+id: paragraph.site_search.default
+targetEntityType: paragraph
+bundle: site_search
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

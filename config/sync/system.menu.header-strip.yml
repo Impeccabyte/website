@@ -1,0 +1,8 @@
+uuid: dc2505a1-de15-41d3-acbe-49e2043a90e7
+langcode: en
+status: true
+dependencies: {  }
+id: header-strip
+label: 'Header: notes under the menus'
+description: 'The top links must have the same names as in Main navigation. The description of each link is the question before it.'
+locked: false

@@ -1,0 +1,23 @@
+uuid: 999bfb86-0c4b-4f17-8f80-aa803306b361
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_industry.field_anchor
+    - field.field.paragraph.item_industry.field_background
+    - field.field.paragraph.item_industry.field_heading
+    - field.field.paragraph.item_industry.field_label
+    - field.field.paragraph.item_industry.field_text
+    - paragraphs.paragraphs_type.item_industry
+id: paragraph.item_industry.default
+targetEntityType: paragraph
+bundle: item_industry
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_background: true
+  field_heading: true
+  field_label: true
+  field_text: true
+  search_api_excerpt: true

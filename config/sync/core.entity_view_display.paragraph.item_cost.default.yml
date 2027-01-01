@@ -1,0 +1,17 @@
+uuid: 19c7b832-8290-45e7-8af3-f6d3fa2c7648
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_cost.field_label
+    - field.field.paragraph.item_cost.field_price
+    - paragraphs.paragraphs_type.item_cost
+id: paragraph.item_cost.default
+targetEntityType: paragraph
+bundle: item_cost
+mode: default
+content: {  }
+hidden:
+  field_label: true
+  field_price: true
+  search_api_excerpt: true

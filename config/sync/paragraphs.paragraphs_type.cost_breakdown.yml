@@ -1,0 +1,10 @@
+uuid: db6f4f03-fd72-4af3-aefe-a17fde8b96b1
+langcode: en
+status: true
+dependencies: {  }
+id: cost_breakdown
+label: 'Costs with an example'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

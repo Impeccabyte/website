@@ -1,0 +1,21 @@
+uuid: 4f2c93cb-c3ff-4e74-98a7-b7006a6c3222
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_tool_kind.field_confirmed
+    - field.field.paragraph.item_tool_kind.field_heading
+    - field.field.paragraph.item_tool_kind.field_status
+    - field.field.paragraph.item_tool_kind.field_text
+    - paragraphs.paragraphs_type.item_tool_kind
+id: paragraph.item_tool_kind.default
+targetEntityType: paragraph
+bundle: item_tool_kind
+mode: default
+content: {  }
+hidden:
+  field_confirmed: true
+  field_heading: true
+  field_status: true
+  field_text: true
+  search_api_excerpt: true

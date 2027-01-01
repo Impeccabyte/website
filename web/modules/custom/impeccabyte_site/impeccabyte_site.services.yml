@@ -1,0 +1,29 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+  Drupal\impeccabyte_site\Art: {}
+  Drupal\impeccabyte_site\Rates: {}
+  Drupal\impeccabyte_site\Presenter: {}
+  Drupal\impeccabyte_site\Guides: {}
+  Drupal\impeccabyte_site\SiteSearch: {}
+  Drupal\impeccabyte_site\MenuData: {}
+  logger.channel.impeccabyte_site:
+    parent: logger.channel_base
+    arguments: ['impeccabyte_site']
+  Drupal\impeccabyte_site\TwigExtension:
+    tags:
+      - { name: twig.extension }
+  Drupal\impeccabyte_site\Access\OwnPageAccess:
+    tags:
+      - { name: access_check, applies_to: _impeccabyte_own_page }
+  Drupal\impeccabyte_site\Routing\RouteSubscriber: {}
+  Drupal\impeccabyte_site\EventSubscriber\ErrorPageSubscriber: {}
+  Drupal\impeccabyte_site\StringTranslation\PlainWords:
+    tags:
+      - { name: string_translator, priority: 50 }
+  Drupal\impeccabyte_site\Theme\AccountThemeNegotiator:
+    arguments: ['@current_user', '@config.factory']
+    tags:
+      # Before the one that picks the admin theme.
+      - { name: theme_negotiator, priority: 10 }

@@ -1,0 +1,301 @@
+/* Small parts that many pages share: chips, messages, fields, tabs and page numbers. */
+@layer base {
+  .ib-btn--white {
+    background: var(--white);
+    color: var(--ink-900);
+  }
+  .ib-btn--white:hover {
+    background: var(--ink-100);
+  }
+  .ib-btn--line {
+    border-color: var(--ink-900);
+    color: var(--ink-900);
+  }
+  .ib-btn--line:hover {
+    background: rgba(16, 26, 32, .08);
+  }
+  .on-dark .ib-btn--line {
+    border-color: var(--white);
+    color: var(--white);
+  }
+  .ib-btn--risk {
+    border-color: #A8123E;
+    background: var(--white);
+    color: #A8123E;
+  }
+  .ib-btn:disabled {
+    border-color: transparent;
+    background: #EBEFF1;
+    color: #465761;
+    opacity: 1;
+  }
+  .back-link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--ink-900);
+  }
+  .back-link > svg {
+    width: 16px;
+    height: 16px;
+    flex: none;
+  }
+  .thirds {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(40px, 4vw, 64px) clamp(16px, 2vw, 28px);
+  }
+  @media (max-width: 960px) {
+    .thirds {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 600px) {
+    .thirds {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 36px;
+    }
+  }
+
+  /* Chips: filters and short links. */
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .chip {
+    min-height: 44px;
+    padding: 0 18px;
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #80919B;
+    border-radius: 22px;
+    background: var(--white);
+    font: 500 16px/1 var(--font-sans);
+    text-decoration: none;
+    color: var(--ink-900);
+    cursor: pointer;
+  }
+  .chip:hover {
+    border-color: var(--ink-900);
+    color: var(--ink-900);
+  }
+  .chip[aria-pressed=true],
+  .chip[aria-current] {
+    border-color: var(--ink-900);
+    background: var(--ink-900);
+    color: var(--white);
+  }
+
+  /* Messages. */
+  .message {
+    display: flex;
+    gap: 12px;
+    padding: 16px 18px;
+    border-radius: 16px;
+    background: var(--success-subtle);
+    font-size: 17px;
+    line-height: 1.45;
+    color: var(--ink-900);
+  }
+  .message > svg {
+    width: 20px;
+    height: 20px;
+    flex: none;
+    margin-top: 2px;
+    color: #0B7457;
+  }
+  .message :is(p, ul) {
+    margin: 0;
+  }
+  .message ul {
+    padding-left: 20px;
+  }
+  .message a {
+    color: var(--ink-900);
+  }
+  .message--care {
+    background: #FDF5E1;
+  }
+  .message--care > svg {
+    color: #7D5200;
+  }
+  .message--bad {
+    background: #FCEEF2;
+  }
+  .message--bad > svg {
+    color: #A8123E;
+  }
+
+  /* Fields. The same classes serve every form Drupal prints. */
+  .fields {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 100%;
+    max-width: 460px;
+  }
+  .field-label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--ink-900);
+  }
+  .field-input {
+    width: 100%;
+    height: 56px;
+    padding: 0 16px;
+    border: 1px solid #5D6E79;
+    border-radius: 14px;
+    background: var(--white);
+    font: 400 18px/1.3 var(--font-sans);
+    color: var(--ink-900);
+  }
+  textarea.field-input {
+    display: block;
+    height: 132px;
+    padding: 14px 16px;
+  }
+  input[type=file].field-input {
+    padding: 14px 16px;
+  }
+  .field-input[aria-invalid=true] {
+    border: 2px solid #A8123E;
+  }
+  .field-input:disabled {
+    border-color: #B3BFC6;
+    background: #EBEFF1;
+    color: #465761;
+  }
+  :is(.field-input, select, textarea):focus-visible {
+    outline: 3px solid var(--ink-900);
+    outline-offset: 3px;
+  }
+  .field-hint {
+    margin: 8px 0 0;
+    font-size: 15px;
+    line-height: 1.45;
+    color: var(--ink-700);
+  }
+  .field-error {
+    margin: 8px 0 0;
+    display: flex;
+    gap: 8px;
+    font-size: 16px;
+    line-height: 1.4;
+    font-weight: 500;
+    color: #A8123E;
+  }
+  .field-error > svg {
+    width: 20px;
+    height: 20px;
+    flex: none;
+    margin-top: 1px;
+  }
+  .field-check {
+    min-height: 44px;
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 12px;
+    align-items: start;
+  }
+  .field-check :is(input[type=checkbox], input[type=radio]) {
+    width: 24px;
+    height: 24px;
+    margin: 0;
+    accent-color: #0B7457;
+  }
+  .field-check label {
+    padding-top: 1px;
+    font-size: 17px;
+    line-height: 1.45;
+    cursor: pointer;
+    color: var(--ink-900);
+  }
+  .field-check :is(.field-hint, .field-error) {
+    grid-column: 2;
+    margin-top: 0;
+  }
+  .field-group {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .field-peek {
+    position: relative;
+  }
+  .field-peek > input {
+    padding-right: 88px;
+  }
+  .field-peek > button {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    height: 44px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    font: 500 16px/1 var(--font-sans);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+    color: var(--ink-900);
+  }
+
+  /* Tabs and page numbers. */
+  .tabs {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 24px;
+    border-bottom: 1px solid var(--border-default);
+    list-style: none;
+  }
+  .tabs a {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    border-bottom: 3px solid transparent;
+    font-size: 18px;
+    text-decoration: none;
+    color: var(--ink-700);
+  }
+  .tabs a[aria-current] {
+    border-color: var(--brand);
+    font-weight: 600;
+    color: var(--ink-900);
+  }
+  .pages {
+    margin-top: 40px;
+  }
+  .pages ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .pages :is(a, li > span) {
+    min-width: 44px;
+    height: 44px;
+    padding: 0 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 17px;
+    text-decoration: none;
+    color: var(--ink-900);
+  }
+  .pages a:hover {
+    background: #EBEFF1;
+  }
+  .pages [aria-current] {
+    background: var(--ink-900);
+    color: var(--white);
+  }
+}

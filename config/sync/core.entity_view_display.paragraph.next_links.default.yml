@@ -1,0 +1,21 @@
+uuid: 18961bfc-c199-4c24-aea0-23c11dfe8c73
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.next_links.field_anchor
+    - field.field.paragraph.next_links.field_heading
+    - field.field.paragraph.next_links.field_items
+    - field.field.paragraph.next_links.field_note
+    - paragraphs.paragraphs_type.next_links
+id: paragraph.next_links.default
+targetEntityType: paragraph
+bundle: next_links
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_note: true
+  search_api_excerpt: true

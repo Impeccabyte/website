@@ -1,0 +1,10 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Hero: the street"
+description: "The drawing and the form change with the two buttons."
+group: Heroes
+status: stable
+libraryOverrides:
+  dependencies:
+    - core/drupal
+    - core/once
+    - impeccabyte/motion

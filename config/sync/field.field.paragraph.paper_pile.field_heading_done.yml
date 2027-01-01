@@ -1,0 +1,19 @@
+uuid: affca03e-56d4-4097-9b72-5e67e4c72f6f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading_done
+    - paragraphs.paragraphs_type.paper_pile
+id: paragraph.paper_pile.field_heading_done
+field_name: field_heading_done
+entity_type: paragraph
+bundle: paper_pile
+label: 'Heading, once tidy'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

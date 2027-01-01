@@ -1,0 +1,20 @@
+uuid: 554ea184-83d2-4be5-85ef-12fe73f21765
+langcode: en
+status: true
+dependencies:
+  module:
+    - impeccabyte_site
+  theme:
+    - impeccabyte
+id: impeccabyte_header
+theme: impeccabyte
+region: header
+weight: 0
+provider: null
+plugin: impeccabyte_header
+settings:
+  id: impeccabyte_header
+  label: 'Site header'
+  label_display: '0'
+  provider: impeccabyte_site
+visibility: {  }

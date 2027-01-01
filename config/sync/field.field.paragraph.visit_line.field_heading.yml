@@ -1,0 +1,19 @@
+uuid: 861ed5e3-8460-4309-bcd6-4ada272f9009
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.visit_line
+id: paragraph.visit_line.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: visit_line
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

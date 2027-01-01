@@ -1,0 +1,19 @@
+uuid: ab92e643-382e-48f1-b801-8fdd1be3c9e0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_caption
+    - paragraphs.paragraphs_type.compare_types
+id: paragraph.compare_types.field_caption
+field_name: field_caption
+entity_type: paragraph
+bundle: compare_types
+label: 'Small text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

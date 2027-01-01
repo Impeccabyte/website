@@ -1,0 +1,19 @@
+uuid: 40c9f1fa-ca06-4e4d-9a1d-a6fb0b8232c2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_label
+    - paragraphs.paragraphs_type.item_cost
+id: paragraph.item_cost.field_label
+field_name: field_label
+entity_type: paragraph
+bundle: item_cost
+label: Label
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

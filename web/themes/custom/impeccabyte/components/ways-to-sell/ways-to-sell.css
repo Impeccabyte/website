@@ -1,0 +1,151 @@
+@layer section {
+  .s-ways-to-sell {
+    .h3 {
+      margin: 0;
+      font-weight: 400;
+      letter-spacing: -.03em;
+      line-height: 1.08;
+      text-wrap: balance;
+    }
+    .whole {
+      position: relative;
+    }
+    .whole a:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+    }
+    .whole a:focus-visible {
+      outline: none;
+    }
+    .whole:focus-within:has(a:focus-visible) {
+      outline: 3px solid var(--ink-900);
+      outline-offset: 3px;
+    }
+    .whole a:hover {
+      color: inherit;
+    }
+    .ways {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 20px;
+    }
+    .way {
+      box-sizing: border-box;
+      overflow: hidden;
+      border-radius: 36px;
+      color: var(--ink-900);
+      display: flex;
+    }
+    .way a {
+      color: inherit;
+      text-underline-offset: 4px;
+    }
+    .way .tx {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .way.bigw {
+      grid-row: 1/3;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .way.bigw .tx {
+      padding: clamp(28px,3.4vw,52px) clamp(28px,3.4vw,52px) 0;
+    }
+    .way.sm {
+      justify-content: space-between;
+    }
+    .way.sm .tx {
+      flex: 1;
+      padding: clamp(24px,2.4vw,36px);
+      padding-right: 0;
+    }
+    .way.sm>svg {
+      flex: none;
+      width: 42%;
+      align-self: flex-end;
+    }
+    @media (max-width: 1000px) {
+      .ways {
+        grid-template-columns: minmax(0,1fr);
+        grid-template-rows: none;
+      }
+      .way.bigw {
+        grid-row: auto;
+      }
+      .way {
+        border-radius: 28px;
+      }
+    }
+    @media (max-width: 480px) {
+      .way.sm {
+        flex-direction: column;
+      }
+      .way.sm .tx {
+        padding: 28px 24px 0;
+      }
+      .way.sm>svg {
+        width: 74%;
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-ways-to-sell {
+    padding-block: clamp(72px, 8vw, 128px);
+    display: flex;
+    flex-direction: column;
+    gap: clamp(32px, 4vw, 56px);
+    .s-ways-to-sell__heading {
+      font-size: clamp(40px, 6vw, 92px);
+    }
+    .s-ways-to-sell__item-heading {
+      color: inherit;
+    }
+    .s-ways-to-sell__item:nth-child(1) .s-ways-to-sell__item-heading {
+      font-size: clamp(34px, 4.4vw, 66px);
+    }
+    .s-ways-to-sell__item:nth-child(2) .s-ways-to-sell__item-heading,
+    .s-ways-to-sell__item:nth-child(3) .s-ways-to-sell__item-heading {
+      font-size: clamp(28px, 2.8vw, 42px);
+    }
+    .s-ways-to-sell__item-text {
+      margin: 0;
+      color: var(--ink-900);
+      max-width: 34ch;
+    }
+    .s-ways-to-sell__text {
+      margin: 4px 0 0;
+      color: var(--ink-900);
+    }
+    .s-ways-to-sell__item-price {
+      font-size: clamp(28px, 2.9vw, 42px);
+      line-height: 1.05;
+      letter-spacing: -.03em;
+    }
+    .s-ways-to-sell__item-price-note {
+      display: inline-block;
+    }
+    .s-ways-to-sell__item-link {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+    }
+    .s-ways-to-sell__iconarrow-right {
+      width: 18px;
+      height: 18px;
+      flex: 0 0 auto;
+    }
+    .s-ways-to-sell__item-art {
+      display: block;
+    }
+  }
+}

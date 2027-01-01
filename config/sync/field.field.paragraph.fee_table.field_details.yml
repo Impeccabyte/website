@@ -1,0 +1,24 @@
+uuid: 185c5f57-0731-47e0-9b7e-1f4fb41ebfb2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_details
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.fee_table
+  module:
+    - text
+id: paragraph.fee_table.field_details
+field_name: field_details
+entity_type: paragraph
+bundle: fee_table
+label: 'Second note'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

@@ -1,0 +1,59 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-compare-types">
+  <h2 class="big s-compare-types__heading">{{ heading }}</h2>
+  <div class="cmpw">
+    <table class="cmp">
+      <thead>
+        <tr>
+          <th scope="col" class="s-compare-types__cell-head"><span class="visually-hidden">{{ 'Compare'|t }}</span></th>
+          {% for item in items %}
+            <th scope="col" class="s-compare-types__item">
+              {{ art(item.art, 's-compare-types__item-art') }}
+              <span class="s-compare-types__item-heading">{{ item.heading }}</span>
+            </th>
+          {% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in rows %}
+          {% set index = loop.index0 %}
+          <tr>
+            <th scope="row" class="label s-compare-types__cell-head-2">{{ row }}</th>
+            {% for item in items %}
+              <td class="body s-compare-types__cell">{{ item.lines[index] }}</td>
+            {% endfor %}
+          </tr>
+        {% endfor %}
+      </tbody>
+      <tfoot>
+        <tr>
+          <td></td>
+          {% for item in items %}
+            <td>{% if item.link %}<a href="{{ item.link.url }}" class="ib-btn {{ loop.first ? 'ib-btn--strong' : 'ib-btn--secondary' }} s-compare-types__link">{{ item.link.title }}</a>{% endif %}</td>
+          {% endfor %}
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+  <div class="cmpc">
+    {% for item in items %}
+      <div class="card s-compare-types__group">
+        {{ art(item.art, 's-compare-types__art') }}
+        <h3 class="s-compare-types__title">{{ item.heading }}</h3>
+        <dl class="s-compare-types__list">
+          {% for row in rows %}
+            <div class="s-compare-types__group-2">
+              <dt class="body-sm s-compare-types__term">{{ row }}</dt>
+              <dd class="body s-compare-types__value">{{ item.lines[loop.index0] }}</dd>
+            </div>
+          {% endfor %}
+        </dl>
+        {% if item.link %}
+          <a href="{{ item.link.url }}" class="ib-btn {{ loop.first ? 'ib-btn--strong' : 'ib-btn--secondary' }} s-compare-types__link">{{ item.link.title }}</a>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+  {% if caption %}
+    <p class="body-sm s-compare-types__caption">{{ caption }}</p>
+  {% endif %}
+</section>

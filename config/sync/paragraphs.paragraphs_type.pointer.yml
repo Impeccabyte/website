@@ -1,0 +1,10 @@
+uuid: 5b4c9c46-ec45-4095-b22e-4e5aeac0395d
+langcode: en
+status: true
+dependencies: {  }
+id: pointer
+label: 'Large link card'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

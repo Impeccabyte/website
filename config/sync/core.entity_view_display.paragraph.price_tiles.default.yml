@@ -1,0 +1,21 @@
+uuid: 0f46fcf1-2974-4a2b-b229-70ddbadd4cab
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.price_tiles.field_anchor
+    - field.field.paragraph.price_tiles.field_heading
+    - field.field.paragraph.price_tiles.field_lead
+    - field.field.paragraph.price_tiles.field_services
+    - paragraphs.paragraphs_type.price_tiles
+id: paragraph.price_tiles.default
+targetEntityType: paragraph
+bundle: price_tiles
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_lead: true
+  field_services: true
+  search_api_excerpt: true

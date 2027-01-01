@@ -1,0 +1,19 @@
+uuid: 5b1884f5-c593-4530-8b56-6ec6cd35b212
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.item_guide_group
+id: paragraph.item_guide_group.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: item_guide_group
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

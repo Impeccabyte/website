@@ -1,0 +1,10 @@
+uuid: c76bfb34-3ba0-4291-9df9-a0126fb42e47
+langcode: en
+status: true
+dependencies: {  }
+id: item_suggestion
+label: Suggestion
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

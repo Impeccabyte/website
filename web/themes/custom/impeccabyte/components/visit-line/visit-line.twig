@@ -1,0 +1,26 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-visit-line">
+  <div class="wrap s-visit-line__inner">
+    <div class="s-visit-line__group">
+      <h2 class="big s-visit-line__heading">{{ heading }}</h2>
+      {% if text %}
+        <p class="body s-visit-line__text">{{ text }}</p>
+      {% endif %}
+    </div>
+    <ul class="list mile">
+      {% for item in items %}
+        <li>
+          <h3 class="title-md s-visit-line__item-heading">{{ item.heading }}</h3>
+          {% if item.price %}
+            <p class="s-visit-line__item-price">{{ item.price }}</p>
+          {% endif %}
+          {% if item.text %}
+            <p class="body s-visit-line__item-text">{{ item.text }}</p>
+          {% endif %}
+          {% if item.caption %}
+            <p class="body-sm s-visit-line__item-caption">{{ item.caption }}</p>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

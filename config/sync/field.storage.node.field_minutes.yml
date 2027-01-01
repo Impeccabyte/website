@@ -1,0 +1,20 @@
+uuid: d2b290a0-f2a0-4124-a906-128bf10df40f
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_minutes
+field_name: field_minutes
+entity_type: node
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

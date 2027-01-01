@@ -1,0 +1,21 @@
+uuid: 1e173460-420a-4847-952c-a2023ccc824f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_art
+    - node.type.service
+  module:
+    - options
+id: node.service.field_art
+field_name: field_art
+entity_type: node
+bundle: service
+label: Drawing
+description: 'Drawings for the wide layout are under "Services, wide". See all of them under Content, Drawings.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,19 @@
+uuid: 62e655e4-469c-4d7b-95b4-08cda1220a06
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.part_tip
+id: paragraph.part_tip.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: part_tip
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

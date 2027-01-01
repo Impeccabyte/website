@@ -1,0 +1,10 @@
+uuid: 58bf6dcb-bff4-450a-81ed-0dcc5c12237e
+langcode: en
+status: true
+dependencies: {  }
+id: item_stop
+label: Stop
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

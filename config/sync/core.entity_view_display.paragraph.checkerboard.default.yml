@@ -1,0 +1,25 @@
+uuid: e21eac34-221c-4e61-9b79-67a130f7c950
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.checkerboard.field_anchor
+    - field.field.paragraph.checkerboard.field_caption
+    - field.field.paragraph.checkerboard.field_heading
+    - field.field.paragraph.checkerboard.field_items
+    - field.field.paragraph.checkerboard.field_text
+    - field.field.paragraph.checkerboard.field_text_heading
+    - paragraphs.paragraphs_type.checkerboard
+id: paragraph.checkerboard.default
+targetEntityType: paragraph
+bundle: checkerboard
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_caption: true
+  field_heading: true
+  field_items: true
+  field_text: true
+  field_text_heading: true
+  search_api_excerpt: true

@@ -1,0 +1,31 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-checked-list">
+  <div class="wrap s-checked-list__inner">
+    <h2 class="big s-checked-list__heading">{{ heading }}</h2>
+    <div>
+      <div class="label s-checked-list__label">{{ label }}</div>
+      <ul class="list tk4">
+        {% for item in checks %}
+          <li>
+            <span class="s-checked-list__text">
+              {{ art(item.confirmed ? 'icon-check' : 'icon-question', 's-checked-list__art') }}
+              <span class="title-md">{{ item.heading }}</span>
+            </span>
+            {% if item.text %}
+              <span class="body s-checked-list__check-text">{{ item.text }}</span>
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="bf">
+      {% for item in items %}
+        <div>
+          <h3 class="title-lg s-checked-list__item-heading">{{ item.heading }}</h3>
+          {% if item.text %}
+            <p class="body s-checked-list__item-text">{{ item.text }}</p>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

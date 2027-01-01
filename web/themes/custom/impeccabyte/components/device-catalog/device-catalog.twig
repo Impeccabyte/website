@@ -1,0 +1,86 @@
+<div{% if anchor %} id="{{ anchor }}"{% endif %} class="s-device-catalog">
+  <section class="s-device-catalog__top">
+    <div class="wrap s-device-catalog__inner">
+      <div>
+        {% if back %}
+          <a href="{{ back.url }}" class="label link s-device-catalog__back">{{ art('icon-back', 's-device-catalog__iconback') }}{{ back.title }}</a>
+        {% endif %}
+        <div class="s-device-catalog__group">
+          <h1 class="big s-device-catalog__heading">{{ heading }}</h1>
+          {% if lead %}
+            <p class="lead s-device-catalog__lead">{{ lead }}</p>
+          {% endif %}
+        </div>
+      </div>
+      <div class="sh" role="group" aria-label="{{ 'Type of device'|t }}" style="--n: {{ types|length }}">
+        <button type="button" class="all" aria-pressed="true" data-type="">
+          <b aria-hidden="true">{{ devices|length }}</b>
+          <span>{{ art('icon-check', 'tk s-device-catalog__tk') }}{{ 'All'|t }}</span>
+        </button>
+        {% for type in types %}
+          <button type="button" aria-pressed="false" data-type="{{ type.id }}">
+            {{ art(type.art, 's-device-catalog__art') }}
+            <span>{{ art('icon-check', 'tk s-device-catalog__tk') }}{{ type.title }}</span>
+          </button>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  <section class="s-device-catalog__filters">
+    <div class="wrap s-device-catalog__filters-inner">
+      <div class="bar">
+        <p class="title-lg s-device-catalog__count" role="status" data-one="{{ '1 device'|t }}" data-many="{{ '[count] devices'|t }}">{{ devices|length }} {{ 'devices'|t }}</p>
+        <div class="ib-field">
+          <label class="ib-field__label" for="device-brand">{{ 'Brand'|t }}</label>
+          <div class="ib-control">
+            <select id="device-brand">
+              <option value="">{{ 'All brands'|t }}</option>
+              {% for brand in brands %}
+                <option value="{{ brand.id }}">{{ brand.title }}</option>
+              {% endfor %}
+            </select>
+            <span class="ib-control__affix">{{ art('icon-select') }}</span>
+          </div>
+        </div>
+      </div>
+      {% if items %}
+        <div class="ns">
+          {% if suggestions_heading %}
+            <h2 class="s-device-catalog__suggestions-heading">{{ suggestions_heading }}</h2>
+          {% endif %}
+          {% for item in items %}
+            <button type="button" data-type="{{ item.device_type.id }}">{{ item.heading }}{% if item.text %}<span>{{ item.text }}</span>{% endif %}</button>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </div>
+  </section>
+  <section class="s-device-catalog__results">
+    <div class="wrap s-device-catalog__results-inner">
+      <div class="gr">
+        {% for device in devices %}
+          <article data-type="{{ device.type.id }}" data-brand="{{ device.brand.id }}">
+            <div class="pc {{ bg(device.type.background) }}">
+              {% if device.photo %}
+                <img src="{{ device.photo.url }}" width="{{ device.photo.width }}" height="{{ device.photo.height }}" alt="" decoding="async" loading="lazy"{% if device.type.small_photo %} class="is-small"{% endif %}>
+              {% endif %}
+            </div>
+            <div class="tg">
+              <h2 class="title-md s-device-catalog__device-title">{{ device.title }}</h2>
+              {% if device.text %}
+                <p class="body-sm s-device-catalog__device-text">{{ device.text }}</p>
+              {% endif %}
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+      <div class="s-device-catalog__empty" hidden>
+        <p class="title-lg">{{ 'No devices match both filters.'|t }}</p>
+        <button type="button" class="ib-btn ib-btn--strong ib-btn--lg">{{ 'Show all devices'|t }}</button>
+      </div>
+      {% if note %}
+        <div class="body rich s-device-catalog__note">{{ note }}</div>
+      {% endif %}
+    </div>
+  </section>
+</div>

@@ -1,0 +1,21 @@
+uuid: bea3a2a8-5d81-4764-bbac-70a16cb56a6d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_art
+    - paragraphs.paragraphs_type.guides_hero
+  module:
+    - options
+id: paragraph.guides_hero.field_art
+field_name: field_art
+entity_type: paragraph
+bundle: guides_hero
+label: Drawing
+description: 'From "Message scenes".'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

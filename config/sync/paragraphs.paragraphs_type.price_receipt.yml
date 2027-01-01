@@ -1,0 +1,10 @@
+uuid: 64368797-111f-4225-866b-2ce1d5a0f05a
+langcode: en
+status: true
+dependencies: {  }
+id: price_receipt
+label: 'Large statement with a receipt'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

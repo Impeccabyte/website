@@ -1,0 +1,25 @@
+uuid: 1eed11ad-3fba-4361-ab21-2fa6e03a8822
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.legal_page.field_anchor
+    - field.field.paragraph.legal_page.field_heading
+    - field.field.paragraph.legal_page.field_lead
+    - field.field.paragraph.legal_page.field_links
+    - field.field.paragraph.legal_page.field_note
+    - field.field.paragraph.legal_page.field_policy
+    - paragraphs.paragraphs_type.legal_page
+id: paragraph.legal_page.default
+targetEntityType: paragraph
+bundle: legal_page
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_lead: true
+  field_links: true
+  field_note: true
+  field_policy: true
+  search_api_excerpt: true

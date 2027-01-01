@@ -1,0 +1,25 @@
+{#
+  A guide. Feeds and lists get its title and summary.
+#}
+{% if view_mode == 'full' %}
+  {{ include('impeccabyte:guide-page', data, with_context = false) }}
+{% elseif view_mode == 'rss' %}
+  <p>{{ node.field_summary.value }}</p>
+{% elseif view_mode == 'search_index' %}
+  <p>{{ data.topic.title }}</p>
+  {% for line in data.takeaways %}
+    <p>{{ line }}</p>
+  {% endfor %}
+  {% for part in data.parts %}
+    {{ include('impeccabyte:' ~ part.bundle|replace({'_': '-'}), part, with_context = false) }}
+  {% endfor %}
+  {% for question in data.questions %}
+    <h3>{{ question.title }}</h3>
+    {{ question.answer }}
+  {% endfor %}
+{% else %}
+  <article{{ attributes.addClass('teaser') }}>
+    <h2 class="title-lg"><a href="{{ url }}">{{ label }}</a></h2>
+    <p class="body">{{ node.field_summary.value }}</p>
+  </article>
+{% endif %}

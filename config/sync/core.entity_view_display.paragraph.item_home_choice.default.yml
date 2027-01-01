@@ -1,0 +1,23 @@
+uuid: d887fa01-70c2-41c8-90d1-02b0893a9b3d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_home_choice.field_button
+    - field.field.paragraph.item_home_choice.field_field_label
+    - field.field.paragraph.item_home_choice.field_label
+    - field.field.paragraph.item_home_choice.field_lines
+    - field.field.paragraph.item_home_choice.field_text
+    - paragraphs.paragraphs_type.item_home_choice
+id: paragraph.item_home_choice.default
+targetEntityType: paragraph
+bundle: item_home_choice
+mode: default
+content: {  }
+hidden:
+  field_button: true
+  field_field_label: true
+  field_label: true
+  field_lines: true
+  field_text: true
+  search_api_excerpt: true

@@ -1,0 +1,10 @@
+uuid: 72a1c108-237e-40fc-a87e-7e010c7ca30b
+langcode: en
+status: true
+dependencies: {  }
+id: closing_row
+label: 'Closing: one row'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

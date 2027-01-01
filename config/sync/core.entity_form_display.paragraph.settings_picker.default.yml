@@ -1,0 +1,99 @@
+uuid: 3dd392b5-3626-4a49-b164-78916e239169
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.settings_picker.field_anchor
+    - field.field.paragraph.settings_picker.field_caption
+    - field.field.paragraph.settings_picker.field_heading
+    - field.field.paragraph.settings_picker.field_items
+    - field.field.paragraph.settings_picker.field_label
+    - field.field.paragraph.settings_picker.field_lead
+    - field.field.paragraph.settings_picker.field_settings
+    - paragraphs.paragraphs_type.settings_picker
+  module:
+    - paragraphs
+id: paragraph.settings_picker.default
+targetEntityType: paragraph
+bundle: settings_picker
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_caption:
+    type: string_textarea
+    weight: 5
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_items:
+    type: paragraphs
+    weight: 3
+    region: content
+    settings:
+      title: Item
+      title_plural: Items
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: button
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_label:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_lead:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_settings:
+    type: paragraphs
+    weight: 4
+    region: content
+    settings:
+      title: Item
+      title_plural: Items
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: button
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

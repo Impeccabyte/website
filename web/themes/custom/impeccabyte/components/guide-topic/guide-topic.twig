@@ -1,0 +1,74 @@
+<div class="s-guide-topic">
+  <section class="{{ bg(background) }} s-guide-topic__hero">
+    <div class="s-guide-topic__text">
+      <a href="{{ back.url }}" class="label link back-link">{{ art('icon-back') }}{{ back.title }}</a>
+      <h1 class="big s-guide-topic__heading">{{ title }}</h1>
+      <p class="lead s-guide-topic__lead">{{ lead }}</p>
+      {{ include('impeccabyte:search-field', {action: search, label: 'Search the guides'|t}, with_context = false) }}
+    </div>
+    <div class="s-guide-topic__art{{ scene ? '' : ' s-guide-topic__art--small' }}">{{ art(scene ?: art, scene ? 'scene' : '') }}</div>
+  </section>
+  {% if start %}
+    <section class="wrap s-guide-topic__section">
+      <a href="{{ start.url }}" class="s-guide-topic__start">
+        {{ include('impeccabyte:guide-cover', {guide: start}, with_context = false) }}
+        <span class="s-guide-topic__start-text">
+          <span class="title-md">{{ 'Start with this one'|t }}</span>
+          <h2 class="big">{{ start.title }}</h2>
+          <span class="lead">{{ start.summary }}</span>
+          <span class="body">{{ [start.kind.title, start.minutes ? '@n min read'|t({'@n': start.minutes})]|filter(v => v)|join(' · ') }}</span>
+        </span>
+      </a>
+    </section>
+  {% endif %}
+  {% if groups %}
+    <section class="bg-sunken">
+      <div class="wrap s-guide-topic__section">
+        <h2 class="big s-guide-topic__title">{{ 'What are you working on?'|t }}</h2>
+        <div class="s-guide-topic__groups">
+          {% for group in groups %}
+            <div>
+              <h3>{{ group.heading }}</h3>
+              <ul class="list">
+                {% for guide in group.guides %}
+                  <li><a href="{{ guide.url }}">{{ guide.title }}{{ art('icon-arrow-right') }}</a></li>
+                {% endfor %}
+              </ul>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+  {% endif %}
+  {% if guides %}
+    <section class="wrap s-guide-topic__section">
+      <h2 class="big s-guide-topic__title s-guide-topic__title--list">{{ 'Newest on @topic'|t({'@topic': inline}) }}</h2>
+      <ul class="list">
+        {% for guide in guides %}
+          <li>{{ include('impeccabyte:guide-row', {guide: guide}, with_context = false) }}</li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endif %}
+  {% if offers %}
+    <section class="wrap s-guide-topic__offers-section">
+      <h2 class="big s-guide-topic__title s-guide-topic__title--offers">{{ 'Ready to set it up?'|t }}</h2>
+      <div class="s-guide-topic__offers">
+        {% for offer in offers %}
+          <a href="{{ offer.link.url }}" class="{{ bg(offer.background) }}"><h3>{{ offer.heading }}</h3>{{ art(offer.art) }}</a>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+  {% if others %}
+    <section class="wrap s-guide-topic__others">
+      <h2 class="title-lg">{{ 'Other topics'|t }}</h2>
+      <div class="chips">
+        {% for topic in others %}
+          <a href="{{ topic.url }}" class="chip">{{ topic.title }}</a>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+</div>
+{{ include('impeccabyte:guide-signup', signup, with_context = false) }}

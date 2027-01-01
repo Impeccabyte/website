@@ -1,0 +1,19 @@
+uuid: 11165dff-3cde-43dd-8bb5-652f1015c0c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lead
+    - paragraphs.paragraphs_type.readers
+id: paragraph.readers.field_lead
+field_name: field_lead
+entity_type: paragraph
+bundle: readers
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

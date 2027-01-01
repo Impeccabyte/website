@@ -1,0 +1,19 @@
+uuid: ff1394bf-2ef3-4a49-8237-7e7ae49ebeb8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_paper.field_heading
+    - field.field.paragraph.item_paper.field_status
+    - field.field.paragraph.item_paper.field_text
+    - paragraphs.paragraphs_type.item_paper
+id: paragraph.item_paper.default
+targetEntityType: paragraph
+bundle: item_paper
+mode: default
+content: {  }
+hidden:
+  field_heading: true
+  field_status: true
+  field_text: true
+  search_api_excerpt: true

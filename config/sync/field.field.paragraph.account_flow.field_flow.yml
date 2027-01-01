@@ -1,0 +1,31 @@
+uuid: e6910b83-fd99-4602-a2ff-d1cb5d41ae3c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_flow
+    - paragraphs.paragraphs_type.account_flow
+    - paragraphs.paragraphs_type.item_picture_point
+  module:
+    - entity_reference_revisions
+id: paragraph.account_flow.field_flow
+field_name: field_flow
+entity_type: paragraph
+bundle: account_flow
+label: Steps
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_picture_point: item_picture_point
+    negate: 0
+    target_bundles_drag_drop:
+      item_picture_point:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

@@ -1,0 +1,22 @@
+uuid: 86c6e4f8-dafc-4429-be1e-c2f9c7b76450
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.series
+id: node.series.promote
+field_name: promote
+entity_type: node
+bundle: series
+label: Promoted
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

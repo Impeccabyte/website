@@ -1,0 +1,19 @@
+uuid: 59e1736d-80df-4f4c-a6ea-5c37a9166fa4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_button
+    - paragraphs.paragraphs_type.paper_pile
+id: paragraph.paper_pile.field_button
+field_name: field_button
+entity_type: paragraph
+bundle: paper_pile
+label: 'Button text'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

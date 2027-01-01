@@ -1,0 +1,43 @@
+# The name is set here on purpose. The archived site's containers and volumes
+# belong to the Compose project "impeccabyte", so this one must stay different.
+name: impeccabyte-site
+
+services:
+  drupal:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8083}:80"
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_NAME: ${DB_NAME}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      HASH_SALT: ${HASH_SALT}
+    volumes:
+      - ./:/opt/drupal
+    restart: unless-stopped
+
+  db:
+    image: mariadb:11.8
+    command: ["--transaction-isolation=READ-COMMITTED"]
+    environment:
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+      MARIADB_RANDOM_ROOT_PASSWORD: "1"
+    volumes:
+      - db11_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    restart: unless-stopped
+
+# db_data, the empty Drupal 12 database, is left in place. See README.
+volumes:
+  db11_data:

@@ -1,0 +1,19 @@
+uuid: ceb43099-b57c-4618-8dce-c65075fa9375
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.timing
+id: paragraph.timing.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: timing
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

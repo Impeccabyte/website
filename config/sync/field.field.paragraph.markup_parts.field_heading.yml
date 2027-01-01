@@ -1,0 +1,19 @@
+uuid: 7a03f1a6-e2a4-4144-b545-5883796b816d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.markup_parts
+id: paragraph.markup_parts.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: markup_parts
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

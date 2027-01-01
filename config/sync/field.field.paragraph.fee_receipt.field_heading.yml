@@ -1,0 +1,19 @@
+uuid: e2f9b14b-6085-4a1f-a16a-66c5706f8806
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.fee_receipt
+id: paragraph.fee_receipt.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: fee_receipt
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

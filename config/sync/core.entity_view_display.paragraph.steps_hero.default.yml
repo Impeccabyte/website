@@ -1,0 +1,23 @@
+uuid: 32f5c826-b8fc-4548-a317-099839662e9f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.steps_hero.field_anchor
+    - field.field.paragraph.steps_hero.field_heading
+    - field.field.paragraph.steps_hero.field_items
+    - field.field.paragraph.steps_hero.field_lead
+    - field.field.paragraph.steps_hero.field_links
+    - paragraphs.paragraphs_type.steps_hero
+id: paragraph.steps_hero.default
+targetEntityType: paragraph
+bundle: steps_hero
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  field_links: true
+  search_api_excerpt: true

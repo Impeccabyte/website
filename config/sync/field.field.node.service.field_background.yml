@@ -1,0 +1,21 @@
+uuid: a447501d-e560-41be-82e7-43f64a60fa7b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_background
+    - node.type.service
+  module:
+    - options
+id: node.service.field_background
+field_name: field_background
+entity_type: node
+bundle: service
+label: 'Background color'
+description: 'The night layout does not use it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

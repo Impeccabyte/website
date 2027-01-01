@@ -1,0 +1,10 @@
+uuid: f2368240-b85f-4b15-97e7-476258d29a7d
+langcode: en
+status: true
+dependencies: {  }
+id: closing_plain
+label: 'Closing: plain color'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

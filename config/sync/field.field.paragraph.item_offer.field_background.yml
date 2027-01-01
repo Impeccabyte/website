@@ -1,0 +1,21 @@
+uuid: c360d6f9-c3b1-46c2-af60-813d6933be6e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background
+    - paragraphs.paragraphs_type.item_offer
+  module:
+    - options
+id: paragraph.item_offer.field_background
+field_name: field_background
+entity_type: paragraph
+bundle: item_offer
+label: 'Background color'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

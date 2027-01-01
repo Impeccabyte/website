@@ -1,0 +1,10 @@
+uuid: 2edb276b-41a4-48b1-86f5-b2f784f787d3
+langcode: en
+status: true
+dependencies: {  }
+id: service_list_art
+label: 'Services beside a drawing'
+icon_uuid: null
+icon_default: null
+description: 'Names and prices come from each service.'
+behavior_plugins: {  }

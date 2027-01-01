@@ -1,0 +1,28 @@
+uuid: 91154002-a17c-4065-b3a6-2220c19d692a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.device_type.field_art
+    - field.field.taxonomy_term.device_type.field_background
+    - field.field.taxonomy_term.device_type.field_small_photo
+    - taxonomy.vocabulary.device_type
+  module:
+    - text
+id: taxonomy_term.device_type.default
+targetEntityType: taxonomy_term
+bundle: device_type
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_art: true
+  field_background: true
+  field_small_photo: true
+  search_api_excerpt: true

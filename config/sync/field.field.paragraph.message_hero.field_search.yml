@@ -1,0 +1,21 @@
+uuid: 602c6f50-2463-4ff9-bc08-cc4064b0b1e5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_search
+    - paragraphs.paragraphs_type.message_hero
+id: paragraph.message_hero.field_search
+field_name: field_search
+entity_type: paragraph
+bundle: message_hero
+label: 'Show a search field'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

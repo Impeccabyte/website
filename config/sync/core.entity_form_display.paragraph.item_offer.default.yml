@@ -1,0 +1,48 @@
+uuid: fdab5f5a-a513-4d02-9fe5-5efa384c0747
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_offer.field_art
+    - field.field.paragraph.item_offer.field_background
+    - field.field.paragraph.item_offer.field_heading
+    - field.field.paragraph.item_offer.field_link
+    - paragraphs.paragraphs_type.item_offer
+  module:
+    - link
+id: paragraph.item_offer.default
+targetEntityType: paragraph
+bundle: item_offer
+mode: default
+content:
+  field_art:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_background:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_link:
+    type: link_default
+    weight: 3
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

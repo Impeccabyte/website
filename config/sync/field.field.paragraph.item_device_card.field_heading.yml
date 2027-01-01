@@ -1,0 +1,19 @@
+uuid: e844cfa0-9385-4064-ae4c-4f8d1825f18f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.item_device_card
+id: paragraph.item_device_card.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: item_device_card
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

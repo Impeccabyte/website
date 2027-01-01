@@ -1,0 +1,19 @@
+uuid: 35129426-d4b9-4854-95aa-20d73c0aaede
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_anchor
+    - paragraphs.paragraphs_type.popular_devices
+id: paragraph.popular_devices.field_anchor
+field_name: field_anchor
+entity_type: paragraph
+bundle: popular_devices
+label: 'Link name'
+description: 'Lets a link jump to this section. With the name "compare" the link ends in #compare. Leave it empty if you do not need it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

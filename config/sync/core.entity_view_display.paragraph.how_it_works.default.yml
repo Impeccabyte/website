@@ -1,0 +1,19 @@
+uuid: 0b58e63e-7faf-41e2-ad07-17d5df7ebd33
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.how_it_works.field_anchor
+    - field.field.paragraph.how_it_works.field_heading
+    - field.field.paragraph.how_it_works.field_items
+    - paragraphs.paragraphs_type.how_it_works
+id: paragraph.how_it_works.default
+targetEntityType: paragraph
+bundle: how_it_works
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  search_api_excerpt: true

@@ -1,0 +1,103 @@
+@layer section {
+  .s-cost-breakdown {
+    .pan {
+      box-sizing: border-box;
+      padding: clamp(20px,2.6vw,38px);
+      border-radius: 28px;
+      background: var(--white);
+      border: 2px solid var(--ink-900);
+    }
+    .cst {
+      display: grid;
+      grid-template-columns: minmax(0,1.2fr) minmax(0,1fr);
+      gap: clamp(32px,5vw,88px);
+      align-items: center;
+    }
+    @media (max-width: 900px) {
+      .cst {
+        grid-template-columns: minmax(0,1fr);
+      }
+    }
+    .spl {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .spl th,
+    .spl td {
+      padding: 16px 0;
+      text-align: right;
+      vertical-align: baseline;
+      letter-spacing: 0;
+      white-space: nowrap;
+      color: var(--ink-900);
+    }
+    .spl thead th,
+    .spl thead td {
+      padding: 6px 0 10px;
+    }
+    .spl th[scope=row] {
+      text-align: left;
+      white-space: normal;
+      font-weight: 400;
+    }
+    .spl tbody tr {
+      border-top: 1px solid var(--border-default);
+    }
+    .spl td,
+    .spl thead th {
+      padding-left: 14px;
+    }
+  }
+}
+
+@layer detail {
+  .s-cost-breakdown {
+    background: #F7DC9C;
+    .s-cost-breakdown__cst {
+      padding-block: clamp(72px, 8vw, 128px);
+    }
+    .s-cost-breakdown__heading {
+      font-size: clamp(40px, 5vw, 80px);
+      margin-bottom: clamp(24px, 3vw, 44px);
+    }
+    .s-cost-breakdown__item {
+      padding: 22px 0;
+      border-top: 2px solid var(--ink-900);
+    }
+    .s-cost-breakdown__item-label {
+      margin: 0 0 8px;
+      color: var(--ink-900);
+    }
+    .s-cost-breakdown__item-price {
+      margin: 0;
+      font-size: clamp(46px, 6vw, 94px);
+      line-height: .98;
+      letter-spacing: -.02em;
+      color: var(--ink-900);
+    }
+    .s-cost-breakdown__text {
+      margin: 12px 0 0;
+      max-width: 50ch;
+      color: var(--ink-900);
+    }
+    .s-cost-breakdown__table-heading {
+      margin: 0 0 14px;
+      color: var(--ink-900);
+    }
+    .s-cost-breakdown__table-heading-2 {
+      color: var(--ink-900);
+    }
+    .s-cost-breakdown__table-caption {
+      display: block;
+      font-weight: 400;
+      color: var(--ink-700);
+    }
+    .s-cost-breakdown__text-2 {
+      margin: 16px 0 0;
+      color: var(--ink-700);
+    }
+    .s-cost-breakdown__text-2 + .s-cost-breakdown__text-2 {
+      margin-top: 12px;
+    }
+  }
+}

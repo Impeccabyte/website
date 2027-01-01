@@ -1,0 +1,10 @@
+uuid: c233201c-86d9-4903-bf62-345c26c87a23
+langcode: en
+status: true
+dependencies: {  }
+id: year_hero
+label: 'Hero: a year of dates'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

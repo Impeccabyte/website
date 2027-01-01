@@ -1,0 +1,10 @@
+uuid: 06236840-ee19-4fd8-8bc1-50a1d815f220
+langcode: en
+status: true
+dependencies: {  }
+id: index_list
+label: 'List in columns'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

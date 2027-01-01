@@ -1,0 +1,19 @@
+uuid: ba2844c8-57fe-4491-b187-0a814fda7d3b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_price_note
+    - node.type.service
+id: node.service.field_price_note
+field_name: field_price_note
+entity_type: node
+bundle: service
+label: 'Words after the price, in lists'
+description: 'For example: + state fee'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

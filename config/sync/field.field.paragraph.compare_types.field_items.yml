@@ -1,0 +1,31 @@
+uuid: 2a802682-0f5b-46db-bb76-2c576d983188
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.compare_types
+    - paragraphs.paragraphs_type.item_type_column
+  module:
+    - entity_reference_revisions
+id: paragraph.compare_types.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: compare_types
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_type_column: item_type_column
+    negate: 0
+    target_bundles_drag_drop:
+      item_type_column:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

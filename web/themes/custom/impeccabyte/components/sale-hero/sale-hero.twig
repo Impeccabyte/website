@@ -1,0 +1,36 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="sky s-sale-hero">
+  <div class="wrap s-sale-hero__inner">
+    <h1 class="big s-sale-hero__heading">{{ heading }}</h1>
+    {% if lead %}
+      <p class="lead s-sale-hero__lead">{{ lead }}</p>
+    {% endif %}
+    <div class="s-sale-hero__group">
+      {% for link in links %}
+        <a href="{{ link.url }}" class="ib-btn ib-btn--lg {{ loop.first ? 'ib-btn--primary' : '' }} s-sale-hero__link">{{ link.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+  {{ art('scene-sale', 'scene onlyw s-sale-hero__art') }}
+  {{ art('scene-sale-phone', 'onlyp s-sale-hero__art-2') }}
+  <div class="dark s-sale-hero__group-2">
+    <div class="wrap cap s-sale-hero__cap">
+      <ol class="list">
+        {% for item in items %}
+          <li>
+            <b>{{ loop.index }}</b>
+            <span>
+              <span class="title-md s-sale-hero__item-heading">{{ item.heading }}</span>
+              {% if item.text %}
+                <span class="body s-sale-hero__item-text">{{ item.text }}</span>
+              {% endif %}
+            </span>
+          </li>
+        {% endfor %}
+      </ol>
+      <div>
+        <button type="button" class="again">{{ art('icon-replay', 's-sale-hero__art-3') }}{{ 'Play it again'|t }}</button>
+        <p class="hush" role="status" data-playing="{{ 'The drawing is playing again.'|t }}"></p>
+      </div>
+    </div>
+  </div>
+</section>

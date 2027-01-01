@@ -1,0 +1,10 @@
+{#
+  A page is only its sections.
+#}
+{% if view_mode in ['full', 'search_index'] %}
+  {{ content }}
+{% else %}
+  <article{{ attributes.addClass('teaser') }}>
+    <h2 class="title-lg"><a href="{{ url }}">{{ label }}</a></h2>
+  </article>
+{% endif %}

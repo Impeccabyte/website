@@ -1,0 +1,10 @@
+uuid: b2e7622c-b82f-4621-95e9-000e9559c3af
+langcode: en
+status: true
+dependencies: {  }
+id: ways_to_sell
+label: 'Three large cards'
+icon_uuid: null
+icon_default: null
+description: 'One large card and two small ones, each with a drawing and a link.'
+behavior_plugins: {  }

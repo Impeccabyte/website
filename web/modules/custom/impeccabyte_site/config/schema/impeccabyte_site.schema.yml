@@ -1,0 +1,112 @@
+impeccabyte_site.wording:
+  type: config_object
+  label: 'Site wording'
+  mapping:
+    receipt_heading:
+      type: label
+      label: 'Receipt heading'
+    needs_heading:
+      type: label
+      label: 'Checklist heading'
+    questions_heading:
+      type: label
+      label: 'Questions heading'
+    contact:
+      type: text
+      label: 'Line under the questions'
+    related_heading:
+      type: label
+      label: 'Related services heading'
+    closing_heading:
+      type: label
+      label: 'Closing heading'
+    closing_services:
+      type: label
+      label: 'Button to all services'
+    closing_contact:
+      type: label
+      label: 'Contact button'
+    closing_contact_url:
+      type: string
+      label: 'Where the contact button goes'
+    price_label:
+      type: label
+      label: 'Words before the price on the receipt'
+    company:
+      type: label
+      label: 'Company name'
+    guide_contents:
+      type: label
+      label: 'Guides: heading of the contents'
+    guide_short:
+      type: label
+      label: 'Guides: heading of the yellow box'
+    guide_sources:
+      type: label
+      label: 'Guides: heading of the sources'
+    guide_checked:
+      type: text
+      label: 'Guides: line above the sources'
+    guide_disclaimer:
+      type: text
+      label: 'Guides: line below the sources'
+    guide_unwritten:
+      type: text
+      label: 'Guides: line while there is no text'
+    guide_question:
+      type: label
+      label: 'Guides: question at the end'
+    guide_yes:
+      type: label
+      label: 'Guides: answer to Yes'
+    guide_no:
+      type: text
+      label: 'Guides: answer to Not really'
+    guide_related:
+      type: label
+      label: 'Guides: heading of the related guides'
+    search_heading:
+      type: label
+      label: 'Site search: heading without results'
+    search_text:
+      type: text
+      label: 'Site search: text without results'
+    guide_search_heading:
+      type: label
+      label: 'Guide search: heading without results'
+    guide_search_text:
+      type: text
+      label: 'Guide search: text without results'
+    signup_heading:
+      type: label
+      label: 'Sign-up: heading'
+    signup_lead:
+      type: text
+      label: 'Sign-up: text'
+    signup_done:
+      type: label
+      label: 'Sign-up: line after it worked'
+    signup_closed:
+      type: text
+      label: 'Sign-up: line while no form is connected'
+    signup_portal:
+      type: string
+      label: 'HubSpot account number'
+    signup_form:
+      type: string
+      label: 'HubSpot form id'
+    legal_blocked:
+      type: text
+      label: 'Legal pages: note below the policy'
+    cookie_banner:
+      type: string
+      label: 'GetTerms cookie banner ID'
+    legal_token:
+      type: string
+      label: 'GetTerms embed token'
+    dashboard_url:
+      type: string
+      label: 'Address of the dashboard'
+    mail_address:
+      type: text
+      label: 'Postal address in emails'

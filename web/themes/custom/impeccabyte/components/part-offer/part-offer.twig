@@ -1,0 +1,10 @@
+{% if service %}
+  <aside class="bg-sage s-part-offer" aria-label="{{ 'Our service'|t }}">
+    <div>
+      <h3>{{ heading }}</h3>
+      <p class="body">{{ text }}</p>
+      <a href="{{ service.url }}" class="ib-btn ib-btn--lg ib-btn--strong">{{ button }}</a>
+    </div>
+    {{ art(art) }}
+  </aside>
+{% endif %}

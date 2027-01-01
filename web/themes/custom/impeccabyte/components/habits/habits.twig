@@ -1,0 +1,16 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-habits">
+  <h2 class="big s-habits__heading">{{ heading }}</h2>
+  {% if lead %}
+    <p class="lead s-habits__lead">{{ lead }}</p>
+  {% endif %}
+  <div class="pol">
+    {% for item in items %}
+      <div class="{{ bg(item.background) }}">
+        <h3 class="s-habits__item-heading">{{ item.heading }}</h3>
+        {% if item.text %}
+          <p class="body s-habits__item-text">{{ item.text }}</p>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</section>

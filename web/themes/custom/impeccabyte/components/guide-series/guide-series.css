@@ -1,0 +1,95 @@
+@layer detail {
+  .s-guide-series {
+    .s-guide-series__inner {
+      padding-block: clamp(72px, 8vw, 128px);
+    }
+    .s-guide-series__top {
+      max-width: 900px;
+      margin-bottom: clamp(36px, 4.4vw, 68px);
+    }
+    .s-guide-series__heading {
+      font-size: clamp(40px, 6vw, 96px);
+    }
+    .s-guide-series__lead {
+      margin: 18px 0 0;
+      max-width: 44ch;
+      color: var(--ink-900);
+    }
+    .s-guide-series__road {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: clamp(14px, 1.6vw, 24px);
+    }
+    .s-guide-series__road::before {
+      content: "";
+      position: absolute;
+      top: 27px;
+      right: 0;
+      left: 0;
+      border-top: 6px dashed #872A10;
+    }
+    li {
+      position: relative;
+    }
+    .s-guide-series__pin {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 60px;
+      height: 60px;
+      border-radius: 30px;
+      background: var(--brand);
+      box-shadow: 0 0 0 10px #FADFD5;
+      font-size: 28px;
+      letter-spacing: -.03em;
+      color: var(--white);
+    }
+    a {
+      display: block;
+      margin-top: 24px;
+      font-size: clamp(20px, 1.6vw, 25px);
+      letter-spacing: -.025em;
+      line-height: 1.15;
+      text-decoration: none;
+      color: var(--ink-900);
+    }
+    a:hover {
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+    .s-guide-series__minutes {
+      display: block;
+      margin-top: 6px;
+      color: var(--ink-900);
+    }
+    @media (max-width: 860px) {
+      .s-guide-series__road {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 44px;
+      }
+      .s-guide-series__road::before {
+        top: 20px;
+        right: auto;
+        bottom: 40px;
+        left: 27px;
+        border-top: 0;
+        border-left: 6px dashed #872A10;
+      }
+      li {
+        display: grid;
+        grid-template-columns: 60px minmax(0, 1fr);
+        gap: 20px;
+        align-items: center;
+      }
+      a {
+        margin: 0;
+        min-height: 60px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+    }
+  }
+}

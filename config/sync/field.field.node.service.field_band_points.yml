@@ -1,0 +1,31 @@
+uuid: 7fe1b130-5972-4975-a3a9-bd077bcd2c23
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_band_points
+    - node.type.service
+    - paragraphs.paragraphs_type.item_point
+  module:
+    - entity_reference_revisions
+id: node.service.field_band_points
+field_name: field_band_points
+entity_type: node
+bundle: service
+label: Points
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_point: item_point
+    negate: 0
+    target_bundles_drag_drop:
+      item_point:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

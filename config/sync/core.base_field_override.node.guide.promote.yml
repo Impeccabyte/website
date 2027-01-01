@@ -1,0 +1,22 @@
+uuid: 6c171feb-0fe2-4d9e-9ae2-6287705a91ef
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.guide
+id: node.guide.promote
+field_name: promote
+entity_type: node
+bundle: guide
+label: Promoted
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

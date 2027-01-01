@@ -1,0 +1,10 @@
+uuid: 5dedde3d-40c6-4437-87b7-9a1d5d68e395
+langcode: en
+status: true
+dependencies: {  }
+id: guide_latest
+label: 'Guides: newest, with a topic filter'
+icon_uuid: null
+icon_default: null
+description: 'Fills itself with the newest guides.'
+behavior_plugins: {  }

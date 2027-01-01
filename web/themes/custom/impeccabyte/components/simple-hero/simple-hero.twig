@@ -1,0 +1,19 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="sky s-simple-hero">
+  <div class="wrap s-simple-hero__inner">
+    {% if back %}
+      <a href="{{ back.url }}" class="label link s-simple-hero__back">{{ art('icon-back', 's-simple-hero__iconback') }}{{ back.title }}</a>
+    {% endif %}
+    <div class="s-simple-hero__group">
+      <h1 class="big s-simple-hero__heading">{{ heading }}</h1>
+      {% if lead %}
+        <p class="lead s-simple-hero__lead">{{ lead }}</p>
+      {% endif %}
+      <div class="s-simple-hero__group-2">
+        {% for link in links %}
+          <a href="{{ link.url }}" class="ib-btn ib-btn--lg {{ loop.first ? 'ib-btn--primary' : '' }} s-simple-hero__link">{{ link.title }}</a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+  {{ art(art, 'scene s-simple-hero__art') }}
+</section>

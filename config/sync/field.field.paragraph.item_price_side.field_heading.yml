@@ -1,0 +1,19 @@
+uuid: fc0d9084-ac64-4d25-8b40-22b00c79634d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.item_price_side
+id: paragraph.item_price_side.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: item_price_side
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

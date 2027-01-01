@@ -1,0 +1,9 @@
+uuid: 0bbe3f62-29d8-4a46-af82-4c31e24f55da
+langcode: en
+status: true
+dependencies: {  }
+name: 'Question topics'
+vid: question_topic
+description: 'Keeps the question library easy to search. Visitors do not see it.'
+weight: 0
+new_revision: false

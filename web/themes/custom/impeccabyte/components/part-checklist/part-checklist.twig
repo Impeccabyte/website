@@ -1,0 +1,8 @@
+<div class="s-part-checklist">
+  <h3>{{ heading }}</h3>
+  <ul class="list">
+    {% for line in lines %}
+      <li><label><input type="checkbox" autocomplete="off">{{ line }}</label></li>
+    {% endfor %}
+  </ul>
+</div>

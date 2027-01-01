@@ -1,0 +1,21 @@
+uuid: 265d2b0b-043c-43ed-899a-f5597fb49f28
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.markup_parts.field_anchor
+    - field.field.paragraph.markup_parts.field_caption
+    - field.field.paragraph.markup_parts.field_heading
+    - field.field.paragraph.markup_parts.field_items
+    - paragraphs.paragraphs_type.markup_parts
+id: paragraph.markup_parts.default
+targetEntityType: paragraph
+bundle: markup_parts
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_caption: true
+  field_heading: true
+  field_items: true
+  search_api_excerpt: true

@@ -1,0 +1,48 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="dark ph s-online-hero">
+  <div class="wrap hg">
+    <div class="s-online-hero__group">
+      <div class="s-online-hero__group-2">
+        {% if back %}
+          <a href="{{ back.url }}" class="label link s-online-hero__back">{{ art('icon-back', 's-online-hero__iconback') }}{{ back.title }}</a>
+        {% endif %}
+      </div>
+      <h1 class="big s-online-hero__heading">{{ heading }}</h1>
+      {% if lead %}
+        <p class="lead s-online-hero__lead">{{ lead }}</p>
+      {% endif %}
+      <div class="s-online-hero__group-3">
+        {% for link in links %}
+          <a href="{{ link.url }}" class="ib-btn ib-btn--lg s-online-hero__link">{{ link.title }}</a>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="art s-online-hero__art">
+      {{ art('scene-phone-checkout', 'scene s-online-hero__art-2') }}
+    </div>
+  </div>
+  <div class="s-online-hero__group-4">
+    <div class="wrap s-online-hero__inner">
+      <div class="tri">
+        <ol class="list">
+          {% for item in items %}
+            <li>
+              <button type="button" aria-current="{{ loop.last ? 'step' : 'false' }}">
+                <b>{{ loop.index }}</b>
+                {% if item.text %}
+                  <span><span class="s-online-hero__item-heading">{{ item.heading }}</span>{{ item.text }}</span>
+                {% endif %}
+              </button>
+            </li>
+          {% endfor %}
+        </ol>
+        <div class="rp">
+          <button type="button" class="again">{{ art('icon-replay', 's-online-hero__art-3') }}{{ 'Play it again'|t }}</button>
+        </div>
+      </div>
+      {% if caption %}
+        <p class="body-sm s-online-hero__caption">{{ caption }}</p>
+      {% endif %}
+      <p class="hush" role="status" data-playing="{{ 'The phone is playing again.'|t }}" data-step="{{ 'The phone shows step [step].'|t }}"></p>
+    </div>
+  </div>
+</section>

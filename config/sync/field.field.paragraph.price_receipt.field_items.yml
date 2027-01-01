@@ -1,0 +1,31 @@
+uuid: 4beea25d-3611-4413-a57c-2fd470a68b43
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.item_amount
+    - paragraphs.paragraphs_type.price_receipt
+  module:
+    - entity_reference_revisions
+id: paragraph.price_receipt.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: price_receipt
+label: Items
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_amount: item_amount
+    negate: 0
+    target_bundles_drag_drop:
+      item_amount:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

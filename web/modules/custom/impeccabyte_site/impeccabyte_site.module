@@ -1,0 +1,26 @@
+<?php
+
+/**
+ * @file
+ * Allowed values for the drawing and background color fields.
+ */
+
+declare(strict_types=1);
+
+use Drupal\Core\Entity\FieldableEntityInterface;
+use Drupal\Core\Field\FieldStorageDefinitionInterface;
+use Drupal\impeccabyte_site\Art;
+
+/**
+ * Lists the drawings an editor can pick, in groups.
+ */
+function impeccabyte_site_art_options(FieldStorageDefinitionInterface $definition, ?FieldableEntityInterface $entity = NULL, bool &$cacheable = TRUE): array {
+  return \Drupal::service(Art::class)->options();
+}
+
+/**
+ * Lists the background colors an editor can pick.
+ */
+function impeccabyte_site_background_options(FieldStorageDefinitionInterface $definition, ?FieldableEntityInterface $entity = NULL, bool &$cacheable = TRUE): array {
+  return Art::BACKGROUNDS;
+}

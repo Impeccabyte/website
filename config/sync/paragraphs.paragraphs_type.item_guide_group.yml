@@ -1,0 +1,10 @@
+uuid: 83ef7d17-7e85-46c4-b88c-13ddb38da6ea
+langcode: en
+status: true
+dependencies: {  }
+id: item_guide_group
+label: 'Group of guides'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

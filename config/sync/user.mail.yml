@@ -1,0 +1,108 @@
+_core:
+  default_config_hash: 6CZIzFifRq3qbdq3n3nDpEOO4hWIQtKOAQNPvGNGKeM
+langcode: en
+cancel_confirm:
+  subject: 'Close your account on impeccabyte.com?'
+  body: |-
+    # Close your account?
+
+    Hi [user:display-name],
+
+    Someone asked to close your website account. If that was you, use the button below. This can’t be undone. The link expires in one day.
+
+    Close my account: [user:cancel-url]
+
+    ---
+
+    Didn’t ask for this? You can ignore this email, and your account stays open.
+password_reset:
+  subject: 'Reset your password for impeccabyte.com'
+  body: |-
+    # Set a new password
+
+    Hi [user:display-name],
+
+    Someone asked to reset the password for your website account. If that was you, use the button below. The link works once, and it expires in one day.
+
+    Set a new password: [user:one-time-login-url]
+
+    ---
+
+    Didn’t ask for this? You can ignore this email, and your password stays the same. We’ll never ask for your password by email or phone.
+register_admin_created:
+  subject: 'Your account on impeccabyte.com'
+  body: |-
+    # You’re on the team
+
+    Hi [user:display-name],
+
+    We’ve made you an account for working on the website. Choose a password and you’re in. The link works once, and it expires in one day.
+
+    Your username is [user:account-name].
+
+    Choose a password: [user:one-time-login-url]
+
+    ---
+
+    Not expecting this? Ignore it and tell whoever manages the website.
+register_no_approval_required:
+  subject: 'Account details for [user:display-name] at [site:name]'
+  body: |-
+    [user:display-name],
+
+    Thank you for registering at [site:name]. You may now log in by clicking this link or copying and pasting it into your browser:
+
+    [user:one-time-login-url]
+
+    This link can only be used once to log in and will lead you to a page where you can set your password.
+
+    After setting your password, you will be able to log in at [site:login-url] in the future using:
+
+    username: [user:name]
+    password: Your password
+
+    --  [site:name] team
+register_pending_approval:
+  subject: 'Account details for [user:display-name] at [site:name] (pending admin approval)'
+  body: |-
+    [user:display-name],
+
+    Thank you for registering at [site:name]. Your application for an account is currently pending approval. Once it has been approved, you will receive another email containing information about how to log in, set your password, and other details.
+
+    --  [site:name] team
+register_pending_approval_admin:
+  subject: 'Account details for [user:display-name] at [site:name] (pending admin approval)'
+  body: |-
+    [user:display-name] has applied for an account.
+
+    [user:edit-url]
+status_activated:
+  subject: 'Your account on impeccabyte.com is open'
+  body: |-
+    # Your account is open
+
+    Hi [user:display-name],
+
+    You can work on the website again. Choose a password and you’re in. The link works once, and it expires in one day.
+
+    Choose a password: [user:one-time-login-url]
+
+    ---
+
+    Not expecting this? Ignore it and tell whoever manages the website.
+status_blocked:
+  subject: 'Your account on impeccabyte.com is paused'
+  body: |-
+    # Your account is paused
+
+    Hi [user:display-name],
+
+    You can’t log in to the website for now. If that’s a surprise, ask whoever manages it.
+status_canceled:
+  subject: 'Your account on impeccabyte.com is closed'
+  body: |-
+    # Your account is closed
+
+    Hi [user:display-name],
+
+    Your website account is closed. If that’s a surprise, ask whoever manages the website.

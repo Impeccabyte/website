@@ -1,0 +1,21 @@
+uuid: cf048886-97cc-43f7-adc7-8f578f2ea4ce
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_split_row.field_caption
+    - field.field.paragraph.item_split_row.field_heading
+    - field.field.paragraph.item_split_row.field_value
+    - field.field.paragraph.item_split_row.field_value_2
+    - paragraphs.paragraphs_type.item_split_row
+id: paragraph.item_split_row.default
+targetEntityType: paragraph
+bundle: item_split_row
+mode: default
+content: {  }
+hidden:
+  field_caption: true
+  field_heading: true
+  field_value: true
+  field_value_2: true
+  search_api_excerpt: true

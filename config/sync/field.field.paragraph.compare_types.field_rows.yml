@@ -1,0 +1,19 @@
+uuid: f1b6b6dc-7d31-4b4d-a99b-1f45dad14b6b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_rows
+    - paragraphs.paragraphs_type.compare_types
+id: paragraph.compare_types.field_rows
+field_name: field_rows
+entity_type: paragraph
+bundle: compare_types
+label: 'Row names'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

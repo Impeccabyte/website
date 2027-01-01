@@ -1,0 +1,34 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-person-hero">
+  <div class="wrap s-person-hero__inner">
+    {% if back %}
+      <a href="{{ back.url }}" class="label link s-person-hero__back">{{ art('icon-back', 's-person-hero__iconback') }}{{ back.title }}</a>
+    {% endif %}
+    <h1 class="big s-person-hero__heading">{{ heading }}</h1>
+    <div class="s-person-hero__group">
+      {% if lead %}
+        <p class="lead s-person-hero__lead">{{ lead }}</p>
+      {% endif %}
+      <div class="s-person-hero__group-2">
+        {% for link in links %}
+          <a href="{{ link.url }}" class="ib-btn ib-btn--lg {{ loop.first ? 'ib-btn--primary' : '' }} s-person-hero__link">{{ link.title }}</a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+  {{ art('scene-in-person', 'scene s-person-hero__art') }}
+  <div class="dark s-person-hero__group-3">
+    <div class="wrap pick s-person-hero__pick">
+      <div class="bt" role="group" aria-label="{{ label }}">
+        {% for item in items %}
+          <button type="button" aria-pressed="{{ loop.first ? 'true' : 'false' }}" data-device="{{ item.heading }}" data-text="{{ item.text }}"><i></i>{{ item.label }}</button>
+        {% endfor %}
+      </div>
+      <div class="say" aria-live="polite" aria-atomic="true">
+        <p class="s-person-hero__text">
+          <span class="s-person-hero__device" data-slot="device">{{ items[0].heading }}</span>
+        </p>
+        <p class="body s-person-hero__text-2"><span data-slot="text">{{ items[0].text }}</span></p>
+      </div>
+    </div>
+  </div>
+</section>

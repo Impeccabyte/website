@@ -1,0 +1,19 @@
+uuid: df7cffc0-537a-4b1f-9b01-afb583d1f244
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.text.field_anchor
+    - field.field.paragraph.text.field_heading
+    - field.field.paragraph.text.field_note
+    - paragraphs.paragraphs_type.text
+id: paragraph.text.default
+targetEntityType: paragraph
+bundle: text
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_note: true
+  search_api_excerpt: true

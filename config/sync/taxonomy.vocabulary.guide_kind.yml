@@ -1,0 +1,9 @@
+uuid: c2645733-877a-43dc-b85c-7e2d608dd452
+langcode: en
+status: true
+dependencies: {  }
+name: 'Guide kinds'
+vid: guide_kind
+description: 'How a guide is written, such as How-to or Checklist.'
+weight: 0
+new_revision: false

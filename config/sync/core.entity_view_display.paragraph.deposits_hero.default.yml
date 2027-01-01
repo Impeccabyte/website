@@ -1,0 +1,25 @@
+uuid: e6d52c70-88db-4642-83cb-7f83b134083f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.deposits_hero.field_anchor
+    - field.field.paragraph.deposits_hero.field_back
+    - field.field.paragraph.deposits_hero.field_heading
+    - field.field.paragraph.deposits_hero.field_items
+    - field.field.paragraph.deposits_hero.field_lead
+    - field.field.paragraph.deposits_hero.field_link
+    - paragraphs.paragraphs_type.deposits_hero
+id: paragraph.deposits_hero.default
+targetEntityType: paragraph
+bundle: deposits_hero
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_back: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  field_link: true
+  search_api_excerpt: true

@@ -1,0 +1,35 @@
+<div class="s-account-edit">
+  <div class="bg-sky">
+    <div class="wrap s-account-edit__top">
+      <h1 class="big s-account-edit__heading">{{ 'Your account'|t }}</h1>
+      <a href="{{ logout }}" class="ib-btn ib-btn--lg ib-btn--line">{{ 'Log out'|t }}</a>
+    </div>
+  </div>
+  <div class="wrap s-account-edit__body">
+    {{ messages }}
+    {{ rest }}
+    <section>
+      <div>
+        <h2>{{ 'About you'|t }}</h2>
+        <p class="body">{{ 'So your teammates can see who changed what.'|t }}</p>
+      </div>
+      <div class="fields">{{ about }}</div>
+    </section>
+    <section>
+      <div>
+        <h2>{{ 'Password'|t }}</h2>
+        <p class="body">{{ 'Enter your current one first, so we know it’s you.'|t }}</p>
+      </div>
+      <div class="fields">{{ password }}</div>
+    </section>
+    {% if site %}
+      <section>
+        <div>
+          <h2>{{ 'Access'|t }}</h2>
+          <p class="body">{{ 'Only people who manage accounts see this part.'|t }}</p>
+        </div>
+        <div class="fields">{{ site }}</div>
+      </section>
+    {% endif %}
+  </div>
+</div>

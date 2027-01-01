@@ -1,0 +1,10 @@
+uuid: 3a1b8b58-f15c-4712-b040-2225540a37e0
+langcode: en
+status: true
+dependencies: {  }
+id: sale_hero
+label: 'Hero: a sale'
+icon_uuid: null
+icon_default: null
+description: 'Animated drawing of a card sale with three numbered steps below it.'
+behavior_plugins: {  }

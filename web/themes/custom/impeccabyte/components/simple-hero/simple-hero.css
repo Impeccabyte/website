@@ -1,0 +1,84 @@
+@layer section {
+  .s-simple-hero {
+    .drop1 {
+      stroke-dasharray: 1;
+    }
+    [data-live] & .drop1 {
+      animation: simple-hero-wire .9s ease-in .5s backwards;
+    }
+    [data-live] & .newshop .win {
+      animation: simple-hero-lit .25s linear 1.35s backwards;
+    }
+  }
+}
+
+@layer detail {
+  .s-simple-hero {
+    background: #DCEAF0;
+    overflow: hidden;
+    .s-simple-hero__inner {
+      position: relative;
+      padding-block: 20px clamp(20px, 2.4vw, 36px);
+    }
+    .s-simple-hero__back {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--ink-900);
+    }
+    .s-simple-hero__iconback {
+      width: 16px;
+      height: 16px;
+      flex: 0 0 auto;
+    }
+    .s-simple-hero__group {
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 22px;
+      text-align: center;
+    }
+    .s-simple-hero__heading {
+      max-width: 10em;
+      font-size: clamp(48px, 7.8vw, 118px);
+      line-height: .96;
+    }
+    .s-simple-hero__lead {
+      margin: 0;
+      max-width: 48ch;
+      color: var(--ink-900);
+    }
+    .s-simple-hero__group-2 {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .s-simple-hero__link {
+      text-decoration: none;
+      color: var(--on-brand);
+    }
+    .s-simple-hero__link:nth-child(n + 2) {
+      text-decoration: none;
+      background: var(--white);
+      color: var(--ink-900);
+    }
+    .s-simple-hero__art {
+      height: clamp(290px, 23.4vw, 540px);
+    }
+  }
+}
+
+@keyframes simple-hero-wire {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+
+@keyframes simple-hero-lit {
+  from {
+    fill: #2C3B44;
+  }
+}

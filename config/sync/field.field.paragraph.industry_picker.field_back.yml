@@ -1,0 +1,23 @@
+uuid: a7d66183-8d02-491c-9895-bb856941123d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_back
+    - paragraphs.paragraphs_type.industry_picker
+  module:
+    - link
+id: paragraph.industry_picker.field_back
+field_name: field_back
+entity_type: paragraph
+bundle: industry_picker
+label: 'Link back'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 17
+field_type: link

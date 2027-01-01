@@ -1,0 +1,19 @@
+uuid: ca97451c-1628-40cb-861c-307ee9cca132
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.service_cards
+id: paragraph.service_cards.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: service_cards
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

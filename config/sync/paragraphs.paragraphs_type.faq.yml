@@ -1,0 +1,10 @@
+uuid: 749a983f-8f8d-4370-8af2-3051a58abaf3
+langcode: en
+status: true
+dependencies: {  }
+id: faq
+label: 'Questions and answers'
+icon_uuid: null
+icon_default: null
+description: 'Pick questions from the question library. The “Have another?” line is set under Site wording.'
+behavior_plugins: {  }

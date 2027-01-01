@@ -1,0 +1,88 @@
+@layer section {
+  .s-price-tiles {
+    .tiles {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 16px;
+    }
+    .tiles a {
+      text-decoration: none;
+      color: var(--ink-900);
+    }
+    .tiles a {
+      padding: clamp(24px,2.6vw,36px);
+      min-height: 200px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      transition: transform .25s;
+    }
+    .tiles a:hover {
+      transform: translateY(-6px);
+    }
+    .tiles a:nth-child(2) {
+      grid-column: 2;
+    }
+    .tiles a:nth-child(3) {
+      order: 4;
+    }
+    @media (max-width: 760px) {
+      .tiles {
+        grid-template-columns: minmax(0,1fr);
+      }
+      .tiles a {
+        min-height: 0;
+      }
+      .tiles a:nth-child(2) {
+        grid-column: auto;
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-price-tiles {
+    background: #F7DC9C;
+    .s-price-tiles__inner {
+      padding-block: clamp(72px, 8vw, 128px);
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+    .s-price-tiles__group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .s-price-tiles__heading {
+      font-size: clamp(40px, 6vw, 92px);
+    }
+    .s-price-tiles__lead {
+      margin: 0;
+      max-width: 28ch;
+      color: var(--ink-900);
+    }
+    .s-price-tiles__service-title {
+      display: block;
+      font-size: clamp(26px, 2.7vw, 38px);
+      line-height: 1.1;
+      letter-spacing: -.03em;
+    }
+    .s-price-tiles__service-summary {
+      display: block;
+      margin-top: 8px;
+      color: var(--ink-700);
+    }
+    .s-price-tiles__service-price {
+      font-size: 30px;
+      letter-spacing: -.02em;
+    }
+    .s-price-tiles__service-price-note {
+      letter-spacing: 0;
+      color: var(--ink-700);
+    }
+  }
+}

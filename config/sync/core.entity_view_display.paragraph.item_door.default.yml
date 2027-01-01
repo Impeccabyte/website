@@ -1,0 +1,23 @@
+uuid: 69817fb6-d3f3-410a-8a34-9508a92d28a6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_door.field_art
+    - field.field.paragraph.item_door.field_background
+    - field.field.paragraph.item_door.field_heading
+    - field.field.paragraph.item_door.field_link
+    - field.field.paragraph.item_door.field_text
+    - paragraphs.paragraphs_type.item_door
+id: paragraph.item_door.default
+targetEntityType: paragraph
+bundle: item_door
+mode: default
+content: {  }
+hidden:
+  field_art: true
+  field_background: true
+  field_heading: true
+  field_link: true
+  field_text: true
+  search_api_excerpt: true

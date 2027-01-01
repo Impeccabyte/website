@@ -1,0 +1,199 @@
+/* Background colors an editor can pick. "tone" sets the color without painting it. */
+@layer detail {
+  .bg-sky {
+    background: #DCEAF0;
+  }
+
+  .tone-sky {
+    --c: #DCEAF0;
+  }
+
+  .bg-mist {
+    background: #C9DDE6;
+  }
+
+  .tone-mist {
+    --c: #C9DDE6;
+  }
+
+  .bg-butter {
+    background: #F7DC9C;
+  }
+
+  .tone-butter {
+    --c: #F7DC9C;
+  }
+
+  .bg-sun {
+    background: #FBDD92;
+  }
+
+  .tone-sun {
+    --c: #FBDD92;
+  }
+
+  .bg-gold {
+    background: #F2C25C;
+  }
+
+  .tone-gold {
+    --c: #F2C25C;
+  }
+
+  .bg-blush {
+    background: #FADFD5;
+  }
+
+  .tone-blush {
+    --c: #FADFD5;
+  }
+
+  .bg-coral {
+    background: #F4BBA6;
+  }
+
+  .tone-coral {
+    --c: #F4BBA6;
+  }
+
+  .bg-peach {
+    background: #FDEDE5;
+  }
+
+  .tone-peach {
+    --c: #FDEDE5;
+  }
+
+  .bg-shell {
+    background: #FDF3EF;
+  }
+
+  .tone-shell {
+    --c: #FDF3EF;
+  }
+
+  .bg-sage {
+    background: #9CC3B2;
+  }
+
+  .tone-sage {
+    --c: #9CC3B2;
+  }
+
+  .bg-mint {
+    background: #CFE2D9;
+  }
+
+  .tone-mint {
+    --c: #CFE2D9;
+  }
+
+  .bg-dew {
+    background: #E3EFE9;
+  }
+
+  .tone-dew {
+    --c: #E3EFE9;
+  }
+
+  .bg-green {
+    background: #0B7457;
+  }
+
+  .tone-green {
+    --c: #0B7457;
+  }
+
+  .bg-clay {
+    background: var(--brand);
+  }
+
+  .tone-clay {
+    --c: var(--brand);
+  }
+
+  .bg-rust {
+    background: #872A10;
+  }
+
+  .tone-rust {
+    --c: #872A10;
+  }
+
+  .bg-brown {
+    background: #5C1E0D;
+  }
+
+  .tone-brown {
+    --c: #5C1E0D;
+  }
+
+  .bg-tan {
+    background: #C98B63;
+  }
+
+  .tone-tan {
+    --c: #C98B63;
+  }
+
+  .bg-slate {
+    background: #2C3B44;
+  }
+
+  .tone-slate {
+    --c: #2C3B44;
+  }
+
+  .bg-ink {
+    background: var(--ink-900);
+  }
+
+  .tone-ink {
+    --c: var(--ink-900);
+  }
+
+  .bg-fog {
+    background: #EBEFF1;
+  }
+
+  .tone-fog {
+    --c: #EBEFF1;
+  }
+
+  .bg-silver {
+    background: #D9E0E4;
+  }
+
+  .tone-silver {
+    --c: #D9E0E4;
+  }
+
+  .bg-white {
+    background: var(--white);
+  }
+
+  .tone-white {
+    --c: var(--white);
+  }
+
+  .bg-sunken {
+    background: var(--surface-sunken);
+  }
+
+  .tone-sunken {
+    --c: var(--surface-sunken);
+  }
+
+  /* The far buildings in a drawing follow the sky behind them. */
+  .bg-sky {
+    --far: #BBD5E0;
+  }
+
+  .bg-sage {
+    --far: #B4D3C6;
+  }
+
+  .on-dark :is(a, button):focus-visible {
+    outline-color: var(--white);
+  }
+}

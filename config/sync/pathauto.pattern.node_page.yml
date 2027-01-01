@@ -1,0 +1,23 @@
+uuid: 331a47e1-1f16-431f-be99-bffe76d2bf67
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.page
+  module:
+    - node
+id: node_page
+label: Page
+type: 'canonical_entities:node'
+pattern: '/[node:title]'
+selection_criteria:
+  32101daf-ca53-4d96-a326-7dbe9e45bc53:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      page: page
+selection_logic: and
+weight: 0
+relationships: {  }

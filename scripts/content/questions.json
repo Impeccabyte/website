@@ -1,0 +1,548 @@
+[
+  {
+    "key": "i-already-have-an-llc-and-a-processor-do-i-have-to-switch",
+    "title": "I already have an LLC and a processor. Do I have to switch?",
+    "answer": "<p>No. Add your company, keep your processor and use us for the rest. If you want a second look at your card fees later, ask.</p>",
+    "topic": "General"
+  },
+  {
+    "key": "who-files-my-paperwork",
+    "title": "Who files my paperwork?",
+    "answer": "<p>We do, with a national filing partner. You deal with us from start to finish.</p>",
+    "topic": "General"
+  },
+  {
+    "key": "will-i-be-approved-for-a-merchant-account",
+    "title": "Will I be approved for a merchant account?",
+    "answer": "<p>The processor decides, so we can’t promise it. We help you send a complete application and tell you what they ask for.</p>",
+    "topic": "General"
+  },
+  {
+    "key": "is-impeccabyte-a-bank-or-a-law-firm",
+    "title": "Is Impeccabyte a bank or a law firm?",
+    "answer": "<p>Neither. We handle filings and set up services with our partners. We don’t hold your money or give legal or tax advice.</p>",
+    "topic": "General"
+  },
+  {
+    "key": "how-long-does-a-filing-take",
+    "title": "How long does a filing take?",
+    "answer": "<p>Up to 4 weeks, depending on the state. Expedited filing can bring that down to about 3 days. Our fee for that is [rate:expedited], and any rush fee your state charges is added at cost.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "what-are-state-fees",
+    "title": "What are state fees?",
+    "answer": "<p>Each state charges for filings, and the amount depends on the state and the form. We add it at cost and show it before you pay.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "can-i-get-a-refund",
+    "title": "Can I get a refund?",
+    "answer": "<p>Yes. Ask within 7 days of placing your order. If we’ve already done the work, we refund what you paid, less any expenses we’ve already incurred, such as a state fee.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "can-i-get-a-refund-2",
+    "title": "Can I get a refund?",
+    "answer": "<p>Yes. Ask within 7 days of placing your order. If we’ve already done the work, we refund what you paid, less any expenses we’ve already incurred, such as a state fee. Payments services aren’t refundable. Any fee reversals there follow your Merchant Processing Agreement.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "do-i-have-to-buy-a-device",
+    "title": "Do I have to buy a device?",
+    "answer": "<p>No. You can buy one, lease month to month, or start with your phone.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "can-one-account-cover-my-shop-and-the-market",
+    "title": "Can one account cover my shop and the market?",
+    "answer": "<p>Yes. Your devices share one merchant account, so deposits and reports stay together.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "does-tapping-cost-less-than-typing-in-a-card",
+    "title": "Does tapping cost less than typing in a card?",
+    "answer": "<p>Usually, yes. On Pro, our markup is [rate:pro-in-person] for a tapped sale and [rate:pro-online] for a typed one. Typed sales carry more fraud risk, so the card networks often charge more for them too.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "can-i-show-a-cash-price-and-a-card-price",
+    "title": "Can I show a cash price and a card price?",
+    "answer": "<p>Yes. Many of our terminals can show both. <a href=\"/payments/rates\">See card rates</a> for how that works.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "do-i-need-a-website",
+    "title": "Do I need a website?",
+    "answer": "<p>No. Links and invoices go by text or email, and you can take phone orders in any browser.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "do-customers-have-to-agree-to-automatic-charges",
+    "title": "Do customers have to agree to automatic charges?",
+    "answer": "<p>Yes. They should know the amount, the schedule and how to cancel. We’ll help you word the sign-up.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "is-a-payment-gateway-included",
+    "title": "Is a payment gateway included?",
+    "answer": "<p>Not with Cash Price or Pro, where a gateway is separate. Simple doesn’t need one. Tell us which one you use, and we’ll check whether it can stay.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "is-a-bank-payment-cheaper-than-a-card",
+    "title": "Is a bank payment cheaper than a card?",
+    "answer": "<p>Often, for larger amounts, because it’s a flat 35¢.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "can-i-start-with-links-and-add-checkout-later",
+    "title": "Can I start with links and add checkout later?",
+    "answer": "<p>Yes. It all runs on the same account.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "will-two-prices-upset-my-customers",
+    "title": "Will two prices upset my customers?",
+    "answer": "<p>Most have seen it at a gas station. Clear signs help, and they can always pay cash for the lower price.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "is-cash-price-allowed-everywhere",
+    "title": "Is Cash Price allowed everywhere?",
+    "answer": "<p>Rules for signs and receipts differ by state and by card network. We’ll check yours before we set it up.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "why-does-my-cost-change-each-month-on-pro",
+    "title": "Why does my cost change each month on Pro?",
+    "answer": "<p>Because people use different cards. A month with more rewards cards costs more than one with more debit.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "does-on-site-help-cost-extra",
+    "title": "Does on-site help cost extra?",
+    "answer": "<p>Not in the Austin metro area or San Antonio. The rest of Central Texas is [rate:visits-central-texas] a year and everywhere else is [rate:visits-farther], for each location. Both are optional.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "do-these-rates-cover-specialty-industries",
+    "title": "Do these rates cover specialty industries?",
+    "answer": "<p>No. Those accounts are priced one by one.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "is-a-payment-gateway-included-2",
+    "title": "Is a payment gateway included?",
+    "answer": "<p>Not with Cash Price or Pro, where a gateway is separate. Simple doesn’t need one. If you already have one, it may be able to stay, so tell us which one you use.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "are-payments-services-refundable",
+    "title": "Are payments services refundable?",
+    "answer": "<p>No. Any fee reversals follow your Merchant Processing Agreement.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "what-is-simple",
+    "title": "What is Simple?",
+    "answer": "<p>It’s our starter option for taking payments. Stripe processes them, and we set it up and look after it for you.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "is-impeccabyte-part-of-stripe",
+    "title": "Is Impeccabyte part of Stripe?",
+    "answer": "<p>No. We’re an independent company, and Stripe doesn’t endorse us. You’ll have an agreement with Stripe and one with us.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "i-already-use-stripe-can-you-still-help",
+    "title": "I already use Stripe. Can you still help?",
+    "answer": "<p>Yes. Send us what you have. We’ll check whether your account can be connected to our platform or whether you’d need a new one.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "what-happens-when-i-outgrow-it",
+    "title": "What happens when I outgrow it?",
+    "answer": "<p>We’ll compare what you pay with what a merchant account would cost. If moving makes sense, we’ll help you apply. The processor decides whether to approve it.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "what-does-it-cost",
+    "title": "What does it cost?",
+    "answer": "<p>[rate:simple-monthly] a month, plus [rate:simple-in-person] for each sale in person and [rate:simple-online] for each sale online, on US cards. The card prices are Stripe’s standard fees plus our 0.50%, which pays for running and supporting your account on Stripe. The [rate:simple-monthly] covers support and account care, and there’s no setup fee. Everything you’d pay will be in writing before you agree.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "who-pays-for-refunds-and-disputes",
+    "title": "Who pays for refunds and disputes?",
+    "answer": "<p>You do, as with any payment account. They come out of your Stripe balance. Stripe charges $15 for a dispute, plus $15 if you respond, which comes back if you win. We pass that on at cost. The original card fee isn’t returned when you refund a sale.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "will-stripe-approve-my-business",
+    "title": "Will Stripe approve my business?",
+    "answer": "<p>We can’t promise it. Stripe decides, and it doesn’t accept every kind of business. If yours isn’t a fit, a merchant account may be.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "who-do-i-ask-for-help",
+    "title": "Who do I ask for help?",
+    "answer": "<p>Us first. We set it up, so we know how it works. If Stripe has to fix something, we’ll help you explain it.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "does-impeccabyte-hold-my-money",
+    "title": "Does Impeccabyte hold my money?",
+    "answer": "<p>No. Deposits go from the processor to your bank account. We never hold or move your funds.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "why-is-my-deposit-smaller-than-my-sales",
+    "title": "Why is my deposit smaller than my sales?",
+    "answer": "<p>Refunds, disputes and sometimes fees come out first. Your report shows each one.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "what-does-a-dispute-cost",
+    "title": "What does a dispute cost?",
+    "answer": "<p>$25 each on a merchant account, so it pays to prevent them. With Simple, you pay Stripe’s own fee and we add nothing: $15, plus $15 if you respond, which comes back if you win.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "why-does-my-dispute-rate-matter",
+    "title": "Why does my dispute rate matter?",
+    "answer": "<p>Card networks watch it. If too many sales are disputed, they can add fees and extra monitoring. We’ll reach out if yours climbs.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "do-i-have-to-replace-what-i-use-now",
+    "title": "Do I have to replace what I use now?",
+    "answer": "<p>Usually not. If something has to change, you’ll hear it before you sign.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "what-if-my-software-isn-t-on-the-list",
+    "title": "What if my software isn’t on the list?",
+    "answer": "<p>Send us the name. It may connect through your gateway, or a terminal may be able to plug into it.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "will-card-numbers-pass-through-my-register",
+    "title": "Will card numbers pass through my register?",
+    "answer": "<p>Not with a connected terminal. Your register rings up the sale and the terminal takes the card.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "will-i-be-approved",
+    "title": "Will I be approved?",
+    "answer": "<p>We can’t promise it. The processor and its banks decide. We make sure your application is complete.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "can-i-use-mercury-for-banking",
+    "title": "Can I use Mercury for banking?",
+    "answer": "<p>Not always. Some specialty businesses aren’t eligible, and Mercury doesn’t open accounts for adult entertainment, cannabis or internet gambling. We don’t have another bank to refer you to, so have an account lined up before you apply.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "is-this-legal-advice",
+    "title": "Is this legal advice?",
+    "answer": "<p>No. Rules for these industries change often and differ by state, so check with a lawyer.</p>",
+    "topic": "Payments"
+  },
+  {
+    "key": "can-i-file-this-myself",
+    "title": "Can I file this myself?",
+    "answer": "<p>Yes. Every state lets you file directly and pay only the state fee. You’re paying us to prepare it, send it and keep track of what comes after.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "should-i-form-in-delaware-or-my-home-state",
+    "title": "Should I form in Delaware or my home state?",
+    "answer": "<p>Most small businesses form where they operate. If you form somewhere else, you’ll often have to register at home too, and pay both.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "what-if-my-name-is-taken",
+    "title": "What if my name is taken?",
+    "answer": "<p>We check before we file. If the state turns it down, we’ll ask you for another.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "llc-or-corporation",
+    "title": "LLC or corporation?",
+    "answer": "<p>If outside investors or stock options are in your plans, a corporation usually fits better. If not, most owners find an LLC simpler.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "can-i-file-this-myself-2",
+    "title": "Can I file this myself?",
+    "answer": "<p>Yes, directly with your state for the state fee alone.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "can-i-switch-from-an-llc-later",
+    "title": "Can I switch from an LLC later?",
+    "answer": "<p>Often, yes. The steps depend on your state, and it’s worth asking a tax professional first.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "can-donors-deduct-their-gifts",
+    "title": "Can donors deduct their gifts?",
+    "answer": "<p>Usually only once the IRS has approved your tax exemption. Don’t promise it before then.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "how-many-directors-do-i-need",
+    "title": "How many directors do I need?",
+    "answer": "<p>It depends on the state. Many ask for three.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "can-i-pay-myself",
+    "title": "Can I pay myself?",
+    "answer": "<p>A nonprofit can pay fair wages for real work. It can’t hand out profits.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "do-i-need-one-if-i-have-no-employees",
+    "title": "Do I need one if I have no employees?",
+    "answer": "<p>Often, yes. Banks usually ask for it, and it keeps your Social Security number off business forms.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "is-this-the-same-as-a-sales-tax-permit",
+    "title": "Is this the same as a sales tax permit?",
+    "answer": "<p>No. That one comes from your state. Our license research can tell you whether you need it.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "i-lost-my-number-can-you-help",
+    "title": "I lost my number. Can you help?",
+    "answer": "<p>The IRS can look it up for you. You don’t need a new one.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "i-m-the-only-owner-do-i-need-one",
+    "title": "I’m the only owner. Do I need one?",
+    "answer": "<p>It’s still worth having. It helps show that you and the business are separate.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "can-i-change-it-later",
+    "title": "Can I change it later?",
+    "answer": "<p>Yes. Update it when owners or shares change, and have everyone sign again.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "is-it-worth-it-for-me",
+    "title": "Is it worth it for me?",
+    "answer": "<p>It depends on your profit and what payroll costs you. Ask a tax professional to run the numbers first.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "can-i-file-it-myself",
+    "title": "Can I file it myself?",
+    "answer": "<p>Yes. Form 2553 is free on the IRS website.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "how-long-does-the-irs-take",
+    "title": "How long does the IRS take?",
+    "answer": "<p>Usually about 60 days.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "do-i-need-one-for-my-website",
+    "title": "Do I need one for my website?",
+    "answer": "<p>If you take money under a name that isn’t your legal one, probably.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "does-it-expire",
+    "title": "Does it expire?",
+    "answer": "<p>In many places, yes. We’ll add the renewal to your reminders.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "could-i-look-this-up-myself",
+    "title": "Could I look this up myself?",
+    "answer": "<p>Yes, office by office. This puts it in one place.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "does-this-include-a-sales-tax-permit",
+    "title": "Does this include a sales tax permit?",
+    "answer": "<p>We’ll tell you whether you need one and where to apply.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "how-long-does-it-take",
+    "title": "How long does it take?",
+    "answer": "<p>Once we have your details, plan on about a week.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "can-i-use-it-on-my-website",
+    "title": "Can I use it on my website?",
+    "answer": "<p>Yes, and on invoices and business cards.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "what-happens-to-the-paper",
+    "title": "What happens to the paper?",
+    "answer": "<p>It’s held for a short time, then shredded. Your scans stay in your account.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "can-i-cancel",
+    "title": "Can I cancel?",
+    "answer": "<p>Any time. You pay month to month.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "isn-t-my-company-name-already-protected",
+    "title": "Isn’t my company name already protected?",
+    "answer": "<p>Only in a small way. State registration stops another company from forming with the same name there. It doesn’t stop someone from selling under it.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "can-i-use-the-symbol-now",
+    "title": "Can I use the ® symbol now?",
+    "answer": "<p>Not until it’s registered. You can use ™ in the meantime.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "what-if-the-office-has-questions",
+    "title": "What if the office has questions?",
+    "answer": "<p>You’ll get a letter with a deadline. Ask us what help costs before you reply.</p>",
+    "topic": "Starting a business"
+  },
+  {
+    "key": "i-missed-the-date-now-what",
+    "title": "I missed the date. Now what?",
+    "answer": "<p>File as soon as you can. If the state has already closed your company, you may need to reinstate it.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "can-i-file-it-myself-2",
+    "title": "Can I file it myself?",
+    "answer": "<p>Yes, usually on the state’s website for the state fee.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "will-you-file-next-year-s-without-asking",
+    "title": "Will you file next year’s without asking?",
+    "answer": "<p>No. We’ll remind you and wait for your okay.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "can-i-be-my-own-agent",
+    "title": "Can I be my own agent?",
+    "answer": "<p>In most states, yes, if you’re at a street address there during business hours. Your name and address become public.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "can-i-switch-to-you-from-someone-else",
+    "title": "Can I switch to you from someone else?",
+    "answer": "<p>Yes. We’ll prepare the change for your state.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "is-this-a-mailing-address",
+    "title": "Is this a mailing address?",
+    "answer": "<p>No. It’s for legal and state mail only. For everyday mail, add a business address.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "do-i-need-one-every-year",
+    "title": "Do I need one every year?",
+    "answer": "<p>No. Only when someone asks.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "can-i-order-it-myself",
+    "title": "Can I order it myself?",
+    "answer": "<p>Yes, from your state.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "do-i-need-a-new-tax-id",
+    "title": "Do I need a new tax ID?",
+    "answer": "<p>Usually not for a name change. Some ownership changes do need one.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "can-i-change-my-llc-into-a-corporation-this-way",
+    "title": "Can I change my LLC into a corporation this way?",
+    "answer": "<p>No. That’s a conversion, and the rules vary by state. Write to us first.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "how-do-i-know-if-i-need-this",
+    "title": "How do I know if I need this?",
+    "answer": "<p>An office, a shop or employees in the state usually means yes. If you’re not sure, ask a lawyer or write to us.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "should-i-form-a-second-company-instead",
+    "title": "Should I form a second company instead?",
+    "answer": "<p>Sometimes people do, to keep things apart. It means two sets of filings.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "will-i-miss-any-mail",
+    "title": "Will I miss any mail?",
+    "answer": "<p>Your old agent keeps receiving it until the change goes through, so check with them until then.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "can-i-switch-in-the-middle-of-a-year",
+    "title": "Can I switch in the middle of a year?",
+    "answer": "<p>Yes. Ask your current agent whether they refund unused time.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "is-it-easier-to-start-over",
+    "title": "Is it easier to start over?",
+    "answer": "<p>Sometimes. If little is riding on the old company, a new one can cost less. We’ll tell you honestly.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "can-i-keep-doing-business-meanwhile",
+    "title": "Can I keep doing business meanwhile?",
+    "answer": "<p>Be careful. You may lose the protection the company gave you. Ask a lawyer if you have contracts open.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "what-if-i-just-stop",
+    "title": "What if I just stop?",
+    "answer": "<p>The state keeps expecting reports and may keep charging you. Closing it ends that.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "can-i-reopen-later",
+    "title": "Can I reopen later?",
+    "answer": "<p>Some states allow it for a while. Otherwise you’d form a new company.</p>",
+    "topic": "Running a business"
+  },
+  {
+    "key": "guide-different-order",
+    "title": "Can I do this in a different order?",
+    "answer": "<p>Some of it. The company has to exist before you ask for its tax ID, and the bank will want both.</p>",
+    "topic": "General"
+  },
+  {
+    "key": "guide-lawyer",
+    "title": "Do I need a lawyer?",
+    "answer": "<p>Not to file these forms. It’s worth asking one if you have partners, investors or a lease you don’t understand.</p>",
+    "topic": "General"
+  },
+  {
+    "key": "guide-already-open",
+    "title": "What if I’m already open?",
+    "answer": "<p>Start with whatever is missing. If the state has already closed your company for a missed filing, <a href=\"/services/reinstatement\">it can often be reinstated</a>.</p>",
+    "topic": "General"
+  }
+]

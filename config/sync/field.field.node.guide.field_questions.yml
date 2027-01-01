@@ -1,0 +1,27 @@
+uuid: 1ae82cf9-286f-4d37-ad7a-dec0571b6df2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_questions
+    - node.type.guide
+    - node.type.question
+id: node.guide.field_questions
+field_name: field_questions
+entity_type: node
+bundle: guide
+label: Questions
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      question: question
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

@@ -1,0 +1,35 @@
+<?php
+
+/**
+ * @file
+ * The table that counts answers to "Did this help?".
+ */
+
+declare(strict_types=1);
+
+/**
+ * Implements hook_schema().
+ */
+function impeccabyte_site_schema(): array {
+  return [
+    'impeccabyte_feedback' => [
+      'description' => 'How often readers said a guide helped. It holds no personal data.',
+      'fields' => [
+        'nid' => ['type' => 'int', 'unsigned' => TRUE, 'not null' => TRUE, 'description' => 'The guide.'],
+        'answer' => ['type' => 'varchar_ascii', 'length' => 3, 'not null' => TRUE, 'description' => 'Either "yes" or "no".'],
+        'total' => ['type' => 'int', 'unsigned' => TRUE, 'not null' => TRUE, 'default' => 0, 'description' => 'The number of answers.'],
+      ],
+      'primary key' => ['nid', 'answer'],
+    ],
+  ];
+}
+
+/**
+ * Adds the table for the answers to "Did this help?".
+ */
+function impeccabyte_site_update_11001(): void {
+  $schema = \Drupal::database()->schema();
+  if (!$schema->tableExists('impeccabyte_feedback')) {
+    $schema->createTable('impeccabyte_feedback', impeccabyte_site_schema()['impeccabyte_feedback']);
+  }
+}

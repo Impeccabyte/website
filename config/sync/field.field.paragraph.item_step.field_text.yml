@@ -1,0 +1,19 @@
+uuid: 01334eaf-8404-4199-92d4-07e8683c33d3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_text
+    - paragraphs.paragraphs_type.item_step
+id: paragraph.item_step.field_text
+field_name: field_text
+entity_type: paragraph
+bundle: item_step
+label: Text
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

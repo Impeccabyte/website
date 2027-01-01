@@ -1,0 +1,21 @@
+uuid: a36a736f-bd23-40a9-b2b5-8f612fe84bc7
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_band_background
+field_name: field_band_background
+entity_type: node
+type: list_string
+settings:
+  allowed_values: {  }
+  allowed_values_function: impeccabyte_site_background_options
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

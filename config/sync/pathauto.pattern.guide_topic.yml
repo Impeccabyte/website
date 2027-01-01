@@ -1,0 +1,23 @@
+uuid: fbcb07ad-7e8c-413a-8c2b-644d12389680
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.guide_topic
+  module:
+    - taxonomy
+id: guide_topic
+label: 'Guide topic'
+type: 'canonical_entities:taxonomy_term'
+pattern: '/guides/topics/[term:name]'
+selection_criteria:
+  46e8504e-48d8-4ac7-afc1-373456419698:
+    id: 'entity_bundle:taxonomy_term'
+    negate: false
+    context_mapping:
+      taxonomy_term: taxonomy_term
+    bundles:
+      guide_topic: guide_topic
+selection_logic: and
+weight: 0
+relationships: {  }

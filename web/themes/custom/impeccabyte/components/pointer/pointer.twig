@@ -1,0 +1,17 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="wrap s-pointer">
+  {% if link %}
+    <a class="xr" href="{{ link.url }}">
+      <span class="s-pointer__text">
+        <h2 class="big s-pointer__heading">{{ heading }}</h2>
+        {% if lead %}
+          <span class="lead s-pointer__lead">{{ lead }}</span>
+        {% endif %}
+        <span class="title-md go s-pointer__go">
+          <span class="s-pointer__text-2">{{ link.title }}</span>
+          {{ art('icon-arrow-right', 's-pointer__iconarrow-right') }}
+        </span>
+      </span>
+      {{ art(art, 's-pointer__art') }}
+    </a>
+  {% endif %}
+</section>

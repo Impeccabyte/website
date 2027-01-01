@@ -1,0 +1,41 @@
+uuid: ca005b7b-846b-4a94-bf4a-b16a2eb4493f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_fee_row.field_heading
+    - field.field.paragraph.item_fee_row.field_monthly
+    - field.field.paragraph.item_fee_row.field_price
+    - paragraphs.paragraphs_type.item_fee_row
+id: paragraph.item_fee_row.default
+targetEntityType: paragraph
+bundle: item_fee_row
+mode: default
+content:
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_monthly:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_price:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

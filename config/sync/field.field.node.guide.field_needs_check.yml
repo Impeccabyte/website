@@ -1,0 +1,21 @@
+uuid: be32fc0f-7771-48c9-8301-101b2f206232
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_needs_check
+    - node.type.guide
+id: node.guide.field_needs_check
+field_name: field_needs_check
+entity_type: node
+bundle: guide
+label: 'This guide states a law, a tax or a fee'
+description: 'It can go live once it has sources and someone other than the writer has checked it.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

@@ -1,0 +1,66 @@
+uuid: 6fc6a16d-6cf4-4d58-95aa-00c95a31a3e6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.closing_scene.field_anchor
+    - field.field.paragraph.closing_scene.field_art
+    - field.field.paragraph.closing_scene.field_background
+    - field.field.paragraph.closing_scene.field_heading
+    - field.field.paragraph.closing_scene.field_lead
+    - field.field.paragraph.closing_scene.field_links
+    - paragraphs.paragraphs_type.closing_scene
+  module:
+    - link
+id: paragraph.closing_scene.default
+targetEntityType: paragraph
+bundle: closing_scene
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_art:
+    type: options_select
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_background:
+    type: options_select
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_lead:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_links:
+    type: link_default
+    weight: 2
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

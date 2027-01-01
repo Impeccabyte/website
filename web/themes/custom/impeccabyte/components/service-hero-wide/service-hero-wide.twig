@@ -1,0 +1,29 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="sky {{ bg(background) }} s-service-hero-wide">
+  <div class="wrap s-service-hero-wide__inner">
+    {% if back %}
+      <a href="{{ back.url }}" class="label link s-service-hero-wide__back">{{ art('icon-back', 's-service-hero-wide__iconback') }}{{ back.title }}</a>
+    {% endif %}
+    <h1 class="big s-service-hero-wide__heading">{{ heading }}</h1>
+    {% if lead %}
+      <p class="lead s-service-hero-wide__lead">{{ lead }}</p>
+    {% endif %}
+    <p class="s-service-hero-wide__text">
+      {% if price %}
+        <span class="s-service-hero-wide__price">{{ price }}</span>
+      {% endif %}
+      {% if price_note %}
+        <span class="body s-service-hero-wide__price-note">{{ price_note }}</span>
+      {% endif %}
+    </p>
+    {% if link %}
+      <a href="{{ link.url }}" class="ib-btn ib-btn--lg ib-btn--primary s-service-hero-wide__link">{{ link.title }}</a>
+    {% endif %}
+    {% if caption and background != 'sage' %}
+      <p class="body-sm s-service-hero-wide__caption">{{ caption }}</p>
+    {% endif %}
+  </div>
+  {{ art(art, 'scene s-service-hero-wide__art') }}
+  {% if caption and background == 'sage' %}
+    <p class="body-sm s-service-hero-wide__floor">{{ caption }}</p>
+  {% endif %}
+</section>

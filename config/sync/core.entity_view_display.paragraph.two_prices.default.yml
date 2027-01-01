@@ -1,0 +1,23 @@
+uuid: 2f52c03d-b343-44d2-86ff-c606be5dae10
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.two_prices.field_anchor
+    - field.field.paragraph.two_prices.field_heading
+    - field.field.paragraph.two_prices.field_items
+    - field.field.paragraph.two_prices.field_lead
+    - field.field.paragraph.two_prices.field_points
+    - paragraphs.paragraphs_type.two_prices
+id: paragraph.two_prices.default
+targetEntityType: paragraph
+bundle: two_prices
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  field_points: true
+  search_api_excerpt: true

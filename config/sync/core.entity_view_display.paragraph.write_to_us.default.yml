@@ -1,0 +1,23 @@
+uuid: 7ad04582-2226-410e-a758-26409266e95c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.write_to_us.field_anchor
+    - field.field.paragraph.write_to_us.field_art
+    - field.field.paragraph.write_to_us.field_heading
+    - field.field.paragraph.write_to_us.field_link
+    - field.field.paragraph.write_to_us.field_note
+    - paragraphs.paragraphs_type.write_to_us
+id: paragraph.write_to_us.default
+targetEntityType: paragraph
+bundle: write_to_us
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_art: true
+  field_heading: true
+  field_link: true
+  field_note: true
+  search_api_excerpt: true

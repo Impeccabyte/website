@@ -1,0 +1,10 @@
+uuid: 7f57bba9-e8fb-4fa8-8e90-3acf79d52e68
+langcode: en
+status: true
+dependencies: {  }
+id: settings_picker
+label: 'Settings picker'
+icon_uuid: null
+icon_default: null
+description: 'Each choice turns some of the settings on.'
+behavior_plugins: {  }

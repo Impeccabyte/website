@@ -1,0 +1,10 @@
+uuid: 9a62add0-7f66-4861-9775-287220e37533
+langcode: en
+status: true
+dependencies: {  }
+id: home_hero
+label: 'Hero: the street'
+icon_uuid: null
+icon_default: null
+description: 'The drawing and the form change with the two buttons.'
+behavior_plugins: {  }

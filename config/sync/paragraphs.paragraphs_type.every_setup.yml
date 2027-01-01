@@ -1,0 +1,10 @@
+uuid: 5a3f7eaa-ef68-479b-8175-85f7492bc469
+langcode: en
+status: true
+dependencies: {  }
+id: every_setup
+label: 'Four drawings on a counter'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

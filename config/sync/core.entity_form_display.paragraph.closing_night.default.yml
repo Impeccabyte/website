@@ -1,0 +1,50 @@
+uuid: ab110e23-022b-43b2-b308-199dae7aa17c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.closing_night.field_anchor
+    - field.field.paragraph.closing_night.field_art
+    - field.field.paragraph.closing_night.field_heading
+    - field.field.paragraph.closing_night.field_links
+    - paragraphs.paragraphs_type.closing_night
+  module:
+    - link
+id: paragraph.closing_night.default
+targetEntityType: paragraph
+bundle: closing_night
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_art:
+    type: options_select
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_links:
+    type: link_default
+    weight: 1
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

@@ -1,0 +1,25 @@
+uuid: abc03ee1-5efe-4f7b-a47c-61fbe583e291
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_weight
+    - node.type.device
+id: node.device.field_weight
+field_name: field_weight
+entity_type: node
+bundle: device
+label: Order
+description: 'Devices with a lower number come first.'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

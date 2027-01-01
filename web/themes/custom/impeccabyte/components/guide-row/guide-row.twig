@@ -1,0 +1,8 @@
+<a href="{{ guide.url }}" class="s-guide-row">
+  {{ include('impeccabyte:guide-cover', {guide: guide, fill: true}, with_context = false) }}
+  <span>
+    <h3 class="s-guide-row__title">{{ guide.title }}</h3>
+    <span class="body s-guide-row__summary">{{ guide.summary }}</span>
+    <span class="body-sm s-guide-row__kind">{{ [guide.kind.title, guide.minutes ? '@n min read'|t({'@n': guide.minutes})]|filter(v => v)|join(' · ') }}</span>
+  </span>
+</a>

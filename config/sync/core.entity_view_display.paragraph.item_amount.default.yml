@@ -1,0 +1,17 @@
+uuid: 0dd0bf92-2a95-4e4c-8a7a-0a77c42d162e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_amount.field_label
+    - field.field.paragraph.item_amount.field_value
+    - paragraphs.paragraphs_type.item_amount
+id: paragraph.item_amount.default
+targetEntityType: paragraph
+bundle: item_amount
+mode: default
+content: {  }
+hidden:
+  field_label: true
+  field_value: true
+  search_api_excerpt: true

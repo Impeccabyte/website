@@ -1,0 +1,10 @@
+uuid: def74c1a-10b5-4926-aff4-8e32b142df6b
+langcode: en
+status: true
+dependencies: {  }
+id: guide_picks
+label: 'Guides: a few you pick'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

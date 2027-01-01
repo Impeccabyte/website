@@ -1,0 +1,19 @@
+uuid: 6db01474-1fb8-4281-be1d-a0b66ab13c86
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.item_check
+id: paragraph.item_check.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: item_check
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

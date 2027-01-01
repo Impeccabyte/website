@@ -1,0 +1,19 @@
+uuid: a10b778f-fcaf-411f-970c-397bab172233
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lead
+    - paragraphs.paragraphs_type.guide_series
+id: paragraph.guide_series.field_lead
+field_name: field_lead
+entity_type: paragraph
+bundle: guide_series
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

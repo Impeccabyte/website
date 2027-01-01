@@ -1,0 +1,21 @@
+uuid: bb17f779-78cc-4fee-9116-7f5868da6b4f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_type_column.field_art
+    - field.field.paragraph.item_type_column.field_heading
+    - field.field.paragraph.item_type_column.field_lines
+    - field.field.paragraph.item_type_column.field_link
+    - paragraphs.paragraphs_type.item_type_column
+id: paragraph.item_type_column.default
+targetEntityType: paragraph
+bundle: item_type_column
+mode: default
+content: {  }
+hidden:
+  field_art: true
+  field_heading: true
+  field_lines: true
+  field_link: true
+  search_api_excerpt: true

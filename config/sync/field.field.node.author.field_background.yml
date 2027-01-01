@@ -1,0 +1,21 @@
+uuid: 18b716c6-ca7b-4257-813d-e9120436ba78
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_background
+    - node.type.author
+  module:
+    - options
+id: node.author.field_background
+field_name: field_background
+entity_type: node
+bundle: author
+label: 'Color behind the portrait'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

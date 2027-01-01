@@ -1,0 +1,10 @@
+uuid: cdfcce62-1068-4dc7-aed4-c7148625bbd6
+langcode: en
+status: true
+dependencies: {  }
+id: item_picture_point
+label: 'Point with a drawing'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,17 @@
+impeccabyte_site.wording:
+  title: 'Site wording'
+  route_name: impeccabyte_site.wording
+  base_route: system.admin_content
+  weight: 40
+
+impeccabyte_site.drawings:
+  title: 'Drawings'
+  route_name: impeccabyte_site.drawings
+  base_route: system.admin_content
+  weight: 50
+
+impeccabyte_site.guides:
+  title: 'Guides to check'
+  route_name: impeccabyte_site.guides
+  base_route: system.admin_content
+  weight: 30

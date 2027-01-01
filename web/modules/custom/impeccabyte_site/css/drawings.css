@@ -1,0 +1,32 @@
+.impeccabyte-drawings {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  margin: 0 0 32px;
+  padding: 0;
+  list-style: none;
+}
+
+.impeccabyte-drawings li {
+  margin: 0;
+}
+
+.impeccabyte-drawings figure {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #b3bfc6;
+  border-radius: 8px;
+}
+
+.impeccabyte-drawings svg {
+  width: 100%;
+  height: 130px;
+  background: #dceaf0;
+}
+
+.impeccabyte-drawings figcaption {
+  padding: 8px 12px;
+}

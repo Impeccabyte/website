@@ -1,0 +1,21 @@
+uuid: 2eaaf4e6-3e1a-4c14-bad1-379d8eb74c97
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background
+    - paragraphs.paragraphs_type.item_device_card
+  module:
+    - options
+id: paragraph.item_device_card.field_background
+field_name: field_background
+entity_type: paragraph
+bundle: item_device_card
+label: 'Background color'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,10 @@
+uuid: a168222e-a7de-409e-92b7-a55c31825ac2
+langcode: en
+status: true
+dependencies: {  }
+id: fee_receipt
+label: 'Receipt with a note'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

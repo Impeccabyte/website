@@ -1,0 +1,19 @@
+uuid: 6af17500-536e-4e64-8288-0232947ad9e5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.deposit_match
+id: paragraph.deposit_match.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: deposit_match
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

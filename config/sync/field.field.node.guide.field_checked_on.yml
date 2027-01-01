@@ -1,0 +1,21 @@
+uuid: 77a0e1c0-dcdf-4703-9ee7-1ea474f61b74
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_checked_on
+    - node.type.guide
+  module:
+    - datetime
+id: node.guide.field_checked_on
+field_name: field_checked_on
+entity_type: node
+bundle: guide
+label: 'Checked on'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

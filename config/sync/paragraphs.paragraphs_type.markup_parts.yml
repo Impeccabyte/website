@@ -1,0 +1,10 @@
+uuid: a9be2c2a-a182-4c11-9198-f3a070fbccaf
+langcode: en
+status: true
+dependencies: {  }
+id: markup_parts
+label: 'Three parts of a price'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

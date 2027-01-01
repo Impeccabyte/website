@@ -1,0 +1,23 @@
+uuid: 63c53b20-7ed9-407a-a77b-a18e45a31d97
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_day
+    - paragraphs.paragraphs_type.item_due_date
+id: paragraph.item_due_date.field_day
+field_name: field_day
+entity_type: paragraph
+bundle: item_due_date
+label: Day
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

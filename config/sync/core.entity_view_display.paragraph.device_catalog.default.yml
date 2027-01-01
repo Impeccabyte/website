@@ -1,0 +1,27 @@
+uuid: 4e6d9dc3-9a74-438c-9b87-6e37f7353adb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.device_catalog.field_anchor
+    - field.field.paragraph.device_catalog.field_back
+    - field.field.paragraph.device_catalog.field_heading
+    - field.field.paragraph.device_catalog.field_items
+    - field.field.paragraph.device_catalog.field_lead
+    - field.field.paragraph.device_catalog.field_note
+    - field.field.paragraph.device_catalog.field_suggestions_heading
+    - paragraphs.paragraphs_type.device_catalog
+id: paragraph.device_catalog.default
+targetEntityType: paragraph
+bundle: device_catalog
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_back: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  field_note: true
+  field_suggestions_heading: true
+  search_api_excerpt: true

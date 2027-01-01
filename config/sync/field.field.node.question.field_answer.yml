@@ -1,0 +1,24 @@
+uuid: a3d8dd11-bfcb-40de-9d93-f62d624e3337
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_answer
+    - filter.format.basic_html
+    - node.type.question
+  module:
+    - text
+id: node.question.field_answer
+field_name: field_answer
+entity_type: node
+bundle: question
+label: Answer
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

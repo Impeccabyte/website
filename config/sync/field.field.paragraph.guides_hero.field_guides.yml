@@ -1,0 +1,27 @@
+uuid: 61503f11-c2e3-4bef-9111-988712f64973
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_guides
+    - node.type.guide
+    - paragraphs.paragraphs_type.guides_hero
+id: paragraph.guides_hero.field_guides
+field_name: field_guides
+entity_type: paragraph
+bundle: guides_hero
+label: 'Guides on the stand'
+description: 'Five fill the stand. The first one is the large one.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      guide: guide
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

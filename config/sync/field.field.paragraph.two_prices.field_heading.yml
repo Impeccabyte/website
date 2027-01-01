@@ -1,0 +1,19 @@
+uuid: 07dc48cf-cc78-4d32-a180-81aaeca53f11
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.two_prices
+id: paragraph.two_prices.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: two_prices
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

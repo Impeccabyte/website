@@ -1,0 +1,35 @@
+{% set start = items|length > 2 ? 2 : 0 %}
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-road-trip" data-start="{{ start }}">
+  <div class="wrap s-road-trip__inner">
+    <div class="s-road-trip__group">
+      <h2 class="big s-road-trip__heading">{{ heading }}</h2>
+      {% if lead %}
+        <p class="lead s-road-trip__lead">{{ lead }}</p>
+      {% endif %}
+    </div>
+  </div>
+  <div class="trip go0 s-road-trip__trip" data-in aria-hidden="true">
+    {{ art('trip-hills', 'hills') }}
+    {{ art('trip-world', 'world') }}
+    {{ art('trip-van', 'van') }}
+  </div>
+  <div class="wrap s-road-trip__inner-2">
+    <div class="stops" role="group" aria-label="{{ label }}">
+      {% for item in items %}
+        <button type="button" class="stop{{ item.confirmed ? ' free' }}" aria-pressed="{{ loop.index0 == start ? 'true' : 'false' }}" data-say="{{ item.text }}">
+          <i></i>
+          <span>
+            <span class="title-md s-road-trip__item-heading">{{ item.heading }}</span>
+            {% if item.price %}
+              <span class="body-sm">{{ item.price }}</span>
+            {% endif %}
+          </span>
+        </button>
+      {% endfor %}
+    </div>
+    <p class="title-md s-road-trip__text" aria-live="polite">{{ items[start].text }}</p>
+    {% if note %}
+      <div class="body-sm rich s-road-trip__note">{{ note }}</div>
+    {% endif %}
+  </div>
+</section>

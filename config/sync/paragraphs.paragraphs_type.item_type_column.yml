@@ -1,0 +1,10 @@
+uuid: 18fae741-7627-4f4e-bed4-792708d96b97
+langcode: en
+status: true
+dependencies: {  }
+id: item_type_column
+label: 'Company type'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

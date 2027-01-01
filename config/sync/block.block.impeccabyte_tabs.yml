@@ -1,0 +1,20 @@
+uuid: b5dd1516-c18c-41d3-83f6-f100453aff79
+langcode: en
+status: true
+dependencies:
+  theme:
+    - impeccabyte
+id: impeccabyte_tabs
+theme: impeccabyte
+region: above
+weight: 0
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

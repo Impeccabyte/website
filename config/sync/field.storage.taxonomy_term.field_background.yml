@@ -1,0 +1,21 @@
+uuid: 7397f800-7d0d-4930-aef5-d22e5ccb4d74
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - taxonomy
+id: taxonomy_term.field_background
+field_name: field_background
+entity_type: taxonomy_term
+type: list_string
+settings:
+  allowed_values: {  }
+  allowed_values_function: impeccabyte_site_background_options
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

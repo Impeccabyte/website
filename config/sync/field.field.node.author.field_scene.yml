@@ -1,0 +1,21 @@
+uuid: 214aee15-b7b9-45a2-a472-df079ecd486d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_scene
+    - node.type.author
+  module:
+    - options
+id: node.author.field_scene
+field_name: field_scene
+entity_type: node
+bundle: author
+label: 'Large drawing on their page'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

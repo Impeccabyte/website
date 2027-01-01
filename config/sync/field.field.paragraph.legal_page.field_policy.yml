@@ -1,0 +1,21 @@
+uuid: b9a7f6c2-0971-4477-aa8d-e870e12cde3c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_policy
+    - paragraphs.paragraphs_type.legal_page
+  module:
+    - options
+id: paragraph.legal_page.field_policy
+field_name: field_policy
+entity_type: paragraph
+bundle: legal_page
+label: 'Policy from GetTerms'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

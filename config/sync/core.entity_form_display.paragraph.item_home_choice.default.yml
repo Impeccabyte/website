@@ -1,0 +1,59 @@
+uuid: 1ba21b24-ad2b-4b33-aa62-b2ba1424f5d9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_home_choice.field_button
+    - field.field.paragraph.item_home_choice.field_field_label
+    - field.field.paragraph.item_home_choice.field_label
+    - field.field.paragraph.item_home_choice.field_lines
+    - field.field.paragraph.item_home_choice.field_text
+    - paragraphs.paragraphs_type.item_home_choice
+id: paragraph.item_home_choice.default
+targetEntityType: paragraph
+bundle: item_home_choice
+mode: default
+content:
+  field_button:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_field_label:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_label:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_lines:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 1
+      placeholder: ''
+    third_party_settings: {  }
+  field_text:
+    type: string_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

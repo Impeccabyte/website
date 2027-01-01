@@ -1,0 +1,10 @@
+uuid: 0b05dc84-1c41-4b1a-be57-75d1a84144d5
+langcode: en
+status: true
+dependencies: {  }
+id: item_setting_choice
+label: 'Choice of settings'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

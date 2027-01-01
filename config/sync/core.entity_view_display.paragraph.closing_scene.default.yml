@@ -1,0 +1,25 @@
+uuid: 0cf9494b-eca7-4bd0-bd13-7fcdcf984f98
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.closing_scene.field_anchor
+    - field.field.paragraph.closing_scene.field_art
+    - field.field.paragraph.closing_scene.field_background
+    - field.field.paragraph.closing_scene.field_heading
+    - field.field.paragraph.closing_scene.field_lead
+    - field.field.paragraph.closing_scene.field_links
+    - paragraphs.paragraphs_type.closing_scene
+id: paragraph.closing_scene.default
+targetEntityType: paragraph
+bundle: closing_scene
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_art: true
+  field_background: true
+  field_heading: true
+  field_lead: true
+  field_links: true
+  search_api_excerpt: true

@@ -1,0 +1,11 @@
+{#
+  While the site is in maintenance mode. The words come from Configuration,
+  Maintenance mode.
+#}
+{{ include('impeccabyte:notice-page', {
+  heading: 'Closed for a quick repair'|t,
+  lead: page.content,
+  links: [{title: 'Email us'|t, url: 'mailto:howdy@impeccabyte.com'}],
+  background: 'butter',
+  art: 'scene-quick-repair',
+}, with_context = false) }}

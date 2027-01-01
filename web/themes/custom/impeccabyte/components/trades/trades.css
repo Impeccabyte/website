@@ -1,0 +1,500 @@
+@layer section {
+  .s-trades {
+    .trades {
+      position: relative;
+      height: 612px;
+      margin: -6px;
+    }
+    .trades>:nth-child(1) {
+      --x: 0;
+      --y: 0;
+      --w: 56;
+      --h: 100;
+    }
+    .trades>:nth-child(2) {
+      --x: 56;
+      --y: 0;
+      --w: 18;
+      --h: 46;
+    }
+    .trades>:nth-child(3) {
+      --x: 74;
+      --y: 0;
+      --w: 26;
+      --h: 46;
+    }
+    .trades>:nth-child(4) {
+      --x: 56;
+      --y: 46;
+      --w: 25;
+      --h: 54;
+    }
+    .trades>:nth-child(5) {
+      --x: 81;
+      --y: 46;
+      --w: 19;
+      --h: 54;
+    }
+    .trades:has(>:nth-child(2)[data-on=true])>:nth-child(1) {
+      --x: 0;
+      --y: 0;
+      --w: 22;
+      --h: 46;
+    }
+    .trades:has(>:nth-child(2)[data-on=true])>:nth-child(2) {
+      --x: 22;
+      --y: 0;
+      --w: 56;
+      --h: 100;
+    }
+    .trades:has(>:nth-child(2)[data-on=true])>:nth-child(3) {
+      --x: 78;
+      --y: 0;
+      --w: 22;
+      --h: 54;
+    }
+    .trades:has(>:nth-child(2)[data-on=true])>:nth-child(4) {
+      --x: 0;
+      --y: 46;
+      --w: 22;
+      --h: 54;
+    }
+    .trades:has(>:nth-child(2)[data-on=true])>:nth-child(5) {
+      --x: 78;
+      --y: 54;
+      --w: 22;
+      --h: 46;
+    }
+    .trades:has(>:nth-child(3)[data-on=true])>:nth-child(1) {
+      --x: 0;
+      --y: 0;
+      --w: 25;
+      --h: 54;
+    }
+    .trades:has(>:nth-child(3)[data-on=true])>:nth-child(2) {
+      --x: 25;
+      --y: 0;
+      --w: 19;
+      --h: 54;
+    }
+    .trades:has(>:nth-child(3)[data-on=true])>:nth-child(3) {
+      --x: 44;
+      --y: 0;
+      --w: 56;
+      --h: 100;
+    }
+    .trades:has(>:nth-child(3)[data-on=true])>:nth-child(4) {
+      --x: 0;
+      --y: 54;
+      --w: 19;
+      --h: 46;
+    }
+    .trades:has(>:nth-child(3)[data-on=true])>:nth-child(5) {
+      --x: 19;
+      --y: 54;
+      --w: 25;
+      --h: 46;
+    }
+    .trades:has(>:nth-child(4)[data-on=true])>:nth-child(1) {
+      --x: 0;
+      --y: 0;
+      --w: 22;
+      --h: 54;
+    }
+    .trades:has(>:nth-child(4)[data-on=true])>:nth-child(2) {
+      --x: 0;
+      --y: 54;
+      --w: 22;
+      --h: 46;
+    }
+    .trades:has(>:nth-child(4)[data-on=true])>:nth-child(3) {
+      --x: 78;
+      --y: 0;
+      --w: 22;
+      --h: 46;
+    }
+    .trades:has(>:nth-child(4)[data-on=true])>:nth-child(4) {
+      --x: 22;
+      --y: 0;
+      --w: 56;
+      --h: 100;
+    }
+    .trades:has(>:nth-child(4)[data-on=true])>:nth-child(5) {
+      --x: 78;
+      --y: 46;
+      --w: 22;
+      --h: 54;
+    }
+    .trades:has(>:nth-child(5)[data-on=true])>:nth-child(1) {
+      --x: 0;
+      --y: 0;
+      --w: 25;
+      --h: 46;
+    }
+    .trades:has(>:nth-child(5)[data-on=true])>:nth-child(2) {
+      --x: 25;
+      --y: 0;
+      --w: 19;
+      --h: 46;
+    }
+    .trades:has(>:nth-child(5)[data-on=true])>:nth-child(3) {
+      --x: 0;
+      --y: 46;
+      --w: 26;
+      --h: 54;
+    }
+    .trades:has(>:nth-child(5)[data-on=true])>:nth-child(4) {
+      --x: 26;
+      --y: 46;
+      --w: 18;
+      --h: 54;
+    }
+    .trades:has(>:nth-child(5)[data-on=true])>:nth-child(5) {
+      --x: 44;
+      --y: 0;
+      --w: 56;
+      --h: 100;
+    }
+    .trade {
+      position: absolute;
+      left: calc(var(--x)*1% + 6px);
+      top: calc(var(--y)*1% + 6px);
+      width: calc(var(--w)*1% - 12px);
+      height: calc(var(--h)*1% - 12px);
+      overflow: hidden;
+      border-radius: 28px;
+      transition: left .6s cubic-bezier(.2,.7,.2,1),top .6s cubic-bezier(.2,.7,.2,1),width .6s cubic-bezier(.2,.7,.2,1),height .6s cubic-bezier(.2,.7,.2,1);
+    }
+    .trade[data-on=true] {
+      z-index: 1;
+    }
+    .trade>button {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      cursor: pointer;
+      border-radius: 28px;
+    }
+    .trade[data-on=true]>button {
+      pointer-events: none;
+    }
+    .trade>button {
+      color: inherit;
+    }
+    .trade>button:focus-visible {
+      outline: 3px solid currentColor;
+      outline-offset: -8px;
+    }
+    .pic {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 360px;
+      height: 330px;
+      transition: right .6s cubic-bezier(.2,.7,.2,1),width .6s cubic-bezier(.2,.7,.2,1),height .6s cubic-bezier(.2,.7,.2,1),transform .3s;
+    }
+    .trade[data-on=false] .pic {
+      right: calc(50% - 108px);
+      width: 216px;
+      height: 198px;
+    }
+    @media (max-width: 1200px) {
+      .pic {
+        width: 280px;
+        height: 257px;
+      }
+    }
+    .more h3 {
+      color: inherit;
+    }
+    .more {
+      position: absolute;
+      left: 36px;
+      top: 36px;
+      right: 36px;
+      opacity: 0;
+      transition: opacity .2s;
+      visibility: hidden;
+    }
+    .trade[data-on=true] .more {
+      opacity: 1;
+      visibility: visible;
+      transition-delay: .25s;
+    }
+    .lab {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 32px;
+      text-align: center;
+      font-size: 22px;
+      letter-spacing: -.02em;
+      transition: opacity .2s;
+      padding-inline: 8px;
+    }
+    .trade[data-on=true] .lab {
+      opacity: 0;
+    }
+    @media (max-width: 960px) {
+      .trades {
+        height: 986px;
+      }
+      .trades>:nth-child(1) {
+        --x: 0;
+        --y: 0;
+        --w: 100;
+        --h: 61;
+      }
+      .trades>:nth-child(2) {
+        --x: 0;
+        --y: 61;
+        --w: 46;
+        --h: 19.5;
+      }
+      .trades>:nth-child(3) {
+        --x: 46;
+        --y: 61;
+        --w: 54;
+        --h: 19.5;
+      }
+      .trades>:nth-child(4) {
+        --x: 0;
+        --y: 80.5;
+        --w: 54;
+        --h: 19.5;
+      }
+      .trades>:nth-child(5) {
+        --x: 54;
+        --y: 80.5;
+        --w: 46;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(2)[data-on=true])>:nth-child(1) {
+        --x: 0;
+        --y: 0;
+        --w: 46;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(2)[data-on=true])>:nth-child(2) {
+        --x: 0;
+        --y: 19.5;
+        --w: 100;
+        --h: 61;
+      }
+      .trades:has(>:nth-child(2)[data-on=true])>:nth-child(3) {
+        --x: 46;
+        --y: 0;
+        --w: 54;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(2)[data-on=true])>:nth-child(4) {
+        --x: 0;
+        --y: 80.5;
+        --w: 54;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(2)[data-on=true])>:nth-child(5) {
+        --x: 54;
+        --y: 80.5;
+        --w: 46;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(3)[data-on=true])>:nth-child(1) {
+        --x: 0;
+        --y: 0;
+        --w: 54;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(3)[data-on=true])>:nth-child(2) {
+        --x: 54;
+        --y: 0;
+        --w: 46;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(3)[data-on=true])>:nth-child(3) {
+        --x: 0;
+        --y: 19.5;
+        --w: 100;
+        --h: 61;
+      }
+      .trades:has(>:nth-child(3)[data-on=true])>:nth-child(4) {
+        --x: 0;
+        --y: 80.5;
+        --w: 46;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(3)[data-on=true])>:nth-child(5) {
+        --x: 46;
+        --y: 80.5;
+        --w: 54;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(4)[data-on=true])>:nth-child(1) {
+        --x: 0;
+        --y: 0;
+        --w: 54;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(4)[data-on=true])>:nth-child(2) {
+        --x: 54;
+        --y: 0;
+        --w: 46;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(4)[data-on=true])>:nth-child(3) {
+        --x: 0;
+        --y: 19.5;
+        --w: 46;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(4)[data-on=true])>:nth-child(4) {
+        --x: 0;
+        --y: 39;
+        --w: 100;
+        --h: 61;
+      }
+      .trades:has(>:nth-child(4)[data-on=true])>:nth-child(5) {
+        --x: 46;
+        --y: 19.5;
+        --w: 54;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(5)[data-on=true])>:nth-child(1) {
+        --x: 0;
+        --y: 0;
+        --w: 54;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(5)[data-on=true])>:nth-child(2) {
+        --x: 54;
+        --y: 0;
+        --w: 46;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(5)[data-on=true])>:nth-child(3) {
+        --x: 0;
+        --y: 19.5;
+        --w: 46;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(5)[data-on=true])>:nth-child(4) {
+        --x: 46;
+        --y: 19.5;
+        --w: 54;
+        --h: 19.5;
+      }
+      .trades:has(>:nth-child(5)[data-on=true])>:nth-child(5) {
+        --x: 0;
+        --y: 39;
+        --w: 100;
+        --h: 61;
+      }
+      .lab {
+        top: 18px;
+        font-size: 18px;
+      }
+      .pic {
+        width: 300px;
+        height: 270px;
+        right: calc(50% - 150px);
+      }
+      .trade[data-on=false] .pic {
+        right: calc(50% - 66px);
+        width: 132px;
+        height: 121px;
+      }
+      .more {
+        left: 28px;
+        right: 28px;
+        top: 28px;
+      }
+    }
+    [data-live] & .trade[data-on=true] .pic {
+      animation: hop .6s cubic-bezier(.3,.7,.4,1) .3s;
+      transform-origin: 50% 100%;
+    }
+    [data-live] & .trade[data-on=true] li {
+      animation: slide .4s ease-out calc(var(--i)*.1s + .35s) both;
+    }
+    .trade[data-on=false]:hover .pic {
+      transform: translateY(-14px);
+    }
+    .more ul {
+      box-sizing: border-box;
+    }
+    @media (min-width: 961px) {
+      .trade[data-on=true] .more ul {
+        max-width: calc(100% - 300px)!important;
+      }
+    }
+    @media (max-width: 960px) {
+      .trades {
+        height: 1120px;
+      }
+    }
+  }
+}
+
+@layer detail {
+  .s-trades {
+    background: var(--ink-900);
+    .s-trades__inner {
+      padding-block: clamp(80px, 9vw, 144px);
+    }
+    .s-trades__heading {
+      margin: 0 auto clamp(40px, 5vw, 72px);
+      max-width: 13em;
+      text-align: center;
+      font-size: clamp(38px, 5vw, 76px);
+      color: var(--white);
+    }
+    .s-trades__item:nth-child(1) {
+      color: var(--clay-900);
+    }
+    .s-trades__item:nth-child(2),
+    .s-trades__item:nth-child(4) {
+      color: var(--ink-900);
+    }
+    .s-trades__item:nth-child(3),
+    .s-trades__item:nth-child(5) {
+      color: #fff;
+    }
+    .s-trades__item-label {
+      margin: 0 0 12px;
+    }
+    .s-trades__item-heading {
+      margin: 0 0 24px;
+      max-width: 11em;
+      font-size: clamp(30px, 3.2vw, 46px);
+      font-weight: 400;
+      line-height: 1.05;
+      letter-spacing: -.03em;
+      text-wrap: balance;
+    }
+    .s-trades__list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      max-width: 360px;
+    }
+    .s-trades__item-2 {
+      --i: 0;
+      padding: 8px 0;
+      display: flex;
+      gap: 12px;
+    }
+    .s-trades__art {
+      width: 20px;
+      height: 20px;
+      flex: 0 0 auto;
+    }
+    .s-trades__item-art {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+  }
+}

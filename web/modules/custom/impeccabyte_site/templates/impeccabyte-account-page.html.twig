@@ -1,0 +1,13 @@
+{#
+  An account page without a form.
+#}
+{{ include('impeccabyte:account-page', {
+  heading: heading,
+  lead: lead,
+  art: art,
+  background: background,
+  after: after,
+  links: links,
+  lines: lines,
+  messages: {'#type': 'status_messages'},
+}, with_context = false) }}

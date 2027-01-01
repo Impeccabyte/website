@@ -1,0 +1,9 @@
+uuid: e6337a1e-9027-47da-803f-e2e3a1d54484
+langcode: en
+status: true
+dependencies: {  }
+name: 'Service categories'
+vid: service_category
+description: 'The two groups of services. Each has the page that service pages link back to.'
+weight: 0
+new_revision: false

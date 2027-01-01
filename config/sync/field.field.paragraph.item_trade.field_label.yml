@@ -1,0 +1,19 @@
+uuid: 84ec1db4-32f9-432a-b625-131a2ff654e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_label
+    - paragraphs.paragraphs_type.item_trade
+id: paragraph.item_trade.field_label
+field_name: field_label
+entity_type: paragraph
+bundle: item_trade
+label: Label
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

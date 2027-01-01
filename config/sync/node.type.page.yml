@@ -1,0 +1,19 @@
+uuid: e378391f-59bd-49f5-8750-ab3c01a7b983
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+      - footer
+    parent: 'main:'
+name: Page
+type: page
+description: 'A page made of sections, such as Home or Card rates.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

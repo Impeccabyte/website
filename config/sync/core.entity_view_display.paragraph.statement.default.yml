@@ -1,0 +1,23 @@
+uuid: 5fa6948e-59d0-4487-920d-ff9f05eec9fb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.statement.field_anchor
+    - field.field.paragraph.statement.field_caption
+    - field.field.paragraph.statement.field_heading
+    - field.field.paragraph.statement.field_lead
+    - field.field.paragraph.statement.field_links
+    - paragraphs.paragraphs_type.statement
+id: paragraph.statement.default
+targetEntityType: paragraph
+bundle: statement
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_caption: true
+  field_heading: true
+  field_lead: true
+  field_links: true
+  search_api_excerpt: true

@@ -1,0 +1,27 @@
+uuid: e57c6619-e07e-4c96-9405-3de910010c66
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_services
+    - node.type.service
+    - paragraphs.paragraphs_type.price_tiles
+id: paragraph.price_tiles.field_services
+field_name: field_services
+entity_type: paragraph
+bundle: price_tiles
+label: Services
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      service: service
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference

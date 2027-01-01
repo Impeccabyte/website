@@ -1,0 +1,19 @@
+uuid: 21c64c53-680a-4314-beb9-beda9f010b1a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_caption
+    - paragraphs.paragraphs_type.item_visit
+id: paragraph.item_visit.field_caption
+field_name: field_caption
+entity_type: paragraph
+bundle: item_visit
+label: 'Small text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

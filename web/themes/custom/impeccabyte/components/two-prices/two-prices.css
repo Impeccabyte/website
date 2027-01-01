@@ -1,0 +1,111 @@
+@layer section {
+  .s-two-prices {
+    .tag {
+      position: relative;
+      width: min(100%,520px);
+      margin: 0 auto;
+      perspective: 1400px;
+    }
+    .tin {
+      display: grid;
+      transition: transform .45s cubic-bezier(.3,.8,.3,1);
+      transform-style: preserve-3d;
+    }
+    .tin[data-side=card] {
+      transform: rotateY(180deg);
+    }
+    .tf {
+      grid-area: 1/1;
+      box-sizing: border-box;
+      padding: clamp(28px,4vw,52px);
+      border-radius: 28px;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .tf+.tf {
+      transform: rotateY(180deg);
+    }
+    .sw {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px;
+      padding: 4px;
+      border-radius: 14px;
+      background: var(--white);
+    }
+    .sw button {
+      min-height: 48px;
+      padding: 0 22px;
+      border: 0;
+      border-radius: 10px;
+      background: transparent;
+      color: var(--ink-900);
+      font: 500 16px var(--font-sans);
+      cursor: pointer;
+    }
+    .sw button[aria-pressed=true] {
+      background: var(--ink-900);
+      color: var(--white);
+    }
+  }
+}
+
+@layer detail {
+  .s-two-prices {
+    background: #F7DC9C;
+    .s-two-prices__inner {
+      padding-block: clamp(72px, 8vw, 128px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 36px;
+    }
+    .s-two-prices__group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      text-align: center;
+    }
+    .s-two-prices__heading {
+      font-size: clamp(40px, 6vw, 92px);
+    }
+    .s-two-prices__lead {
+      margin: 0;
+      max-width: 48ch;
+      color: var(--ink-900);
+    }
+    .s-two-prices__item {
+      color: var(--ink-900);
+    }
+    .s-two-prices__item.on-dark {
+      color: var(--white);
+    }
+    .s-two-prices__item-price {
+      margin: 24px 0 20px;
+      font-size: clamp(56px, 9vw, 132px);
+      overflow-wrap: anywhere;
+      line-height: .9;
+      letter-spacing: -.05em;
+    }
+    .s-two-prices__item-text {
+      margin: 0;
+    }
+    .s-two-prices__group-2 {
+      width: 100%;
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 28px 56px;
+    }
+    .s-two-prices__detail-heading {
+      margin: 0 0 6px;
+      color: var(--ink-900);
+    }
+    .s-two-prices__detail-text {
+      margin: 0;
+      color: var(--ink-900);
+    }
+  }
+}

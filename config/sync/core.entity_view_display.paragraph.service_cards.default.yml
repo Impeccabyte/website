@@ -1,0 +1,21 @@
+uuid: 9b574755-c715-41d7-abaa-dd1757f92630
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.service_cards.field_anchor
+    - field.field.paragraph.service_cards.field_heading
+    - field.field.paragraph.service_cards.field_lead
+    - field.field.paragraph.service_cards.field_services
+    - paragraphs.paragraphs_type.service_cards
+id: paragraph.service_cards.default
+targetEntityType: paragraph
+bundle: service_cards
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_lead: true
+  field_services: true
+  search_api_excerpt: true

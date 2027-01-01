@@ -1,0 +1,50 @@
+uuid: d4e33b0b-0afc-48e7-a818-95a86c4bd641
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_visit.field_caption
+    - field.field.paragraph.item_visit.field_heading
+    - field.field.paragraph.item_visit.field_price
+    - field.field.paragraph.item_visit.field_text
+    - paragraphs.paragraphs_type.item_visit
+id: paragraph.item_visit.default
+targetEntityType: paragraph
+bundle: item_visit
+mode: default
+content:
+  field_caption:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_price:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_text:
+    type: string_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

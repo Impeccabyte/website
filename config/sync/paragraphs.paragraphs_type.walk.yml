@@ -1,0 +1,10 @@
+uuid: 1af25566-4bcc-4789-a6af-48893e278bbc
+langcode: en
+status: true
+dependencies: {  }
+id: walk
+label: 'Dog walk steps'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

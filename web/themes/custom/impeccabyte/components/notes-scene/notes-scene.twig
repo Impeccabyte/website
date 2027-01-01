@@ -1,0 +1,16 @@
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-notes-scene">
+  <div class="wrap s-notes-scene__inner">
+    <h2 class="big s-notes-scene__heading">{{ heading }}</h2>
+    <div class="s-notes-scene__group">
+      {% for item in items %}
+        <div>
+          <h3 class="h3 s-notes-scene__item-heading">{{ item.heading }}</h3>
+          {% if item.text %}
+            <p class="body s-notes-scene__item-text">{{ item.text }}</p>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+  {{ art(art, 'scene s-notes-scene__art') }}
+</section>

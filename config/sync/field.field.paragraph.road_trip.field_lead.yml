@@ -1,0 +1,19 @@
+uuid: c3a36e21-cffb-4074-a443-1ed1db902879
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lead
+    - paragraphs.paragraphs_type.road_trip
+id: paragraph.road_trip.field_lead
+field_name: field_lead
+entity_type: paragraph
+bundle: road_trip
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

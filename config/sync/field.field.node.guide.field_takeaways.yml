@@ -1,0 +1,19 @@
+uuid: 67a59cd3-7a57-46bb-8f2a-e5be08873ff8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_takeaways
+    - node.type.guide
+id: node.guide.field_takeaways
+field_name: field_takeaways
+entity_type: node
+bundle: guide
+label: 'The short version'
+description: 'Up to five short lines for the yellow box.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

@@ -1,0 +1,11 @@
+uuid: b0e09863-9bf9-4368-94bc-2d89b364e19e
+langcode: en
+status: false
+dependencies:
+  module:
+    - node
+id: node.search_index
+label: 'Search index'
+description: null
+targetEntityType: node
+cache: true

@@ -1,0 +1,10 @@
+uuid: bf64a112-4f71-40aa-a0ea-35e16b0d19f1
+langcode: en
+status: true
+dependencies: {  }
+id: person_hero
+label: 'Hero: pick a place'
+icon_uuid: null
+icon_default: null
+description: 'The drawing changes with the button you choose.'
+behavior_plugins: {  }

@@ -1,0 +1,10 @@
+uuid: cfa9f5d8-0ebf-4c0b-bf8d-99053a9f3243
+langcode: en
+status: true
+dependencies: {  }
+id: item_column
+label: 'Comparison column'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,2904 @@
+[
+  {
+    "path": "/home",
+    "title": "Home",
+    "summary": "Form your company, keep up with deadlines and get paid. You do the part you’re good at.",
+    "sections": [
+      {
+        "type": "home_hero",
+        "heading": "The hard parts of business, handled.",
+        "lead": "Form your company, keep up with deadlines and get paid. You do the part you’re good at.",
+        "items": [
+          {
+            "label": "Starting a business",
+            "field_label": "I want to form",
+            "lines": [
+              "An LLC",
+              "A corporation",
+              "A nonprofit",
+              "I’m not sure yet"
+            ],
+            "button": "Start my business",
+            "text": "$249 plus the [state] filing fee. Tax ID and first year of registered agent included. You’ll see the total before you pay."
+          },
+          {
+            "label": "Already open",
+            "field_label": "First, help me",
+            "lines": [
+              "Take payments",
+              "Keep up with deadlines",
+              "File something",
+              "Open an account"
+            ],
+            "button": "Get started",
+            "text": "Free to use. Keep the company, processor and bank you have."
+          }
+        ],
+        "notes": [
+          {
+            "heading": "Company formed",
+            "text": "Filed in Texas",
+            "confirmed": true
+          },
+          {
+            "heading": "Annual report",
+            "text": "We’ll remind you",
+            "confirmed": false
+          },
+          {
+            "heading": "Tax ID",
+            "text": "Saved with your papers",
+            "confirmed": true
+          },
+          {
+            "heading": "$2,234.60",
+            "text": "Example deposit",
+            "confirmed": true
+          }
+        ],
+        "link": {
+          "uri": "internal:#services",
+          "title": ""
+        }
+      },
+      {
+        "type": "checkerboard",
+        "anchor": "services",
+        "heading": "Four things off your list",
+        "items": [
+          {
+            "link": {
+              "uri": "internal:/start",
+              "title": ""
+            },
+            "art": "line-papers",
+            "heading": "Start",
+            "text": "Your LLC, corporation or nonprofit, filed for you."
+          },
+          {
+            "link": {
+              "uri": "internal:/manage",
+              "title": ""
+            },
+            "art": "line-calendar",
+            "heading": "Stay compliant",
+            "text": "Reports and reminders, in one place."
+          },
+          {
+            "link": {
+              "uri": "internal:/payments",
+              "title": ""
+            },
+            "art": "line-card-machine",
+            "heading": "Get paid",
+            "text": "Cards at the counter, online or on the road."
+          },
+          {
+            "link": {
+              "uri": "https://mercury.com/r/impeccabyte-ap",
+              "title": ""
+            },
+            "art": "line-bank",
+            "heading": "Bank",
+            "text": "Use yours, or open one with Mercury. New accounts can earn $250."
+          }
+        ],
+        "text_heading": "Take one, or take them all.",
+        "text": "There’s no package to buy. Bring the LLC you formed years ago, the processor you like and the bank you trust.",
+        "caption": "Mercury is a fintech company, not an FDIC-insured bank. Deposit $10,000 within 90 days of opening through our link and you can earn $250. Mercury’s terms apply, and we may earn a reward too."
+      },
+      {
+        "type": "trades",
+        "heading": "Nobody opens a bakery to read tax calendars",
+        "items": [
+          {
+            "background": "blush",
+            "label": "Bakery",
+            "heading": "You bake. We’ll handle the rest.",
+            "lines": [
+              "Form the company and get its tax ID",
+              "Find out which permits you need",
+              "Take cake deposits by payment link"
+            ],
+            "art": "trade-bakery"
+          },
+          {
+            "background": "mist",
+            "label": "Barber shop",
+            "heading": "Keep your chair full, not your inbox.",
+            "lines": [
+              "Register your shop’s name",
+              "Let clients tip on the card screen",
+              "Get reminders before reports are due"
+            ],
+            "art": "trade-barber"
+          },
+          {
+            "background": "green",
+            "label": "Food trailer",
+            "heading": "Park anywhere. Get paid there.",
+            "lines": [
+              "Take cards with no counter",
+              "See what each city asks for",
+              "Keep one list of permit dates"
+            ],
+            "art": "trade-food-trailer"
+          },
+          {
+            "background": "gold",
+            "label": "Auto repair",
+            "heading": "Your hands are busy. Ours aren’t.",
+            "lines": [
+              "Take cards in the bay",
+              "Show a cash price and a card price",
+              "Have your annual report filed"
+            ],
+            "art": "trade-auto-repair"
+          },
+          {
+            "background": "clay",
+            "label": "Flower shop",
+            "heading": "From the market to the wedding.",
+            "lines": [
+              "Sell at the shop and the market",
+              "Collect event deposits online",
+              "Use a business address, not your own"
+            ],
+            "art": "trade-florist"
+          }
+        ]
+      },
+      {
+        "type": "paper_pile",
+        "heading": "This is a lot of paper",
+        "items": [
+          {
+            "heading": "Articles of organization",
+            "text": "State filing",
+            "status": "Filed"
+          },
+          {
+            "heading": "Application for a tax ID",
+            "text": "IRS",
+            "status": "Filed"
+          },
+          {
+            "heading": "Sales tax return",
+            "text": "Due January 20",
+            "status": "Reminder set"
+          },
+          {
+            "heading": "Annual report",
+            "text": "State filing",
+            "status": "Filed"
+          },
+          {
+            "heading": "Card security questionnaire",
+            "text": "Due February 12",
+            "status": "Reminder set"
+          },
+          {
+            "heading": "Registered agent consent",
+            "text": "State filing",
+            "status": "On file"
+          }
+        ],
+        "button": "Hand it over",
+        "caption": "An example. What you’ll need depends on your state and what you do.",
+        "heading_done": "There. Handled.",
+        "button_done": "Make a mess again"
+      },
+      {
+        "type": "price_receipt",
+        "anchor": "pricing",
+        "heading": "Free to use.",
+        "lead": "No fee to join. Pay for a service when you need it, and see the full price first.",
+        "link": {
+          "uri": "internal:#services",
+          "title": "See our services"
+        },
+        "receipt_heading": "Impeccabyte",
+        "receipt_caption": "What things cost",
+        "items": [
+          {
+            "label": "Documents and reminders",
+            "value": "Free"
+          },
+          {
+            "label": "Form a company",
+            "value": "$249 + state fee"
+          },
+          {
+            "label": "Tax ID and first-year agent",
+            "value": "Included"
+          },
+          {
+            "label": "Registered agent, later years",
+            "value": "$199 a year"
+          },
+          {
+            "label": "Annual report",
+            "value": "$159 + state fee"
+          },
+          {
+            "label": "Cards in person, with Simple",
+            "value": "[rate:simple-in-person], [rate:simple-monthly] a month"
+          }
+        ],
+        "receipt_note": "State fees go to the state."
+      },
+      {
+        "type": "road_trip",
+        "heading": "We’ll come to you",
+        "lead": "Take payments with us in the Austin metro area or San Antonio, and on-site help is included.",
+        "label": "Choose a city",
+        "items": [
+          {
+            "heading": "San Antonio",
+            "price": "Included",
+            "confirmed": true,
+            "text": "San Antonio: included, with up to three visits every quarter."
+          },
+          {
+            "heading": "San Marcos",
+            "price": "Included",
+            "confirmed": true,
+            "text": "San Marcos: included, with up to three visits every quarter."
+          },
+          {
+            "heading": "Austin",
+            "price": "Included",
+            "confirmed": true,
+            "text": "Austin: included, with up to three visits every quarter."
+          },
+          {
+            "heading": "Temple",
+            "price": "[rate:visits-central-texas] a year",
+            "confirmed": false,
+            "text": "Temple: [rate:visits-central-texas] a year for each location, with two visits every quarter."
+          },
+          {
+            "heading": "Waco",
+            "price": "[rate:visits-central-texas] a year",
+            "confirmed": false,
+            "text": "Waco: [rate:visits-central-texas] a year for each location, with two visits every quarter."
+          }
+        ],
+        "note": "<p>Farther than that, it’s [rate:visits-farther] a year. Fees are for each location and optional. <a href=\"/payments/in-person\">See how visits work</a></p>"
+      },
+      {
+        "type": "faq",
+        "heading": "Good questions",
+        "questions": [
+          "i-already-have-an-llc-and-a-processor-do-i-have-to-switch",
+          "who-files-my-paperwork",
+          "will-i-be-approved-for-a-merchant-account",
+          "is-impeccabyte-a-bank-or-a-law-firm"
+        ]
+      },
+      {
+        "type": "closing_night",
+        "heading": "Close up. We’ll do the paperwork.",
+        "links": [
+          {
+            "uri": "internal:#begin",
+            "title": "Start a business"
+          },
+          {
+            "uri": "internal:#begin",
+            "title": "I’m already open"
+          }
+        ],
+        "art": "street-night"
+      }
+    ],
+    "search_group": "company"
+  },
+  {
+    "path": "/start",
+    "title": "Start a business",
+    "summary": "Pick a type, give us a few details and we’ll file with your state. Your tax ID and first year of registered agent are included.",
+    "sections": [
+      {
+        "type": "steps_hero",
+        "heading": "Make it official",
+        "lead": "Pick a type, give us a few details and we’ll file with your state. Your tax ID and first year of registered agent are included.",
+        "links": [
+          {
+            "uri": "internal:/services/llc",
+            "title": "Form an LLC"
+          },
+          {
+            "uri": "internal:#compare",
+            "title": "Compare types"
+          }
+        ],
+        "items": [
+          {
+            "label": "Pick a type",
+            "text": "An LLC, a corporation or a nonprofit. This is the frame everything hangs on."
+          },
+          {
+            "label": "File with the state",
+            "text": "We send the paperwork. Once the state accepts it, the company exists and the name goes up."
+          },
+          {
+            "label": "Get a tax ID",
+            "text": "Like a Social Security number for your business. It’s included when you form with us."
+          },
+          {
+            "label": "Sort out licenses",
+            "text": "Cities and counties have their own rules. We find the ones that apply to you."
+          },
+          {
+            "label": "Take your first payment",
+            "text": "Cards at the counter or online. Turn the sign around."
+          }
+        ]
+      },
+      {
+        "type": "compare_types",
+        "anchor": "compare",
+        "heading": "Which one fits you?",
+        "rows": [
+          "Good for",
+          "Who owns it",
+          "How it’s taxed",
+          "Yearly upkeep",
+          "Our price"
+        ],
+        "items": [
+          {
+            "art": "building-bakery",
+            "heading": "LLC",
+            "lines": [
+              "A small business with one or a few owners",
+              "Its members",
+              "Usually on the owners’ own returns",
+              "Light",
+              "$249 + state fee"
+            ],
+            "link": {
+              "uri": "internal:/services/llc",
+              "title": "Form an LLC"
+            }
+          },
+          {
+            "art": "building-office",
+            "heading": "Corporation",
+            "lines": [
+              "Raising money or giving out stock",
+              "Its shareholders",
+              "The company pays, then shareholders pay on dividends",
+              "Bylaws, meetings and minutes",
+              "$249 + state fee"
+            ],
+            "link": {
+              "uri": "internal:/services/corporation",
+              "title": "Form a corporation"
+            }
+          },
+          {
+            "art": "building-food-pantry",
+            "heading": "Nonprofit",
+            "lines": [
+              "A cause, not a profit",
+              "Nobody; a board runs it",
+              "Can apply to the IRS for exemption",
+              "A board, meetings and yearly IRS filings",
+              "$249 + state fee"
+            ],
+            "link": {
+              "uri": "internal:/services/nonprofit",
+              "title": "Form a nonprofit"
+            }
+          }
+        ],
+        "caption": "This is general information, not legal or tax advice. If money or partners are involved, talk to a professional first."
+      },
+      {
+        "type": "price_tiles",
+        "heading": "Set it up right",
+        "lead": "What most new companies need in the first month.",
+        "services": [
+          "tax-id",
+          "registered-agent",
+          "operating-agreement",
+          "s-corp-election"
+        ]
+      },
+      {
+        "type": "service_list_art",
+        "art": "shop-florist",
+        "heading": "Get ready to open",
+        "services": [
+          "business-name",
+          "license-research",
+          "business-address",
+          "trademark"
+        ]
+      },
+      {
+        "type": "faq",
+        "heading": "Good questions",
+        "questions": [
+          "how-long-does-a-filing-take",
+          "what-are-state-fees",
+          "can-i-get-a-refund"
+        ]
+      },
+      {
+        "type": "closing_night",
+        "heading": "Already have a company?",
+        "links": [
+          {
+            "uri": "internal:/#begin",
+            "title": "Add it for free"
+          },
+          {
+            "uri": "internal:/manage",
+            "title": "See what we file"
+          }
+        ],
+        "art": "street-night-plain"
+      }
+    ],
+    "search_group": "services"
+  },
+  {
+    "path": "/manage",
+    "title": "Run a business",
+    "summary": "Reports, changes and certificates, filed for you. Reminders are free, wherever you formed it.",
+    "sections": [
+      {
+        "type": "year_hero",
+        "year": "2027",
+        "start_month": 5,
+        "empty_text": "Nothing due in this example.",
+        "heading": "Keep your company in good shape",
+        "lead": "Reports, changes and certificates, filed for you. Reminders are free, wherever you formed it.",
+        "links": [
+          {
+            "uri": "internal:/#begin",
+            "title": "Add your company"
+          },
+          {
+            "uri": "mailto:howdy@impeccabyte.com",
+            "title": "Ask a person"
+          }
+        ],
+        "label": "Choose a month of 2027",
+        "caption": "A made-up example for Juniper Lane Bakery in Texas. Your dates depend on your state and what you do.",
+        "items": [
+          {
+            "month": 1,
+            "day": "20",
+            "heading": "Sales tax return",
+            "text": "Filed by you or your accountant. We remind you first."
+          },
+          {
+            "month": 5,
+            "day": "17",
+            "heading": "Texas franchise tax report",
+            "text": "Usually May 15. In 2027 that’s a Saturday, so it moves to Monday."
+          },
+          {
+            "month": 11,
+            "day": "3",
+            "heading": "Registered agent renewal",
+            "text": "We’ll tell you before it renews."
+          }
+        ]
+      },
+      {
+        "type": "numbered_band",
+        "heading": "Formed somewhere else? You’re welcome here.",
+        "items": [
+          {
+            "heading": "Tell us the name and state",
+            "text": "We look it up so you don’t have to dig out old papers."
+          },
+          {
+            "heading": "See what’s due",
+            "text": "Your dates go on one list, with reminders before each one."
+          },
+          {
+            "heading": "Order only what you need",
+            "text": "File it yourself or have us do it. There’s no plan to join."
+          }
+        ]
+      },
+      {
+        "type": "service_cards",
+        "heading": "Every year",
+        "lead": "What most states expect from you.",
+        "services": [
+          "annual-report",
+          "registered-agent",
+          "certificate-of-good-standing"
+        ]
+      },
+      {
+        "type": "service_rows",
+        "heading": "When something changes",
+        "lead": "Tell the state, and keep your records matching.",
+        "services": [
+          "amendment",
+          "another-state",
+          "switch-registered-agent",
+          "business-name"
+        ]
+      },
+      {
+        "type": "service_scenes",
+        "heading": "When it’s gone wrong, or it’s over",
+        "lead": "Open it again, or close it properly.",
+        "services": [
+          "reinstatement",
+          "close-a-company"
+        ]
+      },
+      {
+        "type": "faq",
+        "heading": "Good questions",
+        "questions": [
+          "how-long-does-a-filing-take",
+          "what-are-state-fees",
+          "can-i-get-a-refund-2"
+        ]
+      },
+      {
+        "type": "closing_night",
+        "heading": "Starting something new?",
+        "links": [
+          {
+            "uri": "internal:/start",
+            "title": "Start a business"
+          },
+          {
+            "uri": "mailto:howdy@impeccabyte.com",
+            "title": "Ask a person"
+          }
+        ],
+        "art": "street-night-plain"
+      }
+    ],
+    "search_group": "services"
+  },
+  {
+    "path": "/about",
+    "title": "About",
+    "summary": "A family shop needed help with the parts nobody opens a shop to do. So do most of them.",
+    "sections": [
+      {
+        "type": "scene_hero",
+        "background": "sky",
+        "heading": "It started with a puppy boutique",
+        "lead": "A family shop needed help with the parts nobody opens a shop to do. So do most of them.",
+        "art": "scene-boutique"
+      },
+      {
+        "type": "letter",
+        "heading": "A note from Ryan",
+        "lines": [
+          "In 2012, my moms opened Luxury On A Leash, a puppy boutique, and I became the family website guy.",
+          "I spent years helping with the online store and the payments. So much of running a small shop has nothing to do with the shop.",
+          "I was raised on a simple idea: do the next right thing. In 2025 I started Impeccabyte to do that for other small businesses. First it was payments. Now it’s the paperwork too.",
+          "You got into this to do something you love. Let us handle the tough stuff."
+        ],
+        "value": "Ryan Bealey",
+        "caption": "Founder"
+      },
+      {
+        "type": "habits",
+        "heading": "Do the next right thing",
+        "lead": "In practice, that means four habits.",
+        "items": [
+          {
+            "background": "gold",
+            "heading": "We write down every fee",
+            "text": "You see the full price before you pay or sign. Government fees get their own line."
+          },
+          {
+            "background": "sage",
+            "heading": "We say when it’s free",
+            "text": "The IRS gives out tax IDs for nothing. If you’d rather do it yourself, we’ll tell you how."
+          },
+          {
+            "background": "blush",
+            "heading": "We only suggest what fits",
+            "text": "Keep your bank, your processor or your accountant if they’re working for you."
+          },
+          {
+            "background": "mist",
+            "heading": "We don’t promise what isn’t ours to give",
+            "text": "States approve filings and processors approve accounts. We make sure what we send is complete."
+          }
+        ]
+      },
+      {
+        "type": "walk",
+        "heading": "How we walk you through it",
+        "items": [
+          {
+            "heading": "You tell us what you’re dealing with",
+            "text": "A form, a fee, a letter from the state. Plain words are fine."
+          },
+          {
+            "heading": "We write down what we’d do",
+            "text": "What you need, what you don’t, and what it costs."
+          },
+          {
+            "heading": "We do the work",
+            "text": "We file the papers or set up the equipment, and show you how it all works."
+          },
+          {
+            "heading": "We stay close",
+            "text": "Deadlines, statements, disputes, a second shop. You write to the same people."
+          }
+        ]
+      },
+      {
+        "type": "two_lists",
+        "items": [
+          {
+            "heading": "What we are",
+            "lines": [
+              "A small Central Texas company",
+              "The people who prepare and file your paperwork",
+              "Your contact for card payments and equipment",
+              "A referral partner of Mercury, if you need a bank account"
+            ]
+          },
+          {
+            "heading": "What we’re not",
+            "lines": [
+              "A bank or a payment processor. We never hold your money.",
+              "A law firm or a tax adviser",
+              "A government agency. You can file most of these forms yourself."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "write_to_us",
+        "heading": "Write to us. A person writes back.",
+        "link": {
+          "uri": "mailto:howdy@impeccabyte.com",
+          "title": "howdy@impeccabyte.com"
+        },
+        "note": "<p><strong>Mailing address</strong><br>17350 State Hwy 249, Ste 220 #37005<br>Houston, TX 77064</p>",
+        "art": "scene-mailbox"
+      }
+    ],
+    "search_group": "company"
+  },
+  {
+    "path": "/payments",
+    "title": "Payments",
+    "summary": "Take cards in person, online or on the road. Every fee is in writing before you sign.",
+    "sections": [
+      {
+        "type": "sale_hero",
+        "heading": "Get paid, and know what it costs",
+        "lead": "Take cards in person, online or on the road. Every fee is in writing before you sign.",
+        "links": [
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          },
+          {
+            "uri": "internal:/payments/rates",
+            "title": "See card rates"
+          }
+        ],
+        "items": [
+          {
+            "heading": "A customer taps",
+            "text": "Card, phone or watch. The sale is yours."
+          },
+          {
+            "heading": "The money heads to your bank",
+            "text": "The day’s sales travel together as one deposit."
+          },
+          {
+            "heading": "You see what came in",
+            "text": "Card sales $2,318.00, refunds −$18.50, fees −$64.90. You received $2,234.60. A made-up example."
+          }
+        ]
+      },
+      {
+        "type": "ways_to_sell",
+        "heading": "How do you sell?",
+        "items": [
+          {
+            "background": "butter",
+            "heading": "At a counter",
+            "text": "A terminal beside your register, or a full system that runs the whole shop.",
+            "link": {
+              "uri": "internal:/payments/in-person",
+              "title": "See counter and mobile options"
+            },
+            "art": "sell-counter"
+          },
+          {
+            "background": "sage",
+            "heading": "Out and about",
+            "text": "A pocket reader, a handheld, or just your phone.",
+            "link": {
+              "uri": "internal:/payments/in-person",
+              "title": "See readers and handhelds"
+            },
+            "art": "sell-market"
+          },
+          {
+            "background": "mist",
+            "heading": "Online or by phone",
+            "text": "Payment links, website checkout, invoices and subscriptions. No website needed.",
+            "price": "[rate:simple-online]",
+            "price_note": "a sale on Simple",
+            "link": {
+              "uri": "internal:/payments/online",
+              "title": "See online options"
+            },
+            "art": "sell-online"
+          }
+        ]
+      },
+      {
+        "type": "rate_rows",
+        "heading": "Three ways to pay for processing",
+        "link": {
+          "uri": "internal:/payments/rates",
+          "title": "Compare them"
+        },
+        "items": [
+          {
+            "heading": "Simple",
+            "text": "One price for US cards when you’re just starting out. Stripe processes the payments.",
+            "price_label": "Each sale in person",
+            "price": "[rate:simple-in-person]",
+            "monthly_label": "Each month",
+            "monthly": "[rate:simple-monthly]"
+          },
+          {
+            "heading": "Cash Price",
+            "text": "Customers who pay by card cover the cost of the card.",
+            "price_label": "Each sale in person",
+            "price": "Card price is [rate:cash-price] higher",
+            "monthly_label": "Each month",
+            "monthly": "[rate:cash-monthly]"
+          },
+          {
+            "heading": "Pro",
+            "text": "What the card networks charge, plus one small markup.",
+            "price_label": "Each sale in person",
+            "price": "Cost + [rate:pro-in-person]",
+            "monthly_label": "Each month",
+            "monthly": "[rate:pro-monthly]"
+          }
+        ],
+        "note": "<p>Prices for cards taken in person. Specialty industries are priced separately. <a href=\"/payments/simple\">See how Simple works</a></p>"
+      },
+      {
+        "type": "how_it_works",
+        "heading": "How it works",
+        "items": [
+          {
+            "art": "clipboard-pencil",
+            "heading": "1. Tell us how you sell",
+            "text": "A few questions about your shop, your sales and what you use now."
+          },
+          {
+            "art": "paper-sticky-note",
+            "heading": "2. Get it in writing",
+            "text": "One recommendation, with every fee listed."
+          },
+          {
+            "art": "terminal-in-box",
+            "heading": "3. We set it up",
+            "text": "Your device arrives programmed, or we connect your checkout."
+          },
+          {
+            "art": "card-tap",
+            "heading": "4. Take a test sale",
+            "text": "We do the first one with you, then stay your contact."
+          }
+        ]
+      },
+      {
+        "type": "visit_zones",
+        "heading": "Help that comes to you",
+        "lead": "We’re based in Central Texas. If you need someone at your counter, we’ll send one of our own people. Farther out it’s optional, so you only pay if you want visits.",
+        "art": "scene-visits",
+        "items": [
+          {
+            "heading": "Austin metro area and San Antonio",
+            "price": "Included",
+            "text": "For each location, with up to three visits every quarter.",
+            "caption": "The Austin metro area is Travis, Williamson, Hays, Bastrop and Caldwell counties."
+          },
+          {
+            "heading": "Rest of Central Texas",
+            "price": "[rate:visits-central-texas] a year",
+            "text": "For each location, with two visits every quarter.",
+            "caption": "Towns we can drive to and back in a day, such as Waco, Temple and Killeen."
+          },
+          {
+            "heading": "Everywhere else",
+            "price": "[rate:visits-farther] a year",
+            "text": "For each location, with one visit every quarter.",
+            "caption": "Covers travel and lodging for our team."
+          }
+        ]
+      },
+      {
+        "type": "doors",
+        "heading": "Everything else you’ll want to know",
+        "items": [
+          {
+            "background": "sage",
+            "link": {
+              "uri": "internal:/payments/equipment",
+              "title": ""
+            },
+            "art": "door-equipment",
+            "heading": "Equipment",
+            "text": "28 devices to buy or lease"
+          },
+          {
+            "background": "butter",
+            "link": {
+              "uri": "internal:/payments/deposits-and-disputes",
+              "title": ""
+            },
+            "art": "door-deposits",
+            "heading": "Deposits and disputes",
+            "text": "When money arrives, and what to do when it’s questioned"
+          },
+          {
+            "background": "mist",
+            "link": {
+              "uri": "internal:/payments/software",
+              "title": ""
+            },
+            "art": "door-software",
+            "heading": "Works with your software",
+            "text": "Delivery apps, online stores and accounting"
+          },
+          {
+            "background": "blush",
+            "link": {
+              "uri": "internal:/payments/industries",
+              "title": ""
+            },
+            "art": "door-industries",
+            "heading": "By industry",
+            "text": "A starting setup for ten kinds of business"
+          },
+          {
+            "hidden": true,
+            "background": "fog",
+            "link": {
+              "uri": "internal:/payments/specialty",
+              "title": ""
+            },
+            "art": "door-specialty",
+            "heading": "Specialty industries",
+            "text": "Hemp, vape, firearms and others that need extra review"
+          }
+        ]
+      },
+      {
+        "type": "statement",
+        "heading": "Have a recent statement? We’ll read it for free.",
+        "lead": "Or tell us how you sell, and get a quote with every fee listed.",
+        "links": [
+          {
+            "uri": "https://impeccabyte.com/pricing#statement",
+            "title": "Send a statement"
+          },
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          }
+        ],
+        "caption": "The statement shown is a made-up example."
+      }
+    ],
+    "search_group": "payments"
+  },
+  {
+    "path": "/payments/in-person",
+    "title": "In person",
+    "summary": "At the counter, at the table or at the market. Tap, chip, swipe and phone wallets all work.",
+    "sections": [
+      {
+        "type": "person_hero",
+        "back": {
+          "uri": "internal:/payments",
+          "title": "Payments"
+        },
+        "heading": "Take cards face to face",
+        "lead": "At the counter, at the table or at the market. Tap, chip, swipe and phone wallets all work.",
+        "links": [
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          },
+          {
+            "uri": "internal:/payments/equipment",
+            "title": "Browse equipment"
+          }
+        ],
+        "label": "Where do you take cards?",
+        "items": [
+          {
+            "label": "At the counter",
+            "heading": "Counter terminal",
+            "text": "Takes payments beside the register you have. A full system can run the whole shop."
+          },
+          {
+            "label": "At the table",
+            "heading": "Handheld",
+            "text": "Goes to the table, the curb or the door, on Wi-Fi or its own cellular plan."
+          },
+          {
+            "label": "At the curb",
+            "heading": "Phone and reader",
+            "text": "Turns your phone into a card reader. Good for markets, pop-ups and home services."
+          }
+        ]
+      },
+      {
+        "type": "compare",
+        "heading": "Pick the setup that fits",
+        "rows": [
+          "What it does",
+          "Good for",
+          "Connects by",
+          "Examples"
+        ],
+        "items": [
+          {
+            "heading": "Counter terminal",
+            "art": "counter-terminal",
+            "lines": [
+              "Takes payments beside the register you have",
+              "Small shops and offices",
+              "Wi-Fi or cable",
+              "Clover Compact, Dejavoo Z8"
+            ]
+          },
+          {
+            "heading": "Full system",
+            "art": "full-system",
+            "lines": [
+              "Payments, orders, stock and reports on one screen",
+              "Restaurants and retail",
+              "Wi-Fi or cable",
+              "Clover Mini, Station Duo"
+            ]
+          },
+          {
+            "heading": "Handheld",
+            "art": "handheld",
+            "lines": [
+              "Goes to the table, the curb or the door",
+              "Food trucks, delivery, table service",
+              "Wi-Fi, or its own cellular plan",
+              "Clover Flex, PAX A920 Pro"
+            ]
+          },
+          {
+            "heading": "Phone and reader",
+            "art": "phone-and-reader",
+            "lines": [
+              "Turns your phone into a card reader",
+              "Markets, pop-ups, home services",
+              "Your phone",
+              "Clover Go, SwipeSimple B350"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "popular_devices",
+        "heading": "Popular picks",
+        "link": {
+          "uri": "internal:/payments/equipment",
+          "title": "See all 28"
+        },
+        "devices": [
+          "Clover Mini",
+          "Clover Flex",
+          "Dejavoo Z8",
+          "Clover Go"
+        ],
+        "note": "<p>Buy it, or lease it month to month. We’ll put the price in your written quote, and every device arrives programmed for your account. Photos come from the manufacturers, and what’s on the screen may differ. Using Simple? It needs a reader that Stripe supports, so these devices are for merchant accounts. <a href=\"/payments/simple#readers\">See readers for Simple</a></p>"
+      },
+      {
+        "type": "notes_scene",
+        "heading": "On the road",
+        "items": [
+          {
+            "heading": "No extra hardware",
+            "text": "Tap to pay works on most iPhone and Android phones. You’ll need a reader for chip cards."
+          },
+          {
+            "heading": "No signal",
+            "text": "Clover devices can hold payments for a while and send them once you’re back online."
+          },
+          {
+            "heading": "No printer",
+            "text": "Send receipts by text or email instead."
+          }
+        ],
+        "art": "scene-road"
+      },
+      {
+        "type": "fork",
+        "heading": "Already have a terminal?",
+        "lead": "Don’t buy a new one until we’ve looked. We’ll check yours before you spend anything.",
+        "items": [
+          {
+            "background": "sage",
+            "heading": "We may be able to reprogram it",
+            "text": "Many Dejavoo, PAX and Valor terminals can move to a new account."
+          },
+          {
+            "background": "mist",
+            "heading": "We may be able to connect it",
+            "text": "If your register supports it, a terminal can plug in without replacing the rest."
+          },
+          {
+            "background": "blush",
+            "heading": "If not, we’ll say so",
+            "text": "You’ll get a recommendation and a price, in writing."
+          }
+        ]
+      },
+      {
+        "type": "visit_line",
+        "heading": "Help that comes to you",
+        "text": "We’re based in Central Texas. If you need someone at your counter, we’ll send one of our own people. Farther out it’s optional, so you only pay if you want visits.",
+        "items": [
+          {
+            "heading": "Austin metro area and San Antonio",
+            "price": "Included",
+            "text": "For each location, with up to three visits every quarter.",
+            "caption": "The Austin metro area is Travis, Williamson, Hays, Bastrop and Caldwell counties."
+          },
+          {
+            "heading": "Rest of Central Texas",
+            "price": "[rate:visits-central-texas] a year",
+            "text": "For each location, with two visits every quarter.",
+            "caption": "Towns we can drive to and back in a day, such as Waco, Temple and Killeen."
+          },
+          {
+            "heading": "Everywhere else",
+            "price": "[rate:visits-farther] a year",
+            "text": "For each location, with one visit every quarter.",
+            "caption": "Covers travel and lodging for our team."
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "heading": "Good questions",
+        "questions": [
+          "do-i-have-to-buy-a-device",
+          "can-one-account-cover-my-shop-and-the-market",
+          "does-tapping-cost-less-than-typing-in-a-card",
+          "can-i-show-a-cash-price-and-a-card-price"
+        ]
+      },
+      {
+        "type": "closing_scene",
+        "background": "ink",
+        "heading": "Tell us how you sell",
+        "lead": "We’ll suggest a setup and put every fee in writing. Have a recent statement? We’ll read it for free.",
+        "links": [
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          },
+          {
+            "uri": "https://impeccabyte.com/pricing#statement",
+            "title": "Send a statement"
+          }
+        ],
+        "art": "scene-tables"
+      }
+    ],
+    "search_group": "payments"
+  },
+  {
+    "path": "/payments/online",
+    "title": "Online",
+    "summary": "Send a link, add checkout to your site or bill on a schedule. You don’t need a website to start.",
+    "sections": [
+      {
+        "type": "online_hero",
+        "back": {
+          "uri": "internal:/payments",
+          "title": "Payments"
+        },
+        "heading": "Get paid without standing there",
+        "lead": "Send a link, add checkout to your site or bill on a schedule. You don’t need a website to start.",
+        "links": [
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          },
+          {
+            "uri": "internal:/payments/software",
+            "title": "See what it works with"
+          }
+        ],
+        "items": [
+          {
+            "heading": "You text a link",
+            "text": "Juniper Lane Bakery asks for a cake deposit."
+          },
+          {
+            "heading": "Your customer opens it",
+            "text": "They see the order, the $150.00 and a way to pay."
+          },
+          {
+            "heading": "It shows as paid",
+            "text": "They get a receipt. You see it in your account."
+          }
+        ],
+        "caption": "A made-up example. Pick a step to see that screen."
+      },
+      {
+        "type": "four_ways",
+        "heading": "Four ways to collect",
+        "items": [
+          {
+            "background": "butter",
+            "heading": "Payment link",
+            "text": "Text or email it. Your customer pays from their phone. Good for deposits and one-off orders.",
+            "art": "phone-payment-link"
+          },
+          {
+            "background": "mist",
+            "heading": "Website checkout",
+            "text": "A secure payment page with your logo, connected to your site or cart.",
+            "art": "website-checkout"
+          },
+          {
+            "background": "blush",
+            "heading": "Your browser",
+            "text": "Type in a card or bank account for orders that come by phone.",
+            "art": "person-at-computer"
+          },
+          {
+            "background": "ink",
+            "heading": "Automatic billing",
+            "text": "Charge the same customer every week, month or year.",
+            "art": "billing-calendar-page"
+          }
+        ]
+      },
+      {
+        "type": "billing_calendar",
+        "heading": "Bill once, get paid every month",
+        "lead": "Set the amount and the schedule. The system charges on the day and emails a receipt.",
+        "caption": "A made-up example. Each number matches the list.",
+        "items": [
+          {
+            "background": "gold",
+            "heading": "Memberships",
+            "text": "The same charge until your customer cancels. Good for gyms, studios and clubs. Here, $60 on the 5th.",
+            "day": 5,
+            "amount": "$60"
+          },
+          {
+            "background": "sage",
+            "heading": "Payment plans",
+            "text": "A big bill, split into parts with an end date. Good for dental work, repairs and tuition. Here, one part of $150 on the 12th.",
+            "day": 12,
+            "amount": "$150"
+          },
+          {
+            "background": "mist",
+            "heading": "Invoices that pay themselves",
+            "text": "Customers save a card or bank account, and later invoices are covered. Here, a $320 invoice on the 20th.",
+            "day": 20,
+            "amount": "$320"
+          },
+          {
+            "background": "coral",
+            "heading": "Cards that update on their own",
+            "text": "When a card expires or gets replaced, we look for the new details before the next charge. Here, a new card on the 27th.",
+            "day": 27,
+            "amount": "New card"
+          }
+        ]
+      },
+      {
+        "type": "keep_gateway",
+        "heading": "Keep what you have",
+        "lead": "Many gateways can stay in place when you switch to us, so you don’t have to rebuild your checkout. Tell us which one you use and we’ll check.",
+        "link": {
+          "uri": "internal:/payments/software",
+          "title": "See what it works with"
+        },
+        "items": [
+          {
+            "heading": "Card numbers stay off your site",
+            "text": "The gateway collects them on its own page and stores them as codes, not numbers."
+          },
+          {
+            "heading": "Risky orders get flagged",
+            "text": "You can look at them before you ship."
+          },
+          {
+            "heading": "You’ll see it work first",
+            "text": "We run a test sale with you before you go live."
+          }
+        ]
+      },
+      {
+        "type": "fee_table",
+        "heading": "What online costs",
+        "lead": "Cards that aren’t tapped or dipped cost a little more to process.",
+        "columns": [
+          "Program",
+          "Each payment",
+          "Each month"
+        ],
+        "items": [
+          {
+            "heading": "Simple",
+            "price": "[rate:simple-online]",
+            "monthly": "[rate:simple-monthly]"
+          },
+          {
+            "heading": "Cash Price",
+            "price": "Card price is [rate:cash-price] higher",
+            "monthly": "[rate:cash-monthly]"
+          },
+          {
+            "heading": "Pro",
+            "price": "Cost + [rate:pro-online]",
+            "monthly": "[rate:pro-monthly]"
+          },
+          {
+            "heading": "Bank payments (ACH)",
+            "price": "35¢",
+            "monthly": "$9.95"
+          }
+        ],
+        "note": "<p><a href=\"/payments/rates\">Compare the programs and see the fees that only come up now and then</a></p>",
+        "details": "<p>Simple is for businesses just starting out. Its price is for US cards, and the [rate:simple-monthly] covers support and account care. There’s no setup fee. <a href=\"/payments/simple\">See how Simple works</a></p>"
+      },
+      {
+        "type": "faq",
+        "heading": "Good questions",
+        "questions": [
+          "do-i-need-a-website",
+          "do-customers-have-to-agree-to-automatic-charges",
+          "is-a-payment-gateway-included",
+          "is-a-bank-payment-cheaper-than-a-card",
+          "can-i-start-with-links-and-add-checkout-later"
+        ]
+      },
+      {
+        "type": "closing_scene",
+        "background": "green",
+        "heading": "Send your first link",
+        "lead": "Tell us what you sell and we’ll put every fee in writing. Have a recent statement? We’ll read it for free.",
+        "links": [
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          },
+          {
+            "uri": "https://impeccabyte.com/pricing#statement",
+            "title": "Send a statement"
+          }
+        ],
+        "art": "scene-links"
+      }
+    ],
+    "search_group": "payments"
+  },
+  {
+    "path": "/payments/rates",
+    "title": "Card rates",
+    "summary": "With Cash Price, a $40.00 order costs $40.00 in cash or $41.60 by card. Both are shown before anyone pays.",
+    "sections": [
+      {
+        "type": "rate_calculator",
+        "back": {
+          "uri": "internal:/payments",
+          "title": "Payments"
+        },
+        "heading": "See what cards really cost",
+        "volume_label": "Card sales each month",
+        "ticket_label": "A typical sale",
+        "results_heading": "What you’d pay each month",
+        "items": [
+          {
+            "heading": "Simple",
+            "text": "One price for every US card."
+          },
+          {
+            "heading": "Pro",
+            "text": "Changes with the cards people use."
+          },
+          {
+            "heading": "Cash Price",
+            "text": "People who use a card pay [rate:cash-price] more, and that covers the rest. If everyone did, they’d pay about [extra] extra between them."
+          }
+        ],
+        "text": "An estimate for cards taken in person, with typical network costs of 1.80% + 10¢. Simple is priced for US cards on a card reader. Your real numbers come from your statement.",
+        "links": [
+          {
+            "uri": "https://impeccabyte.com/pricing#statement",
+            "title": "Send a statement"
+          },
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          }
+        ]
+      },
+      {
+        "type": "compare",
+        "heading": "Three ways to pay",
+        "rows": [
+          "How it works",
+          "In person",
+          "Online or typed in",
+          "Each month",
+          "Worth a look if"
+        ],
+        "items": [
+          {
+            "heading": "Simple",
+            "lines": [
+              "One price for US cards, processed by Stripe",
+              "[rate:simple-in-person]",
+              "[rate:simple-online] online",
+              "[rate:simple-monthly]",
+              "You’re just starting out, or your sales are small"
+            ]
+          },
+          {
+            "heading": "Cash Price",
+            "lines": [
+              "A cash price and a card price that’s [rate:cash-price] higher",
+              "Covered by the card price",
+              "Covered by the card price",
+              "[rate:cash-monthly]",
+              "Your customers are fine with two prices"
+            ]
+          },
+          {
+            "heading": "Pro",
+            "lines": [
+              "The networks’ cost, plus one markup",
+              "Cost + [rate:pro-in-person]",
+              "Cost + [rate:pro-online]",
+              "[rate:pro-monthly]",
+              "You want the networks’ real cost, with our markup shown"
+            ]
+          }
+        ],
+        "note": "<p>No setup, statement, batch or annual fees on Cash Price or Pro. Lower Pro markups start at $75,000 a month. <a href=\"/payments/simple\">See how Simple works</a></p>"
+      },
+      {
+        "type": "two_prices",
+        "heading": "One order, two prices",
+        "lead": "With Cash Price, a $40.00 order costs $40.00 in cash or $41.60 by card. Both are shown before anyone pays.",
+        "items": [
+          {
+            "heading": "Cash price",
+            "price": "$40.00",
+            "text": "You save $1.60",
+            "background": "white",
+            "button": "Pay with cash"
+          },
+          {
+            "heading": "Card price",
+            "price": "$41.60",
+            "text": "Covers the cost of the card",
+            "background": "clay",
+            "button": "Pay with a card"
+          }
+        ],
+        "points": [
+          {
+            "heading": "We supply the signs",
+            "text": "One for the door, one for the register, and receipts that show both prices."
+          },
+          {
+            "heading": "It covers debit cards too",
+            "text": "A credit card surcharge can’t. The card price applies to every card."
+          },
+          {
+            "heading": "You can switch back",
+            "text": "If your customers don’t like it, we’ll move you to another program."
+          }
+        ]
+      },
+      {
+        "type": "markup_parts",
+        "caption": "Not to scale. The split changes with each card.",
+        "heading": "Pro: see all three parts",
+        "items": [
+          {
+            "background": "ink",
+            "heading": "Interchange",
+            "text": "Goes to the bank that issued the card. Debit usually costs less than a rewards card."
+          },
+          {
+            "background": "sage",
+            "heading": "Network fees",
+            "text": "A small amount to Visa, Mastercard and the others. Every processor pays the same."
+          },
+          {
+            "background": "clay",
+            "heading": "Our markup",
+            "text": "One percentage and a few cents, agreed in writing before you sign."
+          }
+        ]
+      },
+      {
+        "type": "fee_receipt",
+        "receipt_heading": "Only when it happens",
+        "receipt_caption": "Fees you may never see",
+        "items": [
+          {
+            "label": "Customer disputes a charge",
+            "value": "$25"
+          },
+          {
+            "label": "Bank asks for a copy of a sale",
+            "value": "$15"
+          },
+          {
+            "label": "Approval by phone",
+            "value": "95¢"
+          },
+          {
+            "label": "Address check on Pro",
+            "value": "5¢"
+          },
+          {
+            "label": "3D Secure check online",
+            "value": "30¢"
+          },
+          {
+            "label": "Bank payment returned",
+            "value": "$5"
+          }
+        ],
+        "total_label": "Returned as unauthorized",
+        "total_value": "$25",
+        "receipt_note": "Clover devices have their own monthly fees.",
+        "heading": "No surprises at the bottom",
+        "note": "<p>These fees only come up now and then. They’re all here, and they’ll all be on your written quote. Simple has its own short list on the <a href=\"/payments/simple\">Simple page</a>.</p>"
+      },
+      {
+        "type": "faq",
+        "heading": "Good questions",
+        "questions": [
+          "will-two-prices-upset-my-customers",
+          "is-cash-price-allowed-everywhere",
+          "why-does-my-cost-change-each-month-on-pro",
+          "does-on-site-help-cost-extra",
+          "do-these-rates-cover-specialty-industries",
+          "is-a-payment-gateway-included-2",
+          "are-payments-services-refundable"
+        ]
+      },
+      {
+        "type": "statement_steps",
+        "heading": "Send us your statement",
+        "items": [
+          {
+            "heading": "Send it",
+            "text": "A PDF or a photo, from any processor."
+          },
+          {
+            "heading": "We read every line",
+            "text": "Including the small ones at the bottom."
+          },
+          {
+            "heading": "You get it in writing",
+            "text": "What you pay now, next to what you’d pay with us. If we can’t beat it, we’ll say so."
+          }
+        ],
+        "links": [
+          {
+            "uri": "https://impeccabyte.com/pricing#statement",
+            "title": "Send a statement"
+          },
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          }
+        ]
+      }
+    ],
+    "search_group": "payments"
+  },
+  {
+    "path": "/payments/simple",
+    "title": "Simple",
+    "summary": "For businesses just starting out. We set up your payments on Stripe and test them with you. It’s [rate:simple-monthly] a month, and that covers support and account care.",
+    "sections": [
+      {
+        "type": "simple_hero",
+        "back": {
+          "uri": "internal:/payments",
+          "title": "Payments"
+        },
+        "heading": "Start small with Simple",
+        "lead": "For businesses just starting out. We set up your payments on Stripe and test them with you. It’s [rate:simple-monthly] a month, and that covers support and account care.",
+        "links": [
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          },
+          {
+            "uri": "internal:#accounts",
+            "title": "See how accounts work"
+          }
+        ],
+        "art": "scene-new-shop"
+      },
+      {
+        "type": "settings_picker",
+        "heading": "How do you get paid?",
+        "lead": "There are a lot of settings behind a payment. We turn on the ones you need and leave the rest alone.",
+        "label": "How you get paid",
+        "items": [
+          {
+            "label": "I sell in person",
+            "lines": [
+              "Card reader",
+              "Receipts",
+              "Payouts"
+            ]
+          },
+          {
+            "label": "I sell things online",
+            "lines": [
+              "Checkout page",
+              "Receipts",
+              "Fraud checks",
+              "Payouts"
+            ]
+          },
+          {
+            "label": "I send invoices",
+            "lines": [
+              "Payment links",
+              "Invoices",
+              "Receipts",
+              "Payouts"
+            ]
+          },
+          {
+            "label": "I charge every month",
+            "lines": [
+              "Checkout page",
+              "Subscriptions",
+              "Receipts",
+              "Fraud checks",
+              "Payouts"
+            ]
+          },
+          {
+            "label": "I take deposits",
+            "lines": [
+              "Payment links",
+              "Receipts",
+              "Fraud checks",
+              "Payouts"
+            ]
+          }
+        ],
+        "settings": [
+          {
+            "heading": "Card reader",
+            "text": "Tap, chip or swipe in person"
+          },
+          {
+            "heading": "Checkout page",
+            "text": "Customers pay on your site"
+          },
+          {
+            "heading": "Payment links",
+            "text": "Send one by text or email"
+          },
+          {
+            "heading": "Invoices",
+            "text": "With your logo and terms"
+          },
+          {
+            "heading": "Subscriptions",
+            "text": "Charge on a schedule"
+          },
+          {
+            "heading": "Receipts",
+            "text": "In your name, sent every time"
+          },
+          {
+            "heading": "Fraud checks",
+            "text": "Flag orders that look wrong"
+          },
+          {
+            "heading": "Payouts",
+            "text": "To the bank account you choose"
+          }
+        ],
+        "caption": "An example. We plan the real one with you."
+      },
+      {
+        "type": "cost_breakdown",
+        "anchor": "cost",
+        "heading": "What it costs",
+        "items": [
+          {
+            "label": "Each sale in person",
+            "price": "[rate:simple-in-person]"
+          },
+          {
+            "label": "Each sale online",
+            "price": "[rate:simple-online]"
+          },
+          {
+            "label": "Each month",
+            "price": "[rate:simple-monthly]"
+          }
+        ],
+        "text": "No setup fee. The [rate:simple-monthly] covers ongoing support and looking after your account. Card prices are for US cards.",
+        "table_heading": "A $100.00 sale",
+        "columns": [
+          "In person",
+          "Online"
+        ],
+        "table": [
+          {
+            "heading": "Stripe’s fee",
+            "caption": "Its standard price",
+            "value": "$2.75",
+            "value_2": "$3.20"
+          },
+          {
+            "heading": "Our fee",
+            "caption": "0.50%",
+            "value": "$0.50",
+            "value_2": "$0.50"
+          },
+          {
+            "heading": "You keep",
+            "value": "$96.75",
+            "value_2": "$96.30"
+          }
+        ],
+        "lines": [
+          "An example with a US card, before the [rate:simple-monthly] a month. Stripe sets its own prices and can change them.",
+          "Some sales cost more: cards from other countries (1.5%), currency conversion (1%), card numbers typed in by hand (0.5%), and invoices and subscriptions (0.7%). Bank payments are 0.8% up to $5, plus 0.50%. Pay later is 6.50% + 30¢. We’ll list the ones you’d use before you start."
+        ]
+      },
+      {
+        "type": "readers",
+        "anchor": "readers",
+        "heading": "Ways to take a card in person",
+        "lead": "Simple works with readers that Stripe supports. We’ll help you choose one, and its price will be in your quote.",
+        "items": [
+          {
+            "background": "mist",
+            "art": "phone-reader",
+            "heading": "Your own phone",
+            "text": "Taps only, on many iPhone and Android phones. Nothing else to carry.",
+            "caption": "Tap to Pay"
+          },
+          {
+            "background": "sage",
+            "art": "pocket-reader",
+            "heading": "A pocket reader",
+            "text": "Pairs with an app on your phone or tablet. Takes taps, chips and swipes.",
+            "caption": "Stripe Reader M2"
+          },
+          {
+            "background": "butter",
+            "art": "screen-reader-handheld",
+            "heading": "A handheld with a screen",
+            "text": "Use it at the counter or carry it to the table. One model has its own cellular connection.",
+            "caption": "Stripe Reader S700 or S710, BBPOS WisePOS E"
+          },
+          {
+            "background": "coral",
+            "art": "counter-screen",
+            "heading": "A counter screen",
+            "text": "Stays plugged in beside your register, facing your customer.",
+            "caption": "Stripe Reader T600"
+          }
+        ],
+        "note": "<p>Stripe also supports some Verifone models. Already have a terminal? Most are tied to another processor, so tell us the model before you count on it. <a href=\"https://docs.stripe.com/terminal/payments/setup-reader\">See Stripe’s full list</a></p>"
+      },
+      {
+        "type": "account_flow",
+        "anchor": "accounts",
+        "heading": "Your account, connected to ours",
+        "lead": "Your business gets a Stripe account in its own name. Stripe calls it a connected account, because it’s linked to our platform so we can set it up and look after it.",
+        "flow": [
+          {
+            "art": "customer-phone",
+            "heading": "Your customer",
+            "text": "Pays your business"
+          },
+          {
+            "art": "account-screen",
+            "heading": "Your Stripe account",
+            "text": "Keeps the record of every sale"
+          },
+          {
+            "art": "bank-white",
+            "heading": "Your bank",
+            "text": "Gets your payouts"
+          }
+        ],
+        "items": [
+          {
+            "heading": "What Stripe does",
+            "lines": [
+              "Checks your business before it can take payments",
+              "Processes each payment",
+              "Sends payouts to your bank"
+            ]
+          },
+          {
+            "heading": "What we do",
+            "lines": [
+              "Set up your account and connect it",
+              "Keep your settings in order",
+              "Answer your questions first"
+            ]
+          },
+          {
+            "heading": "What you do",
+            "lines": [
+              "Give Stripe accurate details about your business",
+              "Agree to Stripe’s terms and to ours",
+              "Run your business"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "numbered_steps",
+        "heading": "How you get started",
+        "items": [
+          {
+            "heading": "Tell us how you sell",
+            "text": "Your website, your software and what you charge for."
+          },
+          {
+            "heading": "Stripe checks your business",
+            "text": "You enter your details with Stripe. It decides whether to approve the account."
+          },
+          {
+            "heading": "We set it up",
+            "text": "Your checkout, card reader, receipts and settings, connected to what you already use."
+          },
+          {
+            "heading": "We test it together",
+            "text": "We run a test payment and a refund, and show you where everything is."
+          }
+        ]
+      },
+      {
+        "type": "compare",
+        "heading": "Move up when you’re ready",
+        "rows": [
+          "Good for",
+          "Where you take payments",
+          "Each online sale",
+          "Each sale in person",
+          "Each month",
+          "Your account",
+          "Equipment",
+          "Cash and card prices",
+          "Specialty industries"
+        ],
+        "items": [
+          {
+            "heading": "Simple",
+            "lines": [
+              "Your first sales, pop-ups and new shops",
+              "In person, online or both",
+              "[rate:simple-online]",
+              "[rate:simple-in-person]",
+              "[rate:simple-monthly]",
+              "A Stripe account connected to our platform",
+              "Readers that Stripe supports",
+              "Not included",
+              "Many aren’t accepted"
+            ]
+          },
+          {
+            "heading": "Merchant account",
+            "lines": [
+              "Busy counters, restaurants and larger sales",
+              "In person, online or both",
+              "On Pro, the networks’ cost + [rate:pro-online], plus a gateway",
+              "On Pro, the networks’ cost + [rate:pro-in-person]",
+              "From [rate:cash-monthly]",
+              "A merchant account of your own",
+              "28 devices to choose from",
+              "Available with Cash Price",
+              "Reviewed one by one"
+            ]
+          }
+        ],
+        "note": "<p>You don’t have to start with Simple. Tell us how you sell and we’ll say which one we’d pick. <a href=\"/payments/rates\">See merchant account rates</a></p>"
+      },
+      {
+        "type": "faq",
+        "heading": "Good questions",
+        "questions": [
+          "what-is-simple",
+          "is-impeccabyte-part-of-stripe",
+          "i-already-use-stripe-can-you-still-help",
+          "what-happens-when-i-outgrow-it",
+          "what-does-it-cost",
+          "who-pays-for-refunds-and-disputes",
+          "will-stripe-approve-my-business",
+          "who-do-i-ask-for-help"
+        ]
+      },
+      {
+        "type": "closing_night",
+        "heading": "Ready for your first sale?",
+        "links": [
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          },
+          {
+            "uri": "mailto:howdy@impeccabyte.com",
+            "title": "Ask a person"
+          }
+        ],
+        "art": "street-night-plain"
+      },
+      {
+        "type": "small_print",
+        "note": "<p>Simple payments are processed by Stripe and are subject to the <a href=\"https://stripe.com/legal/connect-account\">Stripe Connected Account Agreement</a>. Stripe is a trademark of Stripe, LLC. Impeccabyte is not owned, sponsored or endorsed by Stripe.</p>"
+      }
+    ],
+    "search_group": "payments"
+  },
+  {
+    "path": "/payments/deposits-and-disputes",
+    "title": "Deposits and disputes",
+    "summary": "How sales turn into deposits, and what happens if a customer questions one.",
+    "sections": [
+      {
+        "type": "deposits_hero",
+        "back": {
+          "uri": "internal:/payments",
+          "title": "Payments"
+        },
+        "heading": "Where your money is, and when",
+        "lead": "How sales turn into deposits, and what happens if a customer questions one.",
+        "link": {
+          "uri": "https://impeccabyte.com/get-a-quote",
+          "title": "Get a quote"
+        },
+        "items": [
+          {
+            "art": "panel-card-approved",
+            "heading": "1. Card approved",
+            "text": "Your customer walks out happy"
+          },
+          {
+            "art": "panel-day-closed",
+            "heading": "2. Day closed",
+            "text": "Your sales go in as one batch"
+          },
+          {
+            "art": "panel-batch-sent",
+            "heading": "3. Batch sent",
+            "text": "Banks move the money"
+          },
+          {
+            "art": "panel-in-your-account",
+            "heading": "4. In your account",
+            "text": "Less refunds and fees"
+          }
+        ]
+      },
+      {
+        "type": "timing",
+        "heading": "What changes the timing",
+        "items": [
+          {
+            "heading": "When you close your day",
+            "lines": [
+              "Each processor has a cutoff. Close before it and your money moves sooner. We’ll tell you yours at setup.",
+              "Most terminals can close the day for you at a set time."
+            ]
+          },
+          {
+            "heading": "Weekends and holidays",
+            "lines": [
+              "Banks don’t move money then, so Friday and Saturday sales can take longer."
+            ]
+          },
+          {
+            "heading": "Your own bank",
+            "lines": [
+              "Some post deposits in the morning, others late in the day."
+            ]
+          },
+          {
+            "heading": "Refunds and disputes",
+            "lines": [
+              "They come out of your deposits, so a busy refund day means a smaller one."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "deposit_match",
+        "heading": "Match every deposit to your sales",
+        "lead": "Your reports show which sales made up each deposit, so your books and your bank agree.",
+        "receipt_heading": "In your report",
+        "receipt_caption": "A made-up example",
+        "items": [
+          {
+            "label": "41 card sales",
+            "value": "$2,318.00"
+          },
+          {
+            "label": "1 refund",
+            "value": "−$18.50"
+          },
+          {
+            "label": "Processing fees",
+            "value": "−$64.90"
+          }
+        ],
+        "total_label": "You received",
+        "total_value": "$2,234.60",
+        "receipt_note": "Every sale in the batch is listed.",
+        "bank_heading": "In your bank",
+        "bank_price": "$2,234.60",
+        "bank_text": "One card deposit. The same made-up example."
+      },
+      {
+        "type": "dispute_path",
+        "heading": "When a customer disputes a charge",
+        "lead": "Their bank takes the money back while it decides. Act early, because the deadline is firm.",
+        "items": [
+          {
+            "art": "envelope-alert",
+            "heading": "1. You get an alert",
+            "text": "By email and text, with the amount and the reason."
+          },
+          {
+            "art": "folder-evidence",
+            "heading": "2. You send your side",
+            "text": "Receipts, delivery proof, signed terms or messages."
+          },
+          {
+            "art": "bank",
+            "heading": "3. Their bank decides",
+            "text": "It looks at both sides. Whether the money comes back to you is up to that bank, and we can’t promise it."
+          }
+        ]
+      },
+      {
+        "type": "prevent",
+        "heading": "Stop them before they start",
+        "items": [
+          {
+            "heading": "Check the card",
+            "text": "We match the billing ZIP and the security code."
+          },
+          {
+            "heading": "Check the person",
+            "text": "For riskier online orders, customers confirm with their bank."
+          },
+          {
+            "heading": "Use a name people know",
+            "text": "Clear details on the bank statement stop “I don’t recognize this” disputes."
+          },
+          {
+            "heading": "Spot repeat disputers",
+            "text": "You’ll get a warning if a card that disputed you before is used again."
+          }
+        ],
+        "caption": "A made-up example: the same shop, named clearly and unclearly."
+      },
+      {
+        "type": "faq",
+        "heading": "Good questions",
+        "questions": [
+          "does-impeccabyte-hold-my-money",
+          "why-is-my-deposit-smaller-than-my-sales",
+          "what-does-a-dispute-cost",
+          "why-does-my-dispute-rate-matter"
+        ]
+      },
+      {
+        "type": "closing_plain",
+        "background": "clay",
+        "heading": "Dealing with a dispute right now?",
+        "lead": "Tell us what happened.",
+        "links": [
+          {
+            "uri": "mailto:howdy@impeccabyte.com",
+            "title": "Get help"
+          },
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          }
+        ]
+      }
+    ],
+    "search_group": "payments"
+  },
+  {
+    "path": "/payments/equipment",
+    "title": "Equipment",
+    "summary": "Buy it, or lease it month to month. Everything arrives programmed for your account.",
+    "sections": [
+      {
+        "type": "device_catalog",
+        "back": {
+          "uri": "internal:/payments",
+          "title": "Payments"
+        },
+        "heading": "Equipment",
+        "lead": "Buy it, or lease it month to month. Everything arrives programmed for your account.",
+        "suggestions_heading": "Not sure which one?",
+        "items": [
+          {
+            "heading": "Just need to take cards?",
+            "text": "See counter terminals",
+            "device_type": "Counter"
+          },
+          {
+            "heading": "Want to use your phone?",
+            "text": "See phone readers",
+            "device_type": "Phone readers"
+          },
+          {
+            "heading": "Want orders, stock and reports too?",
+            "text": "See full systems",
+            "device_type": "Full systems"
+          },
+          {
+            "heading": "Moving around?",
+            "text": "See handhelds",
+            "device_type": "Handheld"
+          }
+        ],
+        "note": "<p>We’ll put the price of anything you choose in your written quote, along with any monthly software fees from the maker. Photos come from the manufacturers, and what’s on the screen may differ. Using Simple? It needs a reader that Stripe supports, so these devices are for merchant accounts. <a href=\"/payments/simple#readers\">See readers for Simple</a></p>"
+      },
+      {
+        "type": "closing_art",
+        "heading": "Tell us how you sell and we’ll pick one for you",
+        "links": [
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          },
+          {
+            "uri": "https://impeccabyte.com/pricing#statement",
+            "title": "Send a statement"
+          }
+        ],
+        "art": "scene-counter-help"
+      }
+    ],
+    "search_group": "payments"
+  },
+  {
+    "path": "/payments/software",
+    "title": "Works with your software",
+    "summary": "We start with your current tools and look for a way to connect them.",
+    "sections": [
+      {
+        "type": "connect_hero",
+        "back": {
+          "uri": "internal:/payments",
+          "title": "Payments"
+        },
+        "heading": "Works with what you already use",
+        "lead": "We start with your current tools and look for a way to connect them.",
+        "link": {
+          "uri": "https://impeccabyte.com/get-a-quote",
+          "title": "Ask about your software"
+        },
+        "label": "Pick a kind of tool",
+        "items": [
+          {
+            "heading": "Delivery apps",
+            "text": "Orders land on your Clover system, with no extra tablet. Needs one of Clover’s restaurant plans.",
+            "status": "Connects",
+            "confirmed": true
+          },
+          {
+            "heading": "Online stores",
+            "text": "Some store builders only take their own payments, so check with us before you build.",
+            "status": "We’ll check",
+            "confirmed": false
+          },
+          {
+            "heading": "Invoices and accounting",
+            "text": "Less typing at the end of the month. Some tools sync, and some take a step by hand.",
+            "status": "Connects",
+            "confirmed": true
+          },
+          {
+            "heading": "Payment gateways",
+            "text": "Often, you can keep the one you have. Tell us which one you use and we’ll check.",
+            "status": "We’ll check",
+            "confirmed": false
+          }
+        ]
+      },
+      {
+        "type": "software_groups",
+        "heading": "What we can connect",
+        "items": [
+          {
+            "background": "butter",
+            "art": "software-delivery",
+            "heading": "Delivery apps",
+            "lead": "Orders land on your Clover system, with no extra tablet. Needs one of Clover’s restaurant plans.",
+            "items": [
+              {
+                "heading": "DoorDash",
+                "text": "Orders and menu stay in sync"
+              },
+              {
+                "heading": "Uber Eats",
+                "text": "Menu and hours run from Clover"
+              },
+              {
+                "heading": "Grubhub",
+                "text": "Orders go straight to your system"
+              }
+            ]
+          },
+          {
+            "background": "sky",
+            "art": "software-store",
+            "heading": "Online stores",
+            "lead": "Some store builders only take their own payments, so check with us before you build.",
+            "items": [
+              {
+                "heading": "Shopify",
+                "text": "Through a checkout partner"
+              },
+              {
+                "heading": "WooCommerce",
+                "text": "Several gateways, some with subscriptions"
+              },
+              {
+                "heading": "BigCommerce",
+                "text": "May charge a fee for outside processors"
+              },
+              {
+                "heading": "Magento and Adobe Commerce",
+                "text": "Through a payment extension"
+              },
+              {
+                "heading": "WordPress",
+                "text": "A link or form, no store needed"
+              }
+            ]
+          },
+          {
+            "background": "sage",
+            "art": "software-accounting",
+            "heading": "Invoices and accounting",
+            "lead": "Less typing at the end of the month.",
+            "items": [
+              {
+                "heading": "QuickBooks",
+                "text": "Several ways to bring in card payments"
+              },
+              {
+                "heading": "Xero",
+                "text": "Some of it syncs, some is by hand"
+              },
+              {
+                "heading": "Biller Genie",
+                "text": "Sends invoices and follows up"
+              },
+              {
+                "heading": "Chargezoom",
+                "text": "Pay links for open invoices"
+              },
+              {
+                "heading": "Authvia",
+                "text": "Asks for payment by text"
+              }
+            ]
+          },
+          {
+            "background": "ink",
+            "art": "software-gateway",
+            "heading": "Payment gateways",
+            "lead": "Often, you can keep the one you have.",
+            "items": [
+              {
+                "heading": "Authorize.Net",
+                "text": "Usually stays when you switch"
+              },
+              {
+                "heading": "NMI",
+                "text": "Add fraud tools or readers later"
+              },
+              {
+                "heading": "accept.blue",
+                "text": "Made for selling to other businesses"
+              },
+              {
+                "heading": "PayTrace",
+                "text": "Made for companies that send invoices"
+              },
+              {
+                "heading": "iPOSPays",
+                "text": "The online side of a Dejavoo terminal"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "checked_list",
+        "heading": "You’ll know before you sign",
+        "label": "What you told us. A made-up example.",
+        "checks": [
+          {
+            "heading": "Clover Mini",
+            "text": "Stays",
+            "confirmed": true
+          },
+          {
+            "heading": "DoorDash",
+            "text": "Connects to Clover",
+            "confirmed": true
+          },
+          {
+            "heading": "QuickBooks",
+            "text": "Connects through an app",
+            "confirmed": true
+          },
+          {
+            "heading": "Booking software",
+            "text": "We’re checking",
+            "confirmed": false
+          }
+        ],
+        "items": [
+          {
+            "heading": "We check first",
+            "text": "Tell us your register, store, delivery apps and accounting. We’ll say what connects and what doesn’t, in writing."
+          },
+          {
+            "heading": "You see the cost",
+            "text": "If an app or plugin has its own monthly fee, it’s on your quote."
+          },
+          {
+            "heading": "We test it with you",
+            "text": "We connect each one and run a sale before you go live."
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "heading": "Good questions",
+        "questions": [
+          "do-i-have-to-replace-what-i-use-now",
+          "what-if-my-software-isn-t-on-the-list",
+          "will-card-numbers-pass-through-my-register"
+        ]
+      },
+      {
+        "type": "closing_plain",
+        "background": "brown",
+        "heading": "Tell us what you use and we’ll check it",
+        "links": [
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          },
+          {
+            "uri": "https://impeccabyte.com/pricing#statement",
+            "title": "Send a statement"
+          }
+        ]
+      }
+    ],
+    "search_group": "payments"
+  },
+  {
+    "path": "/payments/industries",
+    "title": "By industry",
+    "summary": "A starting setup for ten kinds of business.",
+    "sections": [
+      {
+        "type": "industry_picker",
+        "lead_in": "a good place to start",
+        "back": {
+          "uri": "internal:/payments",
+          "title": "Payments"
+        },
+        "heading": "What kind of business do you run?",
+        "label": "Industry",
+        "link": {
+          "uri": "https://impeccabyte.com/get-a-quote",
+          "title": "Get a quote"
+        },
+        "items": [
+          {
+            "label": "Restaurants and bars",
+            "anchor": "restaurants",
+            "heading": "Clover Station Duo at the counter, Clover Flex at the table",
+            "background": "blush",
+            "text": "Delivery orders can land on the same screen."
+          },
+          {
+            "label": "Food trucks",
+            "anchor": "food-trucks",
+            "heading": "Clover Flex with its own cellular data",
+            "background": "mist",
+            "text": "It can keep taking cards for a while if you lose signal."
+          },
+          {
+            "label": "Retail",
+            "anchor": "retail",
+            "heading": "Clover Mini, with a barcode scanner if you need one",
+            "background": "sage",
+            "text": "Sales and stock stay together."
+          },
+          {
+            "label": "Salons and spas",
+            "anchor": "salons",
+            "heading": "Clover Compact at the desk",
+            "background": "butter",
+            "text": "Clients can add a tip on the screen."
+          },
+          {
+            "label": "Home services",
+            "anchor": "home-services",
+            "heading": "Clover Go with your phone",
+            "background": "sky",
+            "text": "Get paid before you leave the driveway."
+          },
+          {
+            "label": "Healthcare and dental",
+            "anchor": "healthcare",
+            "heading": "Dejavoo Z8 at the front desk",
+            "background": "mist",
+            "text": "Add a payment plan for bigger bills."
+          },
+          {
+            "label": "Auto repair",
+            "anchor": "auto-repair",
+            "heading": "Valor VP550, at the counter or in the bay",
+            "background": "gold",
+            "text": "It can show a cash price and a card price."
+          },
+          {
+            "label": "Professional services",
+            "anchor": "professional",
+            "heading": "Online invoices and payments in your browser",
+            "background": "blush",
+            "text": "No device needed."
+          },
+          {
+            "label": "Nonprofits",
+            "anchor": "nonprofits",
+            "heading": "A donation page, with Clover Go for events",
+            "background": "sage",
+            "text": "Supporters can give every month."
+          },
+          {
+            "label": "Pop-ups and markets",
+            "anchor": "pop-ups",
+            "heading": "SwipeSimple B350 with your phone",
+            "background": "butter",
+            "text": "Lease it for the season, then send it back."
+          }
+        ]
+      },
+      {
+        "type": "every_setup",
+        "heading": "Every setup includes",
+        "items": [
+          {
+            "art": "paper-fees",
+            "text": "A merchant account, with every fee in writing"
+          },
+          {
+            "art": "box-terminal",
+            "text": "Equipment programmed before it arrives"
+          },
+          {
+            "art": "terminal-test-sale",
+            "text": "A test sale with us before you open"
+          },
+          {
+            "art": "person-standing",
+            "text": "One contact who knows your account"
+          }
+        ]
+      },
+      {
+        "type": "pointer",
+        "hidden": true,
+        "heading": "Sell something that needs extra review?",
+        "lead": "Hemp, vape, firearms, subscriptions and others can apply. It takes more paperwork.",
+        "link": {
+          "uri": "internal:/payments/specialty",
+          "title": "Specialty industries: what to expect, and how we help you prepare"
+        },
+        "art": "folder-open"
+      },
+      {
+        "type": "closing_night",
+        "heading": "Don’t see yours? Tell us what you do.",
+        "links": [
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          },
+          {
+            "uri": "https://impeccabyte.com/pricing#statement",
+            "title": "Send a statement"
+          }
+        ],
+        "art": "street-night-plain"
+      }
+    ],
+    "search_group": "payments"
+  },
+  {
+    "path": "/payments/specialty",
+    "hidden": true,
+    "title": "Specialty industries",
+    "summary": "Some industries get a closer look before they can take cards. We help you get ready for it.",
+    "sections": [
+      {
+        "type": "specialty_hero",
+        "back": {
+          "uri": "internal:/payments",
+          "title": "Payments"
+        },
+        "heading": "For businesses others turn away",
+        "lead": "Some industries get a closer look before they can take cards. We help you get ready for it.",
+        "text": "Will you be approved? We can’t promise it. The processor and its banks decide.",
+        "link": {
+          "uri": "https://impeccabyte.com/get-a-quote",
+          "title": "Start pre-qualification"
+        },
+        "art": "scene-folder"
+      },
+      {
+        "type": "differences",
+        "heading": "What’s different",
+        "items": [
+          {
+            "heading": "It takes longer",
+            "text": "There’s more to read, so plan ahead."
+          },
+          {
+            "heading": "There may be a reserve",
+            "text": "The processor may hold back part of your sales for a time as a safety net."
+          },
+          {
+            "heading": "It can cost more",
+            "text": "Monitoring or card network fees may apply. You’ll see them in writing."
+          },
+          {
+            "heading": "Disputes matter more",
+            "text": "Keeping them low protects your account."
+          }
+        ]
+      },
+      {
+        "type": "index_list",
+        "heading": "Who this is for",
+        "items": [
+          {
+            "heading": "Adult content",
+            "text": "Websites"
+          },
+          {
+            "heading": "Collections",
+            "text": "Collection agencies"
+          },
+          {
+            "heading": "Credit repair",
+            "text": "Services"
+          },
+          {
+            "heading": "Dating",
+            "text": "Sites and apps"
+          },
+          {
+            "heading": "Firearms",
+            "text": "Firearms and accessories"
+          },
+          {
+            "heading": "Gaming",
+            "text": "Online"
+          },
+          {
+            "heading": "Hemp and CBD",
+            "text": "Online or in store"
+          },
+          {
+            "heading": "Kratom",
+            "text": "Online or in store"
+          },
+          {
+            "heading": "Lending",
+            "text": "Loan payments by card"
+          },
+          {
+            "heading": "Online pharmacy and telehealth",
+            "text": "Pharmacies and providers"
+          },
+          {
+            "heading": "Smoke and vape",
+            "text": "Tobacco, nicotine and e-cigarettes"
+          },
+          {
+            "heading": "Supplements and subscriptions",
+            "text": "Trial offers too"
+          }
+        ]
+      },
+      {
+        "type": "folders",
+        "heading": "How it goes",
+        "items": [
+          {
+            "background": "tan",
+            "label": "Business details",
+            "heading": "1. Tell us about the business",
+            "text": "What you sell, your websites, your volume and your licenses."
+          },
+          {
+            "background": "coral",
+            "label": "Website review",
+            "heading": "2. We review your website",
+            "text": "You’ll get a list of what to fix before anyone else sees it."
+          },
+          {
+            "background": "gold",
+            "label": "Your documents",
+            "heading": "3. You gather documents",
+            "text": "We’ll tell you which ones your industry needs."
+          },
+          {
+            "background": "ink",
+            "label": "Processor decides",
+            "heading": "4. The processor decides",
+            "text": "Its banks review the application and give the answer."
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "heading": "Good questions",
+        "questions": [
+          "will-i-be-approved",
+          "can-i-use-mercury-for-banking",
+          "is-this-legal-advice"
+        ]
+      },
+      {
+        "type": "closing_row",
+        "heading": "Want us to look at your website first?",
+        "links": [
+          {
+            "uri": "mailto:howdy@impeccabyte.com",
+            "title": "Ask for a review"
+          },
+          {
+            "uri": "https://impeccabyte.com/get-a-quote",
+            "title": "Get a quote"
+          }
+        ]
+      }
+    ],
+    "search_group": "payments"
+  },
+  {
+    "path": "/guides",
+    "title": "Guides",
+    "summary": "Plain answers about paperwork, payments and everything else nobody opens a shop to do.",
+    "search_group": "company",
+    "sections": [
+      {
+        "type": "guides_hero",
+        "heading": "Guides for running a shop",
+        "lead": "Plain answers about paperwork, payments and everything else nobody opens a shop to do.",
+        "art": "scene-newsstand",
+        "guides": [
+          "Opening a shop in Texas: the paperwork, in order",
+          "How to read your card statement",
+          "Get your tax ID yourself. It’s free.",
+          "A customer disputed a charge. Now what?",
+          "Cash and card prices: how to post them clearly"
+        ]
+      },
+      {
+        "type": "guide_topics",
+        "heading": "Pick a topic"
+      },
+      {
+        "type": "guide_latest",
+        "heading": "Latest"
+      },
+      {
+        "type": "guide_series",
+        "heading": "New here? Read these five",
+        "lead": "A short series for your first shop, from the first form to the first month of sales.",
+        "series": "Your first shop"
+      },
+      {
+        "type": "glossary",
+        "heading": "Words worth knowing",
+        "lead": "The ones that turn up on forms and statements."
+      },
+      {
+        "type": "guide_signup"
+      }
+    ]
+  },
+  {
+    "path": "/guides/search",
+    "title": "Find a guide",
+    "search_group": "hidden",
+    "sections": [
+      {
+        "type": "guide_search",
+        "heading": "Find a guide"
+      },
+      {
+        "type": "guide_signup"
+      }
+    ]
+  },
+  {
+    "path": "/search",
+    "title": "Search the site",
+    "search_group": "hidden",
+    "sections": [
+      {
+        "type": "site_search",
+        "heading": "Search the site"
+      }
+    ]
+  },
+  {
+    "path": "/privacy",
+    "title": "Privacy policy",
+    "summary": "How Impeccabyte handles your information.",
+    "search_group": "company",
+    "sections": [
+      {
+        "type": "legal_page",
+        "heading": "Privacy policy",
+        "links": [
+          {
+            "uri": "internal:/privacy",
+            "title": "Privacy policy"
+          },
+          {
+            "uri": "internal:/terms",
+            "title": "Terms of service"
+          },
+          {
+            "uri": "internal:/cookies",
+            "title": "Cookie policy"
+          }
+        ],
+        "policy": "privacy",
+        "note": "<p>We’re putting the finishing touches on this page. Until it’s here, write to <a href=\"mailto:howdy@impeccabyte.com\">howdy@impeccabyte.com</a> with any question about your information and a person will answer.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/terms",
+    "title": "Terms of service",
+    "summary": "The terms for using the Impeccabyte website.",
+    "search_group": "company",
+    "sections": [
+      {
+        "type": "legal_page",
+        "heading": "Terms of service",
+        "links": [
+          {
+            "uri": "internal:/privacy",
+            "title": "Privacy policy"
+          },
+          {
+            "uri": "internal:/terms",
+            "title": "Terms of service"
+          },
+          {
+            "uri": "internal:/cookies",
+            "title": "Cookie policy"
+          }
+        ],
+        "policy": "terms",
+        "note": "<p>We’re putting the finishing touches on this page. Until it’s here, write to <a href=\"mailto:howdy@impeccabyte.com\">howdy@impeccabyte.com</a> with any question and a person will answer.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/cookies",
+    "title": "Cookie policy",
+    "summary": "How the Impeccabyte website uses cookies.",
+    "search_group": "company",
+    "sections": [
+      {
+        "type": "legal_page",
+        "heading": "Cookie policy",
+        "links": [
+          {
+            "uri": "internal:/privacy",
+            "title": "Privacy policy"
+          },
+          {
+            "uri": "internal:/terms",
+            "title": "Terms of service"
+          },
+          {
+            "uri": "internal:/cookies",
+            "title": "Cookie policy"
+          }
+        ],
+        "policy": "cookies",
+        "note": "<p>We’re putting the finishing touches on this page. Until it’s here, write to <a href=\"mailto:howdy@impeccabyte.com\">howdy@impeccabyte.com</a> with any question and a person will answer.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/thank-you",
+    "title": "Thank you",
+    "search_group": "hidden",
+    "sections": [
+      {
+        "type": "message_hero",
+        "background": "sky",
+        "heading": "Got it, thank you",
+        "lead": "Your message reached us. A person will read it and write back.",
+        "links": [
+          {
+            "uri": "internal:/",
+            "title": "Back to the homepage"
+          }
+        ],
+        "art": "scene-thank-you"
+      },
+      {
+        "type": "guide_picks",
+        "heading": "While you wait",
+        "guides": [
+          "Opening a shop in Texas: the paperwork, in order",
+          "How to read your card statement",
+          "Get your tax ID yourself. It’s free."
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/page-not-found",
+    "title": "Page not found",
+    "search_group": "hidden",
+    "sections": [
+      {
+        "type": "message_hero",
+        "background": "sky",
+        "heading": "This lot’s empty",
+        "lead": "The page you wanted has moved, or it was never built. Search for it, or start from one of the places below.",
+        "search": true,
+        "art": "scene-empty-lot"
+      },
+      {
+        "type": "next_links",
+        "heading": "Good places to start",
+        "items": [
+          {
+            "background": "sun",
+            "link": {
+              "uri": "internal:/services/llc",
+              "title": "Form an LLC"
+            }
+          },
+          {
+            "background": "sage",
+            "link": {
+              "uri": "internal:/payments",
+              "title": "Take card payments"
+            }
+          },
+          {
+            "background": "coral",
+            "link": {
+              "uri": "internal:/manage",
+              "title": "Keep your company in good standing"
+            }
+          },
+          {
+            "background": "white",
+            "link": {
+              "uri": "internal:/guides",
+              "title": "Read the guides"
+            }
+          }
+        ],
+        "note": "<p>Did one of our own links bring you here? <a href=\"mailto:howdy@impeccabyte.com\">Tell us</a> and we’ll fix it. Error 404.</p>"
+      }
+    ]
+  },
+  {
+    "path": "/access-denied",
+    "title": "Access denied",
+    "search_group": "hidden",
+    "sections": [
+      {
+        "type": "message_hero",
+        "background": "coral",
+        "heading": "This gate’s locked",
+        "lead": "This page is for our team. If you’re looking for your filings or your payments, they’re in your dashboard.",
+        "links": [
+          {
+            "uri": "internal:/dashboard",
+            "title": "Go to your dashboard"
+          },
+          {
+            "uri": "internal:/user/login",
+            "title": "Staff log in"
+          }
+        ],
+        "label": "Error 403",
+        "art": "scene-locked-gate"
+      }
+    ]
+  }
+]

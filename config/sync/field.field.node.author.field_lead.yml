@@ -1,0 +1,19 @@
+uuid: 22a097fe-5838-4ef0-9df9-b0ca626273f4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_lead
+    - node.type.author
+id: node.author.field_lead
+field_name: field_lead
+entity_type: node
+bundle: author
+label: 'About them'
+description: 'Two or three sentences for the top of their page.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

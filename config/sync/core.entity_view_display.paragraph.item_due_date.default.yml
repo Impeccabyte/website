@@ -1,0 +1,21 @@
+uuid: aeb56dd6-302e-46ce-9e5e-08a8593d230e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_due_date.field_day
+    - field.field.paragraph.item_due_date.field_heading
+    - field.field.paragraph.item_due_date.field_month
+    - field.field.paragraph.item_due_date.field_text
+    - paragraphs.paragraphs_type.item_due_date
+id: paragraph.item_due_date.default
+targetEntityType: paragraph
+bundle: item_due_date
+mode: default
+content: {  }
+hidden:
+  field_day: true
+  field_heading: true
+  field_month: true
+  field_text: true
+  search_api_excerpt: true

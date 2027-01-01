@@ -1,0 +1,27 @@
+uuid: c3ea6b04-5049-43f3-85bb-f13961572e45
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.online_hero.field_anchor
+    - field.field.paragraph.online_hero.field_back
+    - field.field.paragraph.online_hero.field_caption
+    - field.field.paragraph.online_hero.field_heading
+    - field.field.paragraph.online_hero.field_items
+    - field.field.paragraph.online_hero.field_lead
+    - field.field.paragraph.online_hero.field_links
+    - paragraphs.paragraphs_type.online_hero
+id: paragraph.online_hero.default
+targetEntityType: paragraph
+bundle: online_hero
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_back: true
+  field_caption: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  field_links: true
+  search_api_excerpt: true

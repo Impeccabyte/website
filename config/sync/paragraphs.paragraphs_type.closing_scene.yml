@@ -1,0 +1,10 @@
+uuid: 89aa0fcd-7010-4d51-bb8f-32ca9fb251c5
+langcode: en
+status: true
+dependencies: {  }
+id: closing_scene
+label: 'Closing: wide drawing'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

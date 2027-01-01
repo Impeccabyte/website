@@ -1,0 +1,18 @@
+uuid: 9afef9c0-39a7-490f-89f5-f7aa6e2fdccd
+langcode: en
+status: true
+dependencies:
+  module:
+    - search_api_db
+id: site
+name: 'Site search'
+description: ''
+backend: search_api_db
+backend_config:
+  database: 'default:default'
+  min_chars: 2
+  matching: prefix
+  phrase: disabled
+  autocomplete:
+    suggest_suffix: false
+    suggest_words: false

@@ -1,0 +1,9 @@
+uuid: a4f718ef-528c-457e-b3fe-9d44a81698b4
+langcode: en
+status: true
+dependencies: {  }
+id: node__guide
+label: 'Content: Guide'
+tags:
+  description: '[node:field_summary]'
+  og_type: article

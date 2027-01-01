@@ -1,0 +1,43 @@
+uuid: d0011d70-7a28-424e-bd0a-8cb8744fa48a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.closing_row.field_anchor
+    - field.field.paragraph.closing_row.field_heading
+    - field.field.paragraph.closing_row.field_links
+    - paragraphs.paragraphs_type.closing_row
+  module:
+    - link
+id: paragraph.closing_row.default
+targetEntityType: paragraph
+bundle: closing_row
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_links:
+    type: link_default
+    weight: 1
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

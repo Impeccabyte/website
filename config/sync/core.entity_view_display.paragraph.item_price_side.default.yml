@@ -1,0 +1,23 @@
+uuid: 991a44d2-f4a5-4599-a379-336eb030ec5e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_price_side.field_background
+    - field.field.paragraph.item_price_side.field_button
+    - field.field.paragraph.item_price_side.field_heading
+    - field.field.paragraph.item_price_side.field_price
+    - field.field.paragraph.item_price_side.field_text
+    - paragraphs.paragraphs_type.item_price_side
+id: paragraph.item_price_side.default
+targetEntityType: paragraph
+bundle: item_price_side
+mode: default
+content: {  }
+hidden:
+  field_background: true
+  field_button: true
+  field_heading: true
+  field_price: true
+  field_text: true
+  search_api_excerpt: true

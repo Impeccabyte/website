@@ -1,0 +1,10 @@
+uuid: 03c7e8e3-8264-4099-85f9-06b7d006890c
+langcode: en
+status: true
+dependencies: {  }
+id: item_program
+label: 'Pricing program'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

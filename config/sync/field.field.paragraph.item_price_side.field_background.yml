@@ -1,0 +1,21 @@
+uuid: ca0ac823-368e-4047-b830-2e289b08ff2c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background
+    - paragraphs.paragraphs_type.item_price_side
+  module:
+    - options
+id: paragraph.item_price_side.field_background
+field_name: field_background
+entity_type: paragraph
+bundle: item_price_side
+label: 'Background color'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

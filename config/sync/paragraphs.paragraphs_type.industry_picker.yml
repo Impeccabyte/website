@@ -1,0 +1,10 @@
+uuid: 54304fea-f3ab-45fc-880f-8c71bdf5f8f9
+langcode: en
+status: true
+dependencies: {  }
+id: industry_picker
+label: 'Hero: industry picker'
+icon_uuid: null
+icon_default: null
+description: 'The drawing has one scene for each of the ten industries, in this order.'
+behavior_plugins: {  }

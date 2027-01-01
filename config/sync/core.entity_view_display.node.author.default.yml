@@ -1,0 +1,42 @@
+uuid: 0693eb32-be1c-4ae6-b77d-553bd1b0fdac
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.author.field_art
+    - field.field.node.author.field_background
+    - field.field.node.author.field_first_name
+    - field.field.node.author.field_habits
+    - field.field.node.author.field_habits_heading
+    - field.field.node.author.field_habits_note
+    - field.field.node.author.field_lead
+    - field.field.node.author.field_link
+    - field.field.node.author.field_photo
+    - field.field.node.author.field_role
+    - field.field.node.author.field_scene
+    - node.type.author
+  module:
+    - user
+id: node.author.default
+targetEntityType: node
+bundle: author
+mode: default
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_art: true
+  field_background: true
+  field_first_name: true
+  field_habits: true
+  field_habits_heading: true
+  field_habits_note: true
+  field_lead: true
+  field_link: true
+  field_photo: true
+  field_role: true
+  field_scene: true
+  search_api_excerpt: true

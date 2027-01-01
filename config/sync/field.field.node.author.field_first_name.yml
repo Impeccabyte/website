@@ -1,0 +1,19 @@
+uuid: 66e703e7-7fae-4468-b2c2-9a21b2f2cfdb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_first_name
+    - node.type.author
+id: node.author.field_first_name
+field_name: field_first_name
+entity_type: node
+bundle: author
+label: 'First name'
+description: 'For the heading "Guides by …".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

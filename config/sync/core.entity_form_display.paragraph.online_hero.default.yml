@@ -1,0 +1,90 @@
+uuid: fe08876b-9016-4029-92c2-af0f8c1d86a5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.online_hero.field_anchor
+    - field.field.paragraph.online_hero.field_back
+    - field.field.paragraph.online_hero.field_caption
+    - field.field.paragraph.online_hero.field_heading
+    - field.field.paragraph.online_hero.field_items
+    - field.field.paragraph.online_hero.field_lead
+    - field.field.paragraph.online_hero.field_links
+    - paragraphs.paragraphs_type.online_hero
+  module:
+    - link
+    - paragraphs
+id: paragraph.online_hero.default
+targetEntityType: paragraph
+bundle: online_hero
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_back:
+    type: link_default
+    weight: 0
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_caption:
+    type: string_textarea
+    weight: 5
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_items:
+    type: paragraphs
+    weight: 4
+    region: content
+    settings:
+      title: Item
+      title_plural: Items
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: button
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_lead:
+    type: string_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 2
+      placeholder: ''
+    third_party_settings: {  }
+  field_links:
+    type: link_default
+    weight: 3
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

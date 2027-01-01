@@ -1,0 +1,19 @@
+uuid: e50aca95-e654-4613-bac0-54134b039ac9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_text_heading
+    - paragraphs.paragraphs_type.checkerboard
+id: paragraph.checkerboard.field_text_heading
+field_name: field_text_heading
+entity_type: paragraph
+bundle: checkerboard
+label: 'Text: heading'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

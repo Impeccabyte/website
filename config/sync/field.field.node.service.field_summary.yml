@@ -1,0 +1,19 @@
+uuid: 2a5f2117-5cf9-46a4-96e3-a20424b9e650
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_summary
+    - node.type.service
+id: node.service.field_summary
+field_name: field_summary
+entity_type: node
+bundle: service
+label: 'Short description'
+description: 'Shown in the lists of services.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

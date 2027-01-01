@@ -1,0 +1,60 @@
+uuid: 583f8cb2-7efa-460c-8deb-b3ada7ae4be4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.write_to_us.field_anchor
+    - field.field.paragraph.write_to_us.field_art
+    - field.field.paragraph.write_to_us.field_heading
+    - field.field.paragraph.write_to_us.field_link
+    - field.field.paragraph.write_to_us.field_note
+    - paragraphs.paragraphs_type.write_to_us
+  module:
+    - link
+    - text
+id: paragraph.write_to_us.default
+targetEntityType: paragraph
+bundle: write_to_us
+mode: default
+content:
+  field_anchor:
+    type: string_textfield
+    weight: 100
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_art:
+    type: options_select
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_link:
+    type: link_default
+    weight: 1
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_note:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

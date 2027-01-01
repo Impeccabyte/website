@@ -1,0 +1,21 @@
+uuid: 3c3b1a0c-907c-4b57-8ca8-c12fc2c647b7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.dispute_path.field_anchor
+    - field.field.paragraph.dispute_path.field_heading
+    - field.field.paragraph.dispute_path.field_items
+    - field.field.paragraph.dispute_path.field_lead
+    - paragraphs.paragraphs_type.dispute_path
+id: paragraph.dispute_path.default
+targetEntityType: paragraph
+bundle: dispute_path
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_heading: true
+  field_items: true
+  field_lead: true
+  search_api_excerpt: true

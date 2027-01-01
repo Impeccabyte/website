@@ -1,0 +1,10 @@
+uuid: e933c078-e25b-460f-8a93-ccc48b40f712
+langcode: en
+status: true
+dependencies: {  }
+id: item_cost
+label: Cost
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

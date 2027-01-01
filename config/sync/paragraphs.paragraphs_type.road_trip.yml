@@ -1,0 +1,10 @@
+uuid: d9de35f3-748d-475c-9487-732b63d33dc1
+langcode: en
+status: true
+dependencies: {  }
+id: road_trip
+label: 'Road trip'
+icon_uuid: null
+icon_default: null
+description: 'The drawing has five towns, in this order.'
+behavior_plugins: {  }

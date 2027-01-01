@@ -1,0 +1,21 @@
+uuid: 3515e7c5-66d1-4964-8ee2-40c91d4df4b3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_art
+    - taxonomy.vocabulary.guide_topic
+  module:
+    - options
+id: taxonomy_term.guide_topic.field_art
+field_name: field_art
+entity_type: taxonomy_term
+bundle: guide_topic
+label: 'Small drawing on the folder'
+description: 'From "Guide topics".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,27 @@
+uuid: b6089cef-bcf3-490d-98bf-a4f6f8fcdec3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.industry_picker.field_anchor
+    - field.field.paragraph.industry_picker.field_back
+    - field.field.paragraph.industry_picker.field_heading
+    - field.field.paragraph.industry_picker.field_items
+    - field.field.paragraph.industry_picker.field_label
+    - field.field.paragraph.industry_picker.field_lead_in
+    - field.field.paragraph.industry_picker.field_link
+    - paragraphs.paragraphs_type.industry_picker
+id: paragraph.industry_picker.default
+targetEntityType: paragraph
+bundle: industry_picker
+mode: default
+content: {  }
+hidden:
+  field_anchor: true
+  field_back: true
+  field_heading: true
+  field_items: true
+  field_label: true
+  field_lead_in: true
+  field_link: true
+  search_api_excerpt: true

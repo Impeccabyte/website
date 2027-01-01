@@ -1,0 +1,10 @@
+uuid: 4fc789f6-f79c-4e42-bef2-462641d3a6e4
+langcode: en
+status: true
+dependencies: {  }
+id: item_amount
+label: 'Line with an amount'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

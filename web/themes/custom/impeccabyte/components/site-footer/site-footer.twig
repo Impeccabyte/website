@@ -1,0 +1,33 @@
+<footer class="s-site-footer">
+  <div class="wrap s-site-footer__inner">
+    <div class="ftop">
+      <div class="s-site-footer__about">
+        {{ art('logo', 'ib-logo') }}
+        {{ about }}
+      </div>
+      <div class="fcols">
+        {% for column in columns %}
+          <nav aria-label="{{ column.title }}">
+            <p class="label s-site-footer__heading">{{ column.title }}</p>
+            <ul class="list">
+              {% for link in column.links %}
+                <li><a href="{{ link.url }}" class="body-sm fa">{{ link.title }}</a></li>
+              {% endfor %}
+            </ul>
+          </nav>
+        {% endfor %}
+      </div>
+    </div>
+    {% if disclosures %}
+      <div class="caption s-site-footer__disclosures">{{ disclosures }}</div>
+    {% endif %}
+    <div class="s-site-footer__end">
+      <span class="body-sm">© {{ year }} {{ company }}</span>
+      <div class="s-site-footer__legal">
+        {% for link in legal %}
+          <a href="{{ link.url }}" class="body-sm fa">{{ link.title }}</a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</footer>

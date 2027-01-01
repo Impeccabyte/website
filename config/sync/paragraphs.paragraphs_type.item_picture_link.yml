@@ -1,0 +1,10 @@
+uuid: d07284fd-7648-45df-854a-f1a97b2798e5
+langcode: en
+status: true
+dependencies: {  }
+id: item_picture_link
+label: 'Link with a drawing'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

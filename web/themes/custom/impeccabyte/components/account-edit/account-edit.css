@@ -1,0 +1,56 @@
+@layer detail {
+  .s-account-edit {
+    .s-account-edit__top {
+      padding-block: clamp(36px, 5vw, 76px);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .s-account-edit__heading {
+      font-size: clamp(44px, 6vw, 92px);
+    }
+    .s-account-edit__body {
+      padding-block: 24px clamp(72px, 8vw, 128px);
+    }
+    section {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+      gap: clamp(20px, 5vw, 88px);
+      padding-block: clamp(36px, 4vw, 60px);
+      border-top: 1px solid var(--border-default);
+    }
+    .messages {
+      max-width: none;
+      margin: 0;
+      padding: 0 0 24px;
+    }
+    section:first-of-type {
+      border-top: 0;
+    }
+    .messages ~ section:first-of-type {
+      border-top: 1px solid var(--border-default);
+    }
+    .fields > .ib-btn {
+      align-self: start;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 2.4vw, 36px);
+      letter-spacing: -.03em;
+      line-height: 1.1;
+      color: var(--ink-900);
+    }
+    section > div:first-child > p {
+      margin: 0;
+      max-width: 34ch;
+      color: var(--ink-700);
+    }
+    @media (max-width: 800px) {
+      section {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  }
+}

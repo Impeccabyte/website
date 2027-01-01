@@ -1,0 +1,10 @@
+uuid: 0821b5bf-0980-4b22-b6c7-4f503efdd01b
+langcode: en
+status: true
+dependencies: {  }
+id: how_it_works
+label: 'Steps on a shelf'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,19 @@
+uuid: 9bd1a7ba-3027-48f9-90c9-19ce933ef9bf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lines
+    - paragraphs.paragraphs_type.item_list
+id: paragraph.item_list.field_lines
+field_name: field_lines
+entity_type: paragraph
+bundle: item_list
+label: Lines
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

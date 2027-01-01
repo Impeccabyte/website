@@ -1,0 +1,10 @@
+uuid: 27b4ce5c-19ea-4f5e-b7fa-38f191922c69
+langcode: en
+status: true
+dependencies: {  }
+id: item_due_date
+label: 'Due date'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,22 @@
+uuid: 1bd5d773-8b16-4edf-b978-2f41bb33e33a
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.question_topic
+  module:
+    - text
+id: taxonomy_term.question_topic.default
+targetEntityType: taxonomy_term
+bundle: question_topic
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true

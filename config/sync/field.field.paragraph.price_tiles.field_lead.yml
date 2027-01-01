@@ -1,0 +1,19 @@
+uuid: 0d6324ce-ce94-4325-baa5-3b665ecd10a2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lead
+    - paragraphs.paragraphs_type.price_tiles
+id: paragraph.price_tiles.field_lead
+field_name: field_lead
+entity_type: paragraph
+bundle: price_tiles
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

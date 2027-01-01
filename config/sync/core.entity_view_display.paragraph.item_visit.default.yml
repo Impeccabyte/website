@@ -1,0 +1,21 @@
+uuid: f2d29d5a-e86f-4b34-8dc2-7d443127c1c6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_visit.field_caption
+    - field.field.paragraph.item_visit.field_heading
+    - field.field.paragraph.item_visit.field_price
+    - field.field.paragraph.item_visit.field_text
+    - paragraphs.paragraphs_type.item_visit
+id: paragraph.item_visit.default
+targetEntityType: paragraph
+bundle: item_visit
+mode: default
+content: {  }
+hidden:
+  field_caption: true
+  field_heading: true
+  field_price: true
+  field_text: true
+  search_api_excerpt: true

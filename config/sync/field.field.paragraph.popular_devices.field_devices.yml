@@ -1,0 +1,27 @@
+uuid: 4e2f6a96-5a74-4b6b-b065-6cea810a2fb2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_devices
+    - node.type.device
+    - paragraphs.paragraphs_type.popular_devices
+id: paragraph.popular_devices.field_devices
+field_name: field_devices
+entity_type: paragraph
+bundle: popular_devices
+label: Devices
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      device: device
+    sort:
+      field: title
+      direction: ASC
+field_type: entity_reference
