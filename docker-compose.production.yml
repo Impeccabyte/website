@@ -25,6 +25,11 @@ services:
       DRUSH_OPTIONS_URI: ${SITE_URL:-http://localhost}
     volumes:
       - files:/opt/drupal/web/sites/default/files
+    networks:
+      default:
+      # Where the proxy finds the site, as impeccabyte-site.
+      edge:
+        aliases: [impeccabyte-site]
     mem_limit: 640m
     restart: unless-stopped
 
@@ -49,3 +54,8 @@ services:
 volumes:
   files:
   db_data:
+
+networks:
+  # Shared with the proxy. Make it once with: docker network create edge
+  edge:
+    external: true
