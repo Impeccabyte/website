@@ -21,6 +21,12 @@
   device-kitchen: "Kitchen screens, for the shelf"
   phone-and-reader: "Phone and reader"
   device-reader: "Phone reader, for the shelf"
+"Fees":
+  fee-bank: "Bank with a lightning bolt"
+  fee-calendar: "Calendar with a check"
+  fee-terminal: "Card in a terminal"
+  fee-dispute: "Envelope with an alert"
+  fee-extra: "Receipt with a plus"
 "Guide covers":
   cover-statement: "Card statement under a glass"
   cover-card-fee: "Card tapping a reader"

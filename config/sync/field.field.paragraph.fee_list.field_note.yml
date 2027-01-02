@@ -1,0 +1,24 @@
+uuid: d326aa89-86fe-49ef-ace1-80d691d10928
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_note
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.fee_list
+  module:
+    - text
+id: paragraph.fee_list.field_note
+field_name: field_note
+entity_type: paragraph
+bundle: fee_list
+label: Introduction
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

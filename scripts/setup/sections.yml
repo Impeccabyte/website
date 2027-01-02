@@ -65,6 +65,23 @@ items:
       month: { type: integer, label: 'Month', required: true }
       day: { type: integer, label: 'Day', required: true }
       text: { type: string_long, label: 'Text' }
+  fee_group:
+    label: 'Group of fees'
+    fields:
+      background: { type: background, label: 'Color behind the drawing', required: true }
+      art: { type: art, label: 'Drawing', required: true }
+      heading: { type: string, label: 'Heading', required: true }
+      text: { type: string_long, label: 'Text' }
+      tiles: { type: boolean, label: 'Show the fees as tiles', help: 'Best for three or four short prices.' }
+      table: { type: items, label: 'Fees', item: fee_line, required: true }
+      caption: { type: string_long, label: 'Small text below' }
+  fee_line:
+    label: 'Fee'
+    fields:
+      heading: { type: string, label: 'What it is for', required: true }
+      caption: { type: string_long, label: 'Small text' }
+      value: { type: string, label: 'Fee', help: 'Write [rate:key] to use a price from Rates and fees.', required: true }
+      value_2: { type: string, label: 'Small text below the fee' }
   fee_row:
     label: 'Price row'
     fields:
@@ -91,6 +108,7 @@ items:
       text: { type: string_long, label: 'Text' }
       lines: { type: lines, label: 'Lines', required: true }
       button: { type: string, label: 'Button text', required: true }
+      link: { type: linkurl, label: 'Where the button goes', help: 'Leave it empty to use the link of the section.' }
   industry:
     label: 'Industry'
     fields:
@@ -397,6 +415,7 @@ sections:
       columns: { type: strings, label: 'Column names', required: true }
       table: { type: items, label: 'Table: rows', item: split_row, required: true }
       lines: { type: lines, label: 'Lines', required: true }
+      link: { type: link, label: 'Link after the last line' }
   deposit_match:
     label: 'Report next to bank'
     fields:
@@ -470,6 +489,15 @@ sections:
       total_value: { type: string, label: 'Receipt: total, amount' }
       receipt_note: { type: string_long, label: 'Receipt: note' }
       note: { type: html, label: 'Note' }
+  fee_list:
+    label: 'Every fee, with a calculator'
+    help: 'The calculator uses the Simple prices under Structure › Taxonomy › Rates and fees.'
+    fields:
+      heading: { type: string, label: 'Heading', required: true }
+      note: { type: html, label: 'Introduction' }
+      items: { type: items, label: 'Groups of fees', item: fee_group, required: true }
+      results_heading: { type: string, label: 'Calculator: heading', required: true }
+      caption: { type: string_long, label: 'Calculator: small text' }
   fee_table:
     label: 'Price table'
     fields:

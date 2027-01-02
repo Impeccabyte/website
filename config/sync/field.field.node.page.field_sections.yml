@@ -26,6 +26,7 @@ dependencies:
     - paragraphs.paragraphs_type.doors
     - paragraphs.paragraphs_type.every_setup
     - paragraphs.paragraphs_type.faq
+    - paragraphs.paragraphs_type.fee_list
     - paragraphs.paragraphs_type.fee_receipt
     - paragraphs.paragraphs_type.fee_table
     - paragraphs.paragraphs_type.folders
@@ -129,6 +130,7 @@ settings:
       walk: walk
       doors: doors
       guide_signup: guide_signup
+      fee_list: fee_list
       readers: readers
       four_ways: four_ways
       every_setup: every_setup
@@ -200,7 +202,7 @@ settings:
     negate: 0
     target_bundles_drag_drop:
       account_flow:
-        weight: 45
+        weight: 46
         enabled: true
       billing_calendar:
         weight: 2
@@ -233,193 +235,196 @@ settings:
         weight: 13
         enabled: true
       connect_hero:
-        weight: 42
+        weight: 43
         enabled: true
       cost_breakdown:
         weight: 15
         enabled: true
       deposit_match:
-        weight: 65
+        weight: 66
         enabled: true
       deposits_hero:
-        weight: 37
+        weight: 38
         enabled: true
       device_catalog:
-        weight: 36
+        weight: 37
         enabled: true
       differences:
-        weight: 23
+        weight: 24
         enabled: true
       dispute_path:
-        weight: 77
+        weight: 78
         enabled: true
       doors:
         weight: 18
         enabled: true
       every_setup:
-        weight: 22
+        weight: 23
         enabled: true
       faq:
-        weight: 63
-        enabled: true
-      fee_receipt:
         weight: 64
         enabled: true
+      fee_list:
+        weight: 20
+        enabled: true
+      fee_receipt:
+        weight: 65
+        enabled: true
       fee_table:
-        weight: 60
+        weight: 61
         enabled: true
       folders:
-        weight: 78
+        weight: 79
         enabled: true
       fork:
-        weight: 58
+        weight: 59
         enabled: true
       four_ways:
-        weight: 21
+        weight: 22
         enabled: true
       glossary:
-        weight: 86
+        weight: 87
         enabled: true
       guide_latest:
-        weight: 28
+        weight: 29
         enabled: true
       guide_picks:
-        weight: 25
+        weight: 26
         enabled: true
       guide_search:
-        weight: 30
+        weight: 31
         enabled: true
       guide_series:
-        weight: 26
+        weight: 27
         enabled: true
       guide_signup:
         weight: 19
         enabled: true
       guide_topics:
-        weight: 27
+        weight: 28
         enabled: true
       guides_hero:
-        weight: 29
+        weight: 30
         enabled: true
       habits:
         weight: 12
         enabled: true
       home_hero:
-        weight: 44
+        weight: 45
         enabled: true
       how_it_works:
-        weight: 79
+        weight: 80
         enabled: true
       index_list:
-        weight: 53
-        enabled: true
-      industry_picker:
-        weight: 39
-        enabled: true
-      keep_gateway:
-        weight: 47
-        enabled: true
-      legal_page:
-        weight: 51
-        enabled: true
-      letter:
-        weight: 52
-        enabled: true
-      markup_parts:
-        weight: 82
-        enabled: true
-      meeting_scheduler:
         weight: 54
         enabled: true
+      industry_picker:
+        weight: 40
+        enabled: true
+      keep_gateway:
+        weight: 48
+        enabled: true
+      legal_page:
+        weight: 52
+        enabled: true
+      letter:
+        weight: 53
+        enabled: true
+      markup_parts:
+        weight: 83
+        enabled: true
+      meeting_scheduler:
+        weight: 55
+        enabled: true
       message_hero:
-        weight: 74
+        weight: 75
         enabled: true
       next_links:
         weight: 1
         enabled: true
       notes_scene:
-        weight: 81
+        weight: 82
         enabled: true
       numbered_band:
-        weight: 48
+        weight: 49
         enabled: true
       numbered_steps:
-        weight: 55
+        weight: 56
         enabled: true
       online_hero:
-        weight: 32
+        weight: 33
         enabled: true
       paper_pile:
-        weight: 59
+        weight: 60
         enabled: true
       person_hero:
-        weight: 41
+        weight: 42
         enabled: true
       pointer:
-        weight: 49
+        weight: 50
         enabled: true
       popular_devices:
         weight: 16
         enabled: true
       prevent:
-        weight: 24
+        weight: 25
         enabled: true
       price_receipt:
-        weight: 50
+        weight: 51
         enabled: true
       price_tiles:
-        weight: 69
-        enabled: true
-      rate_calculator:
-        weight: 43
-        enabled: true
-      rate_rows:
-        weight: 62
-        enabled: true
-      readers:
-        weight: 20
-        enabled: true
-      request_form:
-        weight: 46
-        enabled: true
-      road_trip:
-        weight: 66
-        enabled: true
-      sale_hero:
-        weight: 33
-        enabled: true
-      scene_hero:
-        weight: 38
-        enabled: true
-      service_cards:
-        weight: 68
-        enabled: true
-      service_list_art:
         weight: 70
         enabled: true
-      service_rows:
-        weight: 71
+      rate_calculator:
+        weight: 44
         enabled: true
-      service_scenes:
-        weight: 72
+      rate_rows:
+        weight: 63
         enabled: true
-      settings_picker:
-        weight: 73
+      readers:
+        weight: 21
         enabled: true
-      simple_hero:
-        weight: 40
+      request_form:
+        weight: 47
         enabled: true
-      site_search:
+      road_trip:
         weight: 67
         enabled: true
-      small_print:
-        weight: 75
+      sale_hero:
+        weight: 34
         enabled: true
-      software_groups:
+      scene_hero:
+        weight: 39
+        enabled: true
+      service_cards:
+        weight: 69
+        enabled: true
+      service_list_art:
+        weight: 71
+        enabled: true
+      service_rows:
+        weight: 72
+        enabled: true
+      service_scenes:
+        weight: 73
+        enabled: true
+      settings_picker:
+        weight: 74
+        enabled: true
+      simple_hero:
+        weight: 41
+        enabled: true
+      site_search:
+        weight: 68
+        enabled: true
+      small_print:
         weight: 76
         enabled: true
+      software_groups:
+        weight: 77
+        enabled: true
       specialty_hero:
-        weight: 31
+        weight: 32
         enabled: true
       statement:
         weight: 8
@@ -428,39 +433,39 @@ settings:
         weight: 5
         enabled: true
       steps_hero:
-        weight: 35
+        weight: 36
         enabled: true
       text:
         weight: 0
         enabled: true
       timing:
-        weight: 85
+        weight: 86
         enabled: true
       trades:
-        weight: 83
-        enabled: true
-      two_lists:
         weight: 84
         enabled: true
+      two_lists:
+        weight: 85
+        enabled: true
       two_prices:
-        weight: 61
+        weight: 62
         enabled: true
       visit_line:
-        weight: 56
+        weight: 57
         enabled: true
       visit_zones:
-        weight: 57
+        weight: 58
         enabled: true
       walk:
         weight: 17
         enabled: true
       ways_to_sell:
-        weight: 80
+        weight: 81
         enabled: true
       write_to_us:
-        weight: 87
+        weight: 88
         enabled: true
       year_hero:
-        weight: 34
+        weight: 35
         enabled: true
 field_type: entity_reference_revisions

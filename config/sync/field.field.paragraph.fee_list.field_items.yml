@@ -1,0 +1,31 @@
+uuid: 84222953-b980-4e1a-bd55-ed932c4f6a7e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_items
+    - paragraphs.paragraphs_type.fee_list
+    - paragraphs.paragraphs_type.item_fee_group
+  module:
+    - entity_reference_revisions
+id: paragraph.fee_list.field_items
+field_name: field_items
+entity_type: paragraph
+bundle: fee_list
+label: 'Groups of fees'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_fee_group: item_fee_group
+    negate: 0
+    target_bundles_drag_drop:
+      item_fee_group:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

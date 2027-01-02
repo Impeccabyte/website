@@ -1,0 +1,10 @@
+uuid: b1313c60-fd1e-4ed7-9196-4278e4afb6c3
+langcode: en
+status: true
+dependencies: {  }
+id: fee_list
+label: 'Every fee, with a calculator'
+icon_uuid: null
+icon_default: null
+description: 'The calculator uses the Simple prices under Structure › Taxonomy › Rates and fees.'
+behavior_plugins: {  }

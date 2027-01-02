@@ -26,7 +26,7 @@
   {
     "key": "how-long-does-a-filing-take",
     "title": "How long does a filing take?",
-    "answer": "<p>We expedite every filing at no charge, which can bring it down to about 3 days. Some states can still take up to 4 weeks.</p>",
+    "answer": "<p>We expedite our part of every filing at no charge. After that, timing varies by state.</p>",
     "topic": "Starting a business"
   },
   {
@@ -176,7 +176,7 @@
   {
     "key": "who-pays-for-refunds-and-disputes",
     "title": "Who pays for refunds and disputes?",
-    "answer": "<p>You do, as with any payment account. They come out of your Stripe balance. Stripe charges $15 for a dispute, plus $15 if you respond, which comes back if you win. We pass that on at cost. The original card fee isn’t returned when you refund a sale.</p>",
+    "answer": "<p>You do, as with any payment account. They come out of your Stripe balance. Stripe charges $15 for a dispute, plus $15 if you respond, which comes back if you win. We don’t charge you for these yet. When we do, it will be at cost. The original card fee isn’t returned when you refund a sale.</p>",
     "topic": "Payments"
   },
   {

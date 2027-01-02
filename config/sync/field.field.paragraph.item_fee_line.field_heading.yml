@@ -1,0 +1,19 @@
+uuid: d95afdff-113c-4dc9-8f59-a436340a276e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.item_fee_line
+id: paragraph.item_fee_line.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: item_fee_line
+label: 'What it is for'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

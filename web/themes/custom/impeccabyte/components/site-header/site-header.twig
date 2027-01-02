@@ -70,7 +70,7 @@
     </div>
     <div class="s-site-header__buttons">
       {% for button in buttons %}
-        <a href="{{ button.url }}" class="ondesk {{ loop.last ? 'ib-btn ib-btn--strong' : 'label tb' }}">{{ button.title }}</a>
+        <a href="{{ button.url }}"{{ button.new_tab ? ' target="_blank" rel="noopener"'|raw }} class="{{ loop.last ? 'ib-btn ib-btn--strong s-site-header__start' : 'ondesk label tb' }}">{{ button.title }}{% if button.new_tab %} <span class="visually-hidden">{{ '(opens in a new tab)'|t }}</span>{% endif %}</a>
       {% endfor %}
       <button type="button" aria-expanded="false" aria-controls="menu-phone" class="ib-btn ib-btn--secondary onphone" data-close="{{ 'Close'|t }}">{{ 'Menu'|t }}</button>
     </div>
@@ -90,7 +90,7 @@
       {% endif %}
     {% endfor %}
     {% for button in buttons %}
-      <a href="{{ button.url }}" class="{{ loop.last ? 'ib-btn ib-btn--strong ib-btn--lg' : 'title-md s-site-header__phone-link' }}">{{ button.title }}</a>
+      <a href="{{ button.url }}"{{ button.new_tab ? ' target="_blank" rel="noopener"'|raw }} class="{{ loop.last ? 'ib-btn ib-btn--strong ib-btn--lg' : 'title-md s-site-header__phone-link' }}">{{ button.title }}{% if button.new_tab %} <span class="visually-hidden">{{ '(opens in a new tab)'|t }}</span>{% endif %}</a>
     {% endfor %}
   </nav>
 </header>

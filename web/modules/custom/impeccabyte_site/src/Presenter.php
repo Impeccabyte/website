@@ -57,6 +57,11 @@ final class Presenter {
         $cache->addCacheTags([Rates::CACHE_TAG]);
         break;
 
+      case 'fee_list':
+        $data['rates'] = $this->rates->simpleSale();
+        $cache->addCacheTags([Rates::CACHE_TAG]);
+        break;
+
       case 'device_catalog':
         $data += $this->devices($cache);
         break;
@@ -240,6 +245,7 @@ final class Presenter {
         return [
           'title' => $this->text((string) $item->title, $cache),
           'url' => $this->url($item->getUrl(), $cache),
+          'new_tab' => $item->isExternal(),
         ];
 
       case 'text_long':

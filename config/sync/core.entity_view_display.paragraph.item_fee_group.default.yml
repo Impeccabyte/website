@@ -1,0 +1,27 @@
+uuid: ee0542bf-72fb-4be1-882d-7b993334ca33
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_fee_group.field_art
+    - field.field.paragraph.item_fee_group.field_background
+    - field.field.paragraph.item_fee_group.field_caption
+    - field.field.paragraph.item_fee_group.field_heading
+    - field.field.paragraph.item_fee_group.field_table
+    - field.field.paragraph.item_fee_group.field_text
+    - field.field.paragraph.item_fee_group.field_tiles
+    - paragraphs.paragraphs_type.item_fee_group
+id: paragraph.item_fee_group.default
+targetEntityType: paragraph
+bundle: item_fee_group
+mode: default
+content: {  }
+hidden:
+  field_art: true
+  field_background: true
+  field_caption: true
+  field_heading: true
+  field_table: true
+  field_text: true
+  field_tiles: true
+  search_api_excerpt: true

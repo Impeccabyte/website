@@ -96,6 +96,8 @@ final class MenuData {
         'title' => $element->link->getTitle(),
         'description' => (string) $element->link->getDescription(),
         'url' => $url->isRouted() && $url->getRouteName() === '<nolink>' ? '' : $generated->getGeneratedUrl(),
+        // Links to another site, such as the dashboard, open in a new tab.
+        'new_tab' => $url->isExternal(),
         'links' => $element->subtree ? $this->build($element->subtree, $cache) : [],
       ];
     }

@@ -274,12 +274,11 @@
   "header-buttons": [
     {
       "title": "Log in",
-      "uri": "internal:/dashboard",
-      "hidden": true
+      "uri": "https://dash.impeccabyte.com/login"
     },
     {
       "title": "Get started",
-      "uri": "internal:/start"
+      "uri": "https://dash.impeccabyte.com/signup"
     }
   ],
   "footer": [
@@ -452,8 +451,7 @@
         },
         {
           "title": "Log in",
-          "uri": "internal:/dashboard",
-          "hidden": true
+          "uri": "https://dash.impeccabyte.com/login"
         }
       ]
     }

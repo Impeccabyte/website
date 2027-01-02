@@ -1,0 +1,21 @@
+uuid: 35d8080e-a461-4d0b-986b-ac4e67b5a8b1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.item_fee_line.field_caption
+    - field.field.paragraph.item_fee_line.field_heading
+    - field.field.paragraph.item_fee_line.field_value
+    - field.field.paragraph.item_fee_line.field_value_2
+    - paragraphs.paragraphs_type.item_fee_line
+id: paragraph.item_fee_line.default
+targetEntityType: paragraph
+bundle: item_fee_line
+mode: default
+content: {  }
+hidden:
+  field_caption: true
+  field_heading: true
+  field_value: true
+  field_value_2: true
+  search_api_excerpt: true

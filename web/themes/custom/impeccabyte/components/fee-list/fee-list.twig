@@ -1,0 +1,89 @@
+{#
+  The sums are worked out in fee-list.js, with the numbers in the "Rates and
+  fees" vocabulary. "data-for" says which ways to pay an extra fee can go with.
+#}
+{% set ways = {
+  person: 'Card in person'|t,
+  online: 'Card online'|t,
+  bank: 'Bank payment'|t,
+  later: 'Pay later'|t,
+} %}
+{% set extras = {
+  typed: { label: 'Card number typed in by hand'|t, for: 'online' },
+  tap: { label: 'Tap to Pay on your phone'|t, for: 'person' },
+  invoice: { label: 'Sent as an invoice or subscription'|t, for: 'online bank later' },
+  country: { label: 'Card from another country'|t, for: 'person online' },
+  conversion: { label: 'Currency conversion'|t, for: 'person online' },
+} %}
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="s-fee-list" data-rates="{{ rates|json_encode }}">
+  <div class="wrap s-fee-list__inner">
+    <h2 class="big s-fee-list__heading">{{ heading }}</h2>
+    {% if note %}
+      <div class="lead rich s-fee-list__note">{{ note }}</div>
+    {% endif %}
+    <div class="fee">
+      <div class="fgs">
+        {% for item in items %}
+          {% set group = 'fees-' ~ id ~ '-' ~ loop.index %}
+          <div class="fg">
+            <div class="fh">
+              <span class="fi {{ bg(item.background) }}">{{ art(item.art, 's-fee-list__art') }}</span>
+              <div>
+                <h3 class="title-lg s-fee-list__item-heading" id="{{ group }}">{{ item.heading }}</h3>
+                {% if item.text %}
+                  <p class="body s-fee-list__item-text">{{ item.text }}</p>
+                {% endif %}
+              </div>
+            </div>
+            <table class="ft{{ item.tiles ? ' pl' }}" aria-labelledby="{{ group }}">
+              <tbody>
+                {% for line in item.table %}
+                  <tr>
+                    <th scope="row" class="body">{{ line.heading }}{% if line.caption %}<span class="body-sm">{{ line.caption }}</span>{% endif %}</th>
+                    <td>{{ line.value }}{% if line.value_2 %}<span class="body-sm">{{ line.value_2 }}</span>{% endif %}</td>
+                  </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+            {% if item.caption %}
+              <p class="body-sm s-fee-list__caption">{{ item.caption }}</p>
+            {% endif %}
+          </div>
+        {% endfor %}
+      </div>
+      <div class="fc" id="try">
+        <div class="pan">
+          <h3 class="title-lg s-fee-list__results-heading">{{ results_heading }}</h3>
+          <label class="label s-fee-list__label" for="fee-amount">{{ 'Amount'|t }}</label>
+          <div class="famt">
+            <span aria-hidden="true">$</span>
+            <input id="fee-amount" type="text" inputmode="decimal" autocomplete="off" value="100" data-amount>
+          </div>
+          <fieldset>
+            <legend class="label">{{ 'How they pay'|t }}</legend>
+            <div class="fos">
+              {% for key, label in ways %}
+                <label class="fo"><input type="radio" name="fee-way" value="{{ key }}" autocomplete="off"{{ loop.first ? ' checked' }}><span>{{ label }}</span></label>
+              {% endfor %}
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend class="label">{{ 'What else applies'|t }}</legend>
+            {% for key, extra in extras %}
+              <label class="fx body" data-for="{{ extra.for }}"{{ 'person' in extra.for ? '' : ' hidden' }}><input type="checkbox" value="{{ key }}" autocomplete="off" data-extra><span>{{ extra.label }}</span></label>
+            {% endfor %}
+          </fieldset>
+          <div class="fr">
+            <div data-lines></div>
+            <div class="title-md fr-row ftt"><span>{{ 'Total fee'|t }}</span><span data-fee></span></div>
+            <div class="title-md fr-row"><span>{{ 'You keep'|t }}</span><span data-keep></span></div>
+          </div>
+          <p class="visually-hidden" role="status" data-said></p>
+          {% if caption %}
+            <p class="body-sm s-fee-list__caption">{{ caption }}</p>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

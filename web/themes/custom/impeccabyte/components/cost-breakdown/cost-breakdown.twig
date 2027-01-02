@@ -42,7 +42,7 @@
         </tbody>
       </table>
       {% for line in lines %}
-        <p class="body-sm s-cost-breakdown__text-2">{{ line }}</p>
+        <p class="body-sm s-cost-breakdown__text-2">{{ line }}{% if link and loop.last %} <a href="{{ link.url }}" class="link s-cost-breakdown__link">{{ link.title }}</a>{% endif %}</p>
       {% endfor %}
     </div>
   </div>

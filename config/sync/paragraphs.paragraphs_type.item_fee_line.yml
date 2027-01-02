@@ -1,0 +1,10 @@
+uuid: b91bb69b-f234-4ffc-acbd-c7a6af046490
+langcode: en
+status: true
+dependencies: {  }
+id: item_fee_line
+label: Fee
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }
