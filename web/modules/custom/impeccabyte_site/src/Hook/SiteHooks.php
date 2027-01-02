@@ -7,9 +7,10 @@ namespace Drupal\impeccabyte_site\Hook;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Hook\Attribute\Hook;
 use Drupal\Core\StringTranslation\StringTranslationTrait;
+use Drupal\impeccabyte_site\Rates;
 
 /**
- * Small changes to the forms editors use.
+ * Small changes to the forms editors use, and to what search engines read.
  */
 final class SiteHooks {
 
@@ -38,6 +39,10 @@ final class SiteHooks {
     'more' => ['End of the page', ['related']],
   ];
 
+  public function __construct(
+    private readonly Rates $rates,
+  ) {}
+
   /**
    * Groups the many fields of a service or a guide.
    */
@@ -60,6 +65,20 @@ final class SiteHooks {
         if (isset($form["field_$field"])) {
           $form["field_$field"]['#group'] = $group;
         }
+      }
+    }
+  }
+
+  /**
+   * Puts the current rates into the descriptions search engines show.
+   */
+  #[Hook('metatags_attachments_alter')]
+  public function describeRates(array &$metatag_attachments): void {
+    foreach ($metatag_attachments['#attached']['html_head'] ?? [] as $key => $tag) {
+      $content = $tag[0]['#attributes']['content'] ?? NULL;
+      if (is_string($content) && str_contains($content, '[rate:')) {
+        $metatag_attachments['#attached']['html_head'][$key][0]['#attributes']['content'] = $this->rates->replace($content);
+        $metatag_attachments['#cache']['tags'][] = Rates::CACHE_TAG;
       }
     }
   }

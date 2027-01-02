@@ -1,8 +1,6 @@
-<section{% if anchor %} id="{{ anchor }}"{% endif %} class="sky night {{ art == 'street-night' ? 'is-large' : 'quiet' }} s-closing-night" data-in>
+<section{% if anchor %} id="{{ anchor }}"{% endif %} class="sky night strolls {{ art == 'street-night' ? 'is-large' : 'quiet' }} s-closing-night" data-in>
   <div class="sun"></div>
-  {% if art == 'street-night' %}
-    <button type="button" class="pause label" data-pause>{{ 'Pause motion'|t }}</button>
-  {% endif %}
+  <button type="button" class="pause label" data-pause>{{ 'Pause motion'|t }}</button>
   <div class="wrap s-closing-night__inner">
     <h2 class="big s-closing-night__heading">{{ heading }}</h2>
     <div class="s-closing-night__group">

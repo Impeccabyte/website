@@ -543,6 +543,88 @@
       display: none!important;
     }
   }
+  /* On a small screen the street is wider than the page, and it strolls by.
+     These rules follow the ones above so that a paused street stays where it is. */
+  @keyframes stroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(calc(100vw - 1117px));
+    }
+  }
+  .quiet>.pause {
+    display: none!important;
+  }
+  @media (max-width:960px) {
+    .sky.strolls {
+      display: flex;
+      flex-direction: column;
+      overflow: clip;
+    }
+    .sky.strolls>.wrap {
+      width: 100%;
+    }
+    .sky.strolls>.pause {
+      order: 1;
+      position: relative;
+      inset: auto;
+      align-self: center;
+      width: auto;
+      margin: 0 0 8px;
+      border-radius: 22px;
+      background: var(--white);
+      color: var(--ink-900);
+      font-size: 13px;
+    }
+    .sky.strolls:not(.night)>.pause:focus-visible {
+      outline-color: var(--ink-900);
+      outline-offset: 3px;
+    }
+    .sky.strolls>.street {
+      order: 2;
+      flex: none;
+      width: 1117px;
+      max-width: none;
+      transform: translateX(calc(50vw - 558.5px));
+    }
+    [data-live] .sky.strolls .bld {
+      visibility: visible;
+    }
+  }
+  @media (max-width:960px) and (prefers-reduced-motion:no-preference) {
+    [data-live] .quiet>.pause {
+      display: block!important;
+    }
+    [data-live] .sky.strolls>.street {
+      animation: stroll 26s ease-in-out 1.8s infinite alternate both;
+    }
+    [data-live].still .sky.strolls>.street {
+      animation: stroll 26s ease-in-out 1.8s infinite alternate both paused!important;
+    }
+  }
+  /* A building chosen with the keyboard moves to the middle of the screen. */
+  @media (max-width:960px) {
+    .street:has(.b-garage) {
+      --see: 136px;
+    }
+    .street:has(.b-barber:focus-visible) {
+      --see: 366px;
+    }
+    .street:has(.b-bakery:focus-visible) {
+      --see: 541px;
+    }
+    .street:has(.b-trailer:focus-visible) {
+      --see: 777px;
+    }
+    .street:has(.b-florist:focus-visible) {
+      --see: 1012px;
+    }
+    .home .sky.strolls>.street:has(.bld:focus-visible) {
+      animation: none!important;
+      transform: translateX(clamp(100vw - 1117px,50vw - var(--see),0px));
+    }
+  }
   .quiet .star,
   .quiet .puff,
   .quiet .tail,
@@ -691,10 +773,10 @@
     0% {
       transform: rotate(38deg);
     }
-    55% {
+    45% {
       transform: rotate(-7deg);
     }
-    80% {
+    75% {
       transform: rotate(4deg);
     }
     100% {

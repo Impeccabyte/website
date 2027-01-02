@@ -55,6 +55,13 @@
       flex-direction: column;
       align-items: center;
     }
+    /* Two names for one motion, so that each new month starts it again. */
+    [data-live] & .tear0 {
+      animation: year-hero-tear0 .35s cubic-bezier(.2,.8,.2,1);
+    }
+    [data-live] & .tear1 {
+      animation: year-hero-tear1 .35s cubic-bezier(.2,.8,.2,1);
+    }
     .page1:before {
       content: "";
       position: absolute;
@@ -176,5 +183,19 @@
     .s-year-hero__art {
       height: clamp(200px, 19vw, 400px);
     }
+  }
+}
+
+@keyframes year-hero-tear0 {
+  from {
+    opacity: 0;
+    transform: translateY(-26px) rotate(-2deg);
+  }
+}
+
+@keyframes year-hero-tear1 {
+  from {
+    opacity: 0;
+    transform: translateY(-26px) rotate(-2deg);
   }
 }

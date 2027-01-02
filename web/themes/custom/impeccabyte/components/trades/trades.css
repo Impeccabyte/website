@@ -430,9 +430,46 @@
         max-width: calc(100% - 300px)!important;
       }
     }
+    /* On a small screen the cards glide, and a closed one only shrinks its
+       drawing, so that nothing is laid out again on the way. */
     @media (max-width: 960px) {
       .trades {
+        --glide: .65s cubic-bezier(.4,0,.2,1);
         height: 1120px;
+        container-type: inline-size;
+      }
+      .trade {
+        contain: layout paint;
+        transition: left var(--glide),top var(--glide),width var(--glide),height var(--glide);
+      }
+      .pic,
+      .trade[data-on=false] .pic {
+        right: calc(50% - 150px);
+        width: 300px;
+        height: 270px;
+        transform-origin: 50% 100%;
+        transition: transform var(--glide);
+      }
+      .trade[data-on=false] .pic,
+      .trade[data-on=false]:hover .pic {
+        transform: scale(.44);
+      }
+      [data-live] & .trade[data-on=true] .pic {
+        animation: none;
+      }
+      .more {
+        right: auto;
+        width: calc(100cqw - 68px);
+        transition: opacity .2s,visibility 0s .2s;
+      }
+      .trade[data-on=true] .more {
+        transition: opacity .35s .3s,visibility 0s;
+      }
+      .lab {
+        transition: opacity .25s .35s;
+      }
+      .trade[data-on=true] .lab {
+        transition: opacity .15s;
       }
     }
   }
