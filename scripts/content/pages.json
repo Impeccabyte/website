@@ -1717,7 +1717,7 @@
         "type": "fee_list",
         "anchor": "fees",
         "heading": "Every fee, written down",
-        "note": "<p>This is the full list, in US dollars, in effect since January 1, 2027. Or <a href=\"#try\">try a sale</a> and see what it costs.</p>",
+        "note": "<p>This is the full list, in US dollars, in effect since January 1, 2027. We’ve marked the fees we don’t charge yet. Or <a href=\"#try\">try a sale</a> and see what it costs.</p>",
         "items": [
           {
             "background": "sun",
@@ -1771,7 +1771,7 @@
                 "value": "[rate:simple-pay-later]"
               }
             ],
-            "caption": "Klarna, Affirm and Zip are on from the start for pay later. Others, such as Afterpay, cost the same."
+            "caption": "If you refund a sale, the fee you paid on it isn’t returned. Klarna, Affirm and Zip are on from the start for pay later. Others, such as Afterpay, cost the same."
           },
           {
             "background": "blush",
@@ -1797,7 +1797,7 @@
               },
               {
                 "heading": "Tap to Pay on your phone",
-                "caption": "Each sale",
+                "caption": "Each sale. Not charged yet",
                 "value": "+ [rate:simple-tap]"
               }
             ]
@@ -1806,7 +1806,7 @@
             "background": "mist",
             "art": "fee-bank",
             "heading": "Getting your money sooner",
-            "text": "Only if you ask for an Instant Payout.",
+            "text": "Only if you ask for an Instant Payout. These aren’t available yet.",
             "table": [
               {
                 "heading": "Instant Payout",
@@ -1815,7 +1815,7 @@
                 "value_2": "[rate:simple-instant-minimum] minimum"
               }
             ],
-            "caption": "Sending $500 costs $7.75. Sending $20 costs $1."
+            "caption": "Sending $500 would cost $7.75. Sending $20 would cost $1."
           },
           {
             "background": "sage",
@@ -1825,11 +1825,12 @@
             "table": [
               {
                 "heading": "A customer disputes a payment",
-                "value": "[rate:simple-dispute]"
+                "value": "[rate:simple-dispute]",
+                "caption": "Not charged yet"
               },
               {
                 "heading": "You respond to it",
-                "caption": "Comes back if you win",
+                "caption": "Not charged yet. Comes back if you win",
                 "value": "[rate:simple-dispute-response]"
               },
               {
@@ -1842,7 +1843,7 @@
           }
         ],
         "results_heading": "Try a sale",
-        "caption": "An estimate, before your [rate:simple-monthly] plan."
+        "caption": "An estimate, before your [rate:simple-monthly] plan. We don’t charge the Tap to Pay fee yet."
       },
       {
         "type": "readers",

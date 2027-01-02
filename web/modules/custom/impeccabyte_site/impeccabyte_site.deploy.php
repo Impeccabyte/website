@@ -139,6 +139,21 @@ function impeccabyte_site_deploy_0002_simple_fees(): string {
   }
   $done[] = "Added $added prices.";
 
+  $old = 'which comes back if you win. We pass that on at cost.';
+  $new = 'which comes back if you win. We don’t charge you for these yet. When we do, it will be at cost.';
+  $nodes = \Drupal::entityTypeManager()->getStorage('node');
+  foreach ($nodes->loadByProperties(['type' => 'question', 'title' => 'Who pays for refunds and disputes?']) as $question) {
+    $answer = $question->get('field_answer')->first();
+    if (str_contains((string) $answer?->value, $old)) {
+      $answer->value = str_replace($old, $new, $answer->value);
+      $question->setNewRevision();
+      $question->setRevisionCreationTime(\Drupal::time()->getRequestTime());
+      $question->setRevisionLogMessage('Dispute fees are not charged yet.');
+      $question->save();
+      $done[0] .= ' Updated the question about disputes.';
+    }
+  }
+
   $path = \Drupal::service('path_alias.manager')->getPathByAlias('/payments/simple');
   $node = preg_match('~^/node/(\d+)$~', $path, $match) ? \Drupal::entityTypeManager()->getStorage('node')->load($match[1]) : NULL;
   if (!$node instanceof NodeInterface || !$node->hasField('field_sections')) {
