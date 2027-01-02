@@ -42,12 +42,12 @@
           </div>
         </div>
         {% if link %}
-          <a href="{{ link.url }}" class="ib-btn ib-btn--primary s-home-hero__link">{{ items[0].button }}</a>
+          <a href="{{ link.url }}" class="ib-btn ib-btn--primary s-home-hero__link"><span data-words>{{ items[0].button }}</span><span class="visually-hidden" data-new-tab-note hidden>&nbsp;{{ '(opens in a new tab)'|t }}</span></a>
         {% endif %}
       </div>
       <p role="status" class="body-sm s-home-hero__text">{{ items[0].text|replace({'[state]': 'Texas'}) }}</p>
       {% for item in items|slice(0, 2) %}
-        <template data-copy="{{ loop.index0 }}" data-button="{{ item.button }}">{{ item.text }}</template>
+        <template data-copy="{{ loop.index0 }}" data-button="{{ item.button }}" data-url="{{ item.link.url ?? link.url }}"{{ item.link.new_tab ?? false ? ' data-new-tab' }}>{{ item.text }}</template>
       {% endfor %}
     </div>
     {% for item in notes|slice(0, 4) %}

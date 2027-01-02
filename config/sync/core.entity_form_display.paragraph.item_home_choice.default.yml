@@ -7,8 +7,11 @@ dependencies:
     - field.field.paragraph.item_home_choice.field_field_label
     - field.field.paragraph.item_home_choice.field_label
     - field.field.paragraph.item_home_choice.field_lines
+    - field.field.paragraph.item_home_choice.field_link
     - field.field.paragraph.item_home_choice.field_text
     - paragraphs.paragraphs_type.item_home_choice
+  module:
+    - link
 id: paragraph.item_home_choice.default
 targetEntityType: paragraph
 bundle: item_home_choice
@@ -45,6 +48,14 @@ content:
     settings:
       rows: 1
       placeholder: ''
+    third_party_settings: {  }
+  field_link:
+    type: link_default
+    weight: 5
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
     third_party_settings: {  }
   field_text:
     type: string_textarea

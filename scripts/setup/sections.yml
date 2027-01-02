@@ -108,6 +108,7 @@ items:
       text: { type: string_long, label: 'Text' }
       lines: { type: lines, label: 'Lines', required: true }
       button: { type: string, label: 'Button text', required: true }
+      link: { type: linkurl, label: 'Where the button goes', help: 'Leave it empty to use the link of the section.' }
   industry:
     label: 'Industry'
     fields:

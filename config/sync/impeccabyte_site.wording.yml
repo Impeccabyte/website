@@ -36,5 +36,5 @@ hubspot_scheduler: 'https://crm.impeccabyte.com/meetings/ryanbealey/get-acquaint
 legal_blocked: 'Can’t see the policy above? Something in your browser may be blocking it. <a href="mailto:howdy@impeccabyte.com">Write to us</a> and we’ll send you a copy.'
 cookie_banner: 2cad461f-5d39-4d4c-8692-e80ee8e0e657
 legal_token: 7RS3i
-dashboard_url: ''
+dashboard_url: 'https://dash.impeccabyte.com/login'
 mail_address: 'Impeccabyte, LLC, 17350 State Hwy 249, Ste 220 #37005, Houston, TX 77064'
