@@ -1,0 +1,9 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Every fee, with a calculator"
+description: "The calculator uses the Simple prices under Structure › Taxonomy › Rates and fees."
+group: Sections
+status: stable
+libraryOverrides:
+  dependencies:
+    - core/drupal
+    - core/once

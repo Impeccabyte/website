@@ -43,22 +43,49 @@ final class Rates {
    * The numbers the rate calculator needs.
    */
   public function numbers(): array {
-    $all = $this->all();
-    $read = static function (string $key) use ($all): array {
-      $value = $all[$key] ?? '';
-      $each = preg_match('/([\d.]+)\s*¢/u', $value, $m) ? (float) $m[1] / 100 : 0;
-      if (!$each && preg_match('/\$\s*([\d,.]+)/', $value, $m)) {
-        $each = (float) str_replace(',', '', $m[1]);
-      }
-      return [
-        'percent' => preg_match('/([\d.]+)\s*%/', $value, $m) ? (float) $m[1] / 100 : 0,
-        'each' => $each,
-      ];
-    };
+    $read = $this->read(...);
     return [
       'simple' => $read('simple-in-person') + ['monthly' => $read('simple-monthly')['each']],
       'pro' => $read('pro-in-person') + ['monthly' => $read('pro-monthly')['each']],
       'cash' => ['percent' => $read('cash-price')['percent'], 'monthly' => $read('cash-monthly')['each']],
+    ];
+  }
+
+  /**
+   * The numbers that work out the fee for one sale on Simple.
+   *
+   * Percentages are in hundredths of a percent and amounts are in cents.
+   */
+  public function simpleSale(): array {
+    $read = function (string $key): array {
+      $rate = $this->read("simple-$key");
+      return ['percent' => (int) round($rate['percent'] * 10000), 'each' => (int) round($rate['each'] * 100)];
+    };
+    return [
+      'person' => $read('in-person'),
+      'online' => $read('online'),
+      'bank' => ['maximum' => $read('bank-maximum')['each'], 'ours' => $read('bank-ours')['percent']] + $read('bank'),
+      'later' => $read('pay-later'),
+      'typed' => $read('typed'),
+      'tap' => $read('tap'),
+      'invoice' => $read('invoice'),
+      'country' => $read('other-country'),
+      'conversion' => $read('conversion'),
+    ];
+  }
+
+  /**
+   * The share and the fixed amount in a rate such as "3.20% + 5¢".
+   */
+  private function read(string $key): array {
+    $value = $this->all()[$key] ?? '';
+    $each = preg_match('/([\d.]+)\s*¢/u', $value, $m) ? (float) $m[1] / 100 : 0;
+    if (!$each && preg_match('/\$\s*([\d,.]+)/', $value, $m)) {
+      $each = (float) str_replace(',', '', $m[1]);
+    }
+    return [
+      'percent' => preg_match('/([\d.]+)\s*%/', $value, $m) ? (float) $m[1] / 100 : 0,
+      'each' => $each,
     ];
   }
 

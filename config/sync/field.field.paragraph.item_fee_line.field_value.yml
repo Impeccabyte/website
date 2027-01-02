@@ -1,0 +1,19 @@
+uuid: 888b90da-877c-4c06-98f9-ae5f26cbb1b6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_value
+    - paragraphs.paragraphs_type.item_fee_line
+id: paragraph.item_fee_line.field_value
+field_name: field_value
+entity_type: paragraph
+bundle: item_fee_line
+label: Fee
+description: 'Write [rate:key] to use a price from Rates and fees.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,10 @@
+uuid: 768ff36e-b21b-4d80-9611-e3cc13e39e82
+langcode: en
+status: true
+dependencies: {  }
+id: item_fee_group
+label: 'Group of fees'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

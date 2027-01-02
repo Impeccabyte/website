@@ -1,0 +1,21 @@
+uuid: 5f7584a6-b938-4723-9c38-c5de07e4d375
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_tiles
+    - paragraphs.paragraphs_type.item_fee_group
+id: paragraph.item_fee_group.field_tiles
+field_name: field_tiles
+entity_type: paragraph
+bundle: item_fee_group
+label: 'Show the fees as tiles'
+description: 'Best for three or four short prices.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

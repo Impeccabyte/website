@@ -57,6 +57,11 @@ final class Presenter {
         $cache->addCacheTags([Rates::CACHE_TAG]);
         break;
 
+      case 'fee_list':
+        $data['rates'] = $this->rates->simpleSale();
+        $cache->addCacheTags([Rates::CACHE_TAG]);
+        break;
+
       case 'device_catalog':
         $data += $this->devices($cache);
         break;

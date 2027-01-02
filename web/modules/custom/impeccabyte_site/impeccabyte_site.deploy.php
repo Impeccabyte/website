@@ -108,3 +108,82 @@ function impeccabyte_site_deploy_0001_free_expedited_filing(): string {
 
   return "Changed $changed items." . ($missed ? ' Not found, so left alone: ' . implode(' | ', $missed) : '');
 }
+
+/**
+ * Adds every Simple fee, and the section that lists them, to the Simple page.
+ */
+function impeccabyte_site_deploy_0002_simple_fees(): string {
+  $read = static fn (string $name): array => json_decode((string) file_get_contents(DRUPAL_ROOT . "/../scripts/content/$name.json"), TRUE, 512, JSON_THROW_ON_ERROR);
+  $done = [];
+
+  // Prices that are there already stay as they are.
+  $terms = \Drupal::entityTypeManager()->getStorage('taxonomy_term');
+  $added = 0;
+  foreach ($read('terms')['rates'] as $weight => $rate) {
+    $term = $terms->loadByProperties(['vid' => 'rates', 'field_key' => $rate['key']]);
+    if ($term = reset($term)) {
+      // Keeps the Simple prices together in the list.
+      $term->setWeight($weight)->save();
+      continue;
+    }
+    if (str_starts_with($rate['key'], 'simple-')) {
+      $terms->create([
+        'vid' => 'rates',
+        'name' => $rate['name'],
+        'weight' => $weight,
+        'field_key' => $rate['key'],
+        'field_value' => $rate['value'],
+      ])->save();
+      $added++;
+    }
+  }
+  $done[] = "Added $added prices.";
+
+  $path = \Drupal::service('path_alias.manager')->getPathByAlias('/payments/simple');
+  $node = preg_match('~^/node/(\d+)$~', $path, $match) ? \Drupal::entityTypeManager()->getStorage('node')->load($match[1]) : NULL;
+  if (!$node instanceof NodeInterface || !$node->hasField('field_sections')) {
+    return $done[0] . ' There is no Simple page, so no section was added.';
+  }
+  $sections = $node->get('field_sections')->referencedEntities();
+  $kinds = array_map(static fn ($section): string => $section->bundle(), $sections);
+  $place = array_search('cost_breakdown', $kinds, TRUE);
+  if (in_array('fee_list', $kinds, TRUE) || $place === FALSE) {
+    return $done[0] . ' The Simple page was left alone.';
+  }
+
+  $make = static function (array $values) use (&$make): Paragraph {
+    $paragraph = Paragraph::create(['type' => $values['type']]);
+    unset($values['type']);
+    foreach ($values as $name => $value) {
+      $definition = $paragraph->getFieldDefinition("field_$name");
+      $settings = $definition->getSettings();
+      $paragraph->set("field_$name", match ($definition->getType()) {
+        'text_long' => ['value' => $value, 'format' => reset($settings['allowed_formats'])],
+        'entity_reference_revisions' => array_map(static fn (array $item): Paragraph => $make($item + ['type' => reset($settings['handler_settings']['target_bundles'])]), $value),
+        default => $value,
+      });
+    }
+    return $paragraph;
+  };
+  $pages = array_column($read('pages'), NULL, 'path');
+  $source = array_column($pages['/payments/simple']['sections'], NULL, 'type');
+
+  // The long list of extra costs becomes a link to the new section.
+  $costs = $sections[$place];
+  $old = 'Some sales cost more: cards from other countries (1.5%)';
+  foreach ($costs->get('field_lines') as $line) {
+    if (str_starts_with((string) $line->value, $old)) {
+      $line->value = $source['cost_breakdown']['lines'][1];
+      $costs->set('field_link', $source['cost_breakdown']['link'])->save();
+      $done[] = 'Shortened the note about extra costs.';
+    }
+  }
+  array_splice($sections, $place + 1, 0, [$make($source['fee_list'])]);
+  $node->set('field_sections', $sections);
+  $node->setNewRevision();
+  $node->setRevisionCreationTime(\Drupal::time()->getRequestTime());
+  $node->setRevisionLogMessage('Every Simple fee, with a calculator.');
+  $node->save();
+  $done[] = 'Added the list of fees to the Simple page.';
+  return implode(' ', $done);
+}

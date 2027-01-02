@@ -1,0 +1,23 @@
+uuid: d0717013-0c81-4274-9a7f-59b91b3e1e8c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_link
+    - paragraphs.paragraphs_type.cost_breakdown
+  module:
+    - link
+id: paragraph.cost_breakdown.field_link
+field_name: field_link
+entity_type: paragraph
+bundle: cost_breakdown
+label: 'Link after the last line'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 17
+field_type: link

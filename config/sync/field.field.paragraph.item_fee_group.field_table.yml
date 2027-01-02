@@ -1,0 +1,31 @@
+uuid: cf65cdd6-4cbf-40c0-bf09-2ccd3c24a53b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_table
+    - paragraphs.paragraphs_type.item_fee_group
+    - paragraphs.paragraphs_type.item_fee_line
+  module:
+    - entity_reference_revisions
+id: paragraph.item_fee_group.field_table
+field_name: field_table
+entity_type: paragraph
+bundle: item_fee_group
+label: Fees
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      item_fee_line: item_fee_line
+    negate: 0
+    target_bundles_drag_drop:
+      item_fee_line:
+        weight: 0
+        enabled: true
+field_type: entity_reference_revisions

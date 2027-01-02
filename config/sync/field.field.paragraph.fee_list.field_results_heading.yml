@@ -1,0 +1,19 @@
+uuid: 0b5bf43a-ee6f-47ec-9376-d5462906de34
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_results_heading
+    - paragraphs.paragraphs_type.fee_list
+id: paragraph.fee_list.field_results_heading
+field_name: field_results_heading
+entity_type: paragraph
+bundle: fee_list
+label: 'Calculator: heading'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

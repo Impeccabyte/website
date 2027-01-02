@@ -1,0 +1,19 @@
+uuid: 810c10f2-6464-4a1e-921d-101527f0f948
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.fee_list
+id: paragraph.fee_list.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: fee_list
+label: Heading
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

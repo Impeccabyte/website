@@ -102,6 +102,86 @@
       "value": "$9"
     },
     {
+      "name": "Simple, every 3 months",
+      "key": "simple-3-months",
+      "value": "$27"
+    },
+    {
+      "name": "Simple, every 6 months",
+      "key": "simple-6-months",
+      "value": "$54"
+    },
+    {
+      "name": "Simple, every year",
+      "key": "simple-year",
+      "value": "$108"
+    },
+    {
+      "name": "Simple, bank payment",
+      "key": "simple-bank",
+      "value": "0.80%"
+    },
+    {
+      "name": "Simple, bank payment, the most that part costs",
+      "key": "simple-bank-maximum",
+      "value": "$5"
+    },
+    {
+      "name": "Simple, bank payment, our part",
+      "key": "simple-bank-ours",
+      "value": "0.50%"
+    },
+    {
+      "name": "Simple, buy now, pay later",
+      "key": "simple-pay-later",
+      "value": "6.50% + 30¢"
+    },
+    {
+      "name": "Simple, added for a card from another country",
+      "key": "simple-other-country",
+      "value": "1.50%"
+    },
+    {
+      "name": "Simple, added for currency conversion",
+      "key": "simple-conversion",
+      "value": "1.00%"
+    },
+    {
+      "name": "Simple, added for a card number typed in by hand",
+      "key": "simple-typed",
+      "value": "0.50%"
+    },
+    {
+      "name": "Simple, added for an invoice or subscription",
+      "key": "simple-invoice",
+      "value": "0.70%"
+    },
+    {
+      "name": "Simple, added for Tap to Pay on a phone",
+      "key": "simple-tap",
+      "value": "10¢"
+    },
+    {
+      "name": "Simple, Instant Payout",
+      "key": "simple-instant",
+      "value": "1.50% + 25¢"
+    },
+    {
+      "name": "Simple, Instant Payout, the least it costs",
+      "key": "simple-instant-minimum",
+      "value": "$1"
+    },
+    {
+      "name": "Simple, a disputed payment",
+      "key": "simple-dispute",
+      "value": "$15"
+    },
+    {
+      "name": "Simple, responding to a dispute",
+      "key": "simple-dispute-response",
+      "value": "$15"
+    },
+    {
       "name": "Pro, our markup in person",
       "key": "pro-in-person",
       "value": "0.35% + 10¢"

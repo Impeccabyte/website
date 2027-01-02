@@ -8,11 +8,13 @@ dependencies:
     - field.field.paragraph.cost_breakdown.field_heading
     - field.field.paragraph.cost_breakdown.field_items
     - field.field.paragraph.cost_breakdown.field_lines
+    - field.field.paragraph.cost_breakdown.field_link
     - field.field.paragraph.cost_breakdown.field_table
     - field.field.paragraph.cost_breakdown.field_table_heading
     - field.field.paragraph.cost_breakdown.field_text
     - paragraphs.paragraphs_type.cost_breakdown
   module:
+    - link
     - paragraphs
 id: paragraph.cost_breakdown.default
 targetEntityType: paragraph
@@ -68,6 +70,14 @@ content:
     settings:
       rows: 1
       placeholder: ''
+    third_party_settings: {  }
+  field_link:
+    type: link_default
+    weight: 7
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
     third_party_settings: {  }
   field_table:
     type: paragraphs

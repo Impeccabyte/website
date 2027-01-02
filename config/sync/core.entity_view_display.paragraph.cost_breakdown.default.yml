@@ -8,6 +8,7 @@ dependencies:
     - field.field.paragraph.cost_breakdown.field_heading
     - field.field.paragraph.cost_breakdown.field_items
     - field.field.paragraph.cost_breakdown.field_lines
+    - field.field.paragraph.cost_breakdown.field_link
     - field.field.paragraph.cost_breakdown.field_table
     - field.field.paragraph.cost_breakdown.field_table_heading
     - field.field.paragraph.cost_breakdown.field_text
@@ -23,6 +24,7 @@ hidden:
   field_heading: true
   field_items: true
   field_lines: true
+  field_link: true
   field_table: true
   field_table_heading: true
   field_text: true
