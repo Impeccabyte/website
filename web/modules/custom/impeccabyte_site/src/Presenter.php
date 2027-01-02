@@ -245,6 +245,7 @@ final class Presenter {
         return [
           'title' => $this->text((string) $item->title, $cache),
           'url' => $this->url($item->getUrl(), $cache),
+          'new_tab' => $item->isExternal(),
         ];
 
       case 'text_long':

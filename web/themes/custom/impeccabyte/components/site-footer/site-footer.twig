@@ -11,7 +11,7 @@
             <p class="label s-site-footer__heading">{{ column.title }}</p>
             <ul class="list">
               {% for link in column.links %}
-                <li><a href="{{ link.url }}" class="body-sm fa">{{ link.title }}</a></li>
+                <li><a href="{{ link.url }}"{{ link.new_tab ? ' target="_blank" rel="noopener"'|raw }} class="body-sm fa">{{ link.title }}{% if link.new_tab %} <span class="visually-hidden">{{ '(opens in a new tab)'|t }}</span>{% endif %}</a></li>
               {% endfor %}
             </ul>
           </nav>

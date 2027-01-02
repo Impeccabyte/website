@@ -31,6 +31,10 @@
               "Open an account"
             ],
             "button": "Get started",
+            "link": {
+              "uri": "https://dash.impeccabyte.com/signup",
+              "title": ""
+            },
             "text": "Free to use. Keep the company, processor and bank you have."
           }
         ],

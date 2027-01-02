@@ -254,6 +254,11 @@
         display: flex;
       }
     }
+    @media (max-width: 519px) {
+      .s-site-header__start {
+        display: none;
+      }
+    }
     @media (max-width: 360px) {
       .ib-logo {
         height: 24px;

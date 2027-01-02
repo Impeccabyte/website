@@ -202,3 +202,41 @@ function impeccabyte_site_deploy_0002_simple_fees(): string {
   $done[] = 'Added the list of fees to the Simple page.';
   return implode(' ', $done);
 }
+
+/**
+ * Shows "Log in", and points it and "Get started" at the dashboard.
+ */
+function impeccabyte_site_deploy_0003_dashboard_links(): string {
+  $links = \Drupal::entityTypeManager()->getStorage('menu_link_content');
+  $swaps = [
+    ['header-buttons', 'Log in', 'internal:/dashboard', 'https://dash.impeccabyte.com/login'],
+    ['header-buttons', 'Get started', 'internal:/start', 'https://dash.impeccabyte.com/signup'],
+    ['footer', 'Log in', 'internal:/dashboard', 'https://dash.impeccabyte.com/login'],
+  ];
+  $changed = 0;
+  $missed = [];
+  foreach ($swaps as [$menu, $title, $old, $new]) {
+    $found = $links->loadByProperties(['menu_name' => $menu, 'title' => $title, 'link.uri' => $old]);
+    foreach ($found as $link) {
+      $link->get('link')->first()->set('uri', $new);
+      $link->set('enabled', TRUE)->save();
+      $changed++;
+    }
+    if (!$found) {
+      $missed[] = "$title ($menu)";
+    }
+  }
+
+  // The same button in the first section of the home page.
+  $choices = \Drupal::entityTypeManager()->getStorage('paragraph')->loadByProperties(['type' => 'item_home_choice', 'field_button' => 'Get started']);
+  foreach ($choices as $choice) {
+    if ($choice->get('field_link')->isEmpty()) {
+      $choice->set('field_link', ['uri' => 'https://dash.impeccabyte.com/signup', 'title' => ''])->save();
+      $changed++;
+    }
+  }
+  if (!$choices) {
+    $missed[] = 'Get started (home page)';
+  }
+  return "Changed $changed links." . ($missed ? ' Not found, so left alone: ' . implode(', ', $missed) : '');
+}

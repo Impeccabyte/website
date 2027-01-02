@@ -20,7 +20,18 @@
           Drupal.impeccabyte.choose(choices, chosen, 'aria-pressed');
           panels.forEach((panel, i) => panel.toggleAttribute('hidden', i !== chosen));
           section.classList.toggle('day', chosen === 1);
-          if (button) button.textContent = copy[chosen].dataset.button;
+          if (button) {
+            const { button: words, url, newTab } = copy[chosen].dataset;
+            button.querySelector('[data-words]').textContent = words;
+            button.href = url;
+            button.querySelector('[data-new-tab-note]').hidden = newTab === undefined;
+            button.toggleAttribute('target', newTab !== undefined);
+            button.toggleAttribute('rel', newTab !== undefined);
+            if (newTab !== undefined) {
+              button.target = '_blank';
+              button.rel = 'noopener';
+            }
+          }
           text.textContent = copy[chosen].content.textContent.replace('[state]', state.value);
         };
         choices.forEach((choice, i) =>

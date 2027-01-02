@@ -75,7 +75,7 @@ final class AccountHooks {
       'lead' => $this->t('This log-in is for the Impeccabyte team.'),
       'art' => 'account-login',
       'background' => 'slate',
-      'after' => $wording->get('dashboard_url') ? $this->t('Looking for your business? <a href=":url">Go to your dashboard</a>', [':url' => Url::fromRoute('impeccabyte_site.dashboard')->toString()]) : '',
+      'after' => $wording->get('dashboard_url') ? $this->t('Looking for your business? <a href=":url" target="_blank" rel="noopener">Go to your dashboard <span class="visually-hidden">(opens in a new tab)</span></a>', [':url' => Url::fromRoute('impeccabyte_site.dashboard')->toString()]) : '',
     ]);
     $form['name']['#required_error'] = $this->t('Enter your username.');
     $form['pass']['#required_error'] = $this->t('Enter your password.');
