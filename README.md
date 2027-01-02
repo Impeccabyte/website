@@ -152,6 +152,41 @@ them up with:
 docker compose exec -T drupal vendor/bin/drush sql:dump > backup.sql
 ```
 
+## Closing the site for a while
+
+Log in, go to Configuration, Development, Maintenance mode, tick the box and
+save. Every page then shows the maintenance page with the message from that
+form, and people who are logged in as an administrator still see the site. The
+heading is in `templates/maintenance-page.html.twig`. Untick the box to open up
+again. Keep it short, because search engines drop pages that stay closed.
+
+## Production
+
+On a server the code lives inside the image, and only the database and the
+uploaded files are kept in volumes. Build the image from a clean checkout on
+another computer, because the server is small:
+
+```bash
+git archive HEAD | tar -x -C /path/to/an/empty/folder
+docker buildx build --platform linux/amd64 -f docker/production.Dockerfile -t impeccabyte-drupal:production --load /path/to/an/empty/folder
+docker save impeccabyte-drupal:production | gzip | ssh SERVER 'gunzip | docker load'
+```
+
+The server needs one folder with `docker-compose.production.yml` and a `.env`
+that sets `COMPOSE_FILE=docker-compose.production.yml`, `WEB_PORT`, `DB_NAME`,
+`DB_USER`, `DB_PASSWORD`, `HASH_SALT`, `SITE_HOSTS`, `BEHIND_PROXY` and
+`SITE_URL`. To move to a new image, run these there:
+
+```bash
+docker compose exec -T drupal vendor/bin/drush sql:dump > before-update.sql
+docker compose up -d
+docker compose exec drupal vendor/bin/drush deploy
+```
+
+`drush deploy` imports `config/sync`, so settings changed only in the server's
+admin panel are lost. Site wording is one of them. Export and commit it first.
+The port is open to the server only, so a proxy has to stand in front.
+
 ## Set up a new copy
 
 1. Copy `.env.example` to `.env` and fill in the blanks.

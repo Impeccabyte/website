@@ -129,7 +129,7 @@
           "uri": "internal:/payments",
           "links": [
             {
-              "title": "Ways to get paid",
+              "title": "Ways to take payments",
               "uri": "route:<nolink>",
               "links": [
                 {

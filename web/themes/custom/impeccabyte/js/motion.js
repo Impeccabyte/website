@@ -15,6 +15,8 @@
     let svg = target;
     while (svg.ownerSVGElement) svg = svg.ownerSVGElement;
     if (svg !== target) return svg;
+    // The street strolls inside a section that clips it, so it stands for itself.
+    if (target.matches('.street')) return target;
     if (target.matches('.sun')) {
       const street = target.parentElement.querySelector('svg.street');
       if (street) return street;
@@ -125,6 +127,16 @@
     attach(context) {
       once('motion', 'main.home', context).forEach((home) => {
         if (!Drupal.impeccabyte.calm()) new Motion(home);
+        const pauses = [...home.querySelectorAll('[data-pause]')];
+        pauses.forEach((pause) =>
+          pause.addEventListener('click', () => {
+            const still = home.classList.toggle('still');
+            pauses.forEach((button) => {
+              button.textContent = still ? Drupal.t('Play motion') : Drupal.t('Pause motion');
+            });
+            home.dispatchEvent(new CustomEvent('impeccabyte:still', { detail: still }));
+          }),
+        );
       });
     },
   };

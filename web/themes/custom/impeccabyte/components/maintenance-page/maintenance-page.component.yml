@@ -1,0 +1,5 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: "Maintenance page"
+description: "What visitors see while the site is in maintenance mode."
+group: Pieces
+status: stable

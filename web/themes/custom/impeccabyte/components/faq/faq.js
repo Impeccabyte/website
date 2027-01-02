@@ -15,11 +15,18 @@
           path: cup.dataset.src,
         });
         play.addEventListener('DOMLoaded', () => cup.setAttribute('data-on', ''));
-        new IntersectionObserver(([x]) => {
-          const still = cup.closest('.still');
-          if (x.isIntersecting && !still) play.goToAndPlay(0, true);
+        const home = cup.closest('.home');
+        let seen = false;
+        const pour = () => {
+          if (seen && !cup.closest('.still')) play.play();
           else play.pause();
+        };
+        new IntersectionObserver(([x]) => {
+          seen = x.isIntersecting;
+          if (seen && !play.loop) play.goToAndStop(0, true);
+          pour();
         }).observe(cup);
+        if (home) home.addEventListener('impeccabyte:still', pour);
       });
     },
   };

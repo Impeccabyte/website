@@ -1,0 +1,123 @@
+@layer detail {
+  .s-maintenance-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--white);
+    color: var(--ink-900);
+    .wrap {
+      width: 100%;
+      max-width: 1456px;
+    }
+    .s-maintenance-page__main {
+      position: relative;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      background: #DCEAF0;
+    }
+    .s-maintenance-page__logo {
+      position: relative;
+      z-index: 1;
+      min-height: 92px;
+      display: flex;
+      align-items: center;
+      svg {
+        display: block;
+        width: auto;
+        height: 30px;
+      }
+    }
+    .s-maintenance-page__say {
+      position: relative;
+      z-index: 1;
+      flex: 1;
+      padding-block: clamp(20px, 2.4vw, 40px) calc(13vw + 32px);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 24px;
+    }
+    .s-maintenance-page__heading {
+      max-width: 7.4em;
+      font-size: clamp(46px, 6.5vw, 104px);
+      line-height: .96;
+      text-wrap: wrap;
+    }
+    .s-maintenance-page__lead {
+      max-width: 38ch;
+      font-size: clamp(18px, 1.4vw, 21px);
+      line-height: 1.5;
+      p {
+        margin: 0;
+      }
+    }
+    .s-maintenance-page__links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .s-maintenance-page__scene {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      display: block;
+      width: 100%;
+      height: 38.9vw;
+    }
+    .s-maintenance-page__footer {
+      padding-block: 22px;
+      p {
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.5;
+        color: var(--ink-700);
+      }
+      a {
+        color: var(--ink-900);
+      }
+    }
+    @media (max-width: 900px) {
+      .s-maintenance-page__say {
+        padding-block: 12px 20px;
+      }
+      .s-maintenance-page__scene {
+        position: relative;
+        height: clamp(270px, 78vw, 520px);
+      }
+    }
+    /* The square swings a few times, then hangs still. */
+    @media (prefers-reduced-motion: no-preference) {
+      .load {
+        transform-box: view-box;
+        transform-origin: 1294px 44px;
+        animation: maintenance-lower 4.8s ease-in-out both;
+      }
+    }
+  }
+}
+
+@keyframes maintenance-lower {
+  0% {
+    transform: rotate(7deg);
+  }
+  18% {
+    transform: rotate(-5.5deg);
+  }
+  36% {
+    transform: rotate(4deg);
+  }
+  54% {
+    transform: rotate(-2.6deg);
+  }
+  72% {
+    transform: rotate(1.4deg);
+  }
+  88% {
+    transform: rotate(-.6deg);
+  }
+  100% {
+    transform: none;
+  }
+}

@@ -15,15 +15,15 @@
     "caption": "The business pictured is a made-up example.",
     "price": "$249",
     "price_note": "+ state fee",
-    "price_details": "+ state fee. Tax ID and first year of registered agent included.",
+    "price_details": "+ state fee. Tax ID, expedited filing and first year of registered agent included.",
     "extras": [
       {
         "label": "State fee",
         "value": "Set by your state"
       },
       {
-        "label": "Expedited filing, optional",
-        "value": "[rate:expedited] + any rush fee"
+        "label": "Expedited filing",
+        "value": "No charge"
       }
     ],
     "receipt_note": "You’ll see the total before you pay.",
@@ -54,7 +54,7 @@
     ],
     "band_background": "ink",
     "band_heading": "Your state sets the pace",
-    "band_lead": "Filings can take up to 4 weeks, depending on the state. Expedited filing can bring that down to about 3 days. Our fee is $99, plus any rush fee your state charges.",
+    "band_lead": "We expedite your filing at no charge, which can bring it down to about 3 days. Some states can still take up to 4 weeks.",
     "band_points": [
       {
         "heading": "You’ll need a registered agent",
@@ -106,15 +106,15 @@
     "caption": "The business pictured is a made-up example.",
     "price": "$249",
     "price_note": "+ state fee",
-    "price_details": "+ state fee. Tax ID and first year of registered agent included.",
+    "price_details": "+ state fee. Tax ID, expedited filing and first year of registered agent included.",
     "extras": [
       {
         "label": "State fee",
         "value": "Set by your state"
       },
       {
-        "label": "Expedited filing, optional",
-        "value": "[rate:expedited] + any rush fee"
+        "label": "Expedited filing",
+        "value": "No charge"
       }
     ],
     "receipt_note": "You’ll see the total before you pay.",
@@ -195,15 +195,15 @@
     "art": "service-nonprofit",
     "price": "$249",
     "price_note": "+ state fee",
-    "price_details": "+ state fee. Tax ID and first year of registered agent included.",
+    "price_details": "+ state fee. Tax ID, expedited filing and first year of registered agent included.",
     "extras": [
       {
         "label": "State fee",
         "value": "Set by your state"
       },
       {
-        "label": "Expedited filing, optional",
-        "value": "[rate:expedited] + any rush fee"
+        "label": "Expedited filing",
+        "value": "No charge"
       }
     ],
     "receipt_note": "You’ll see the total before you pay.",
@@ -487,6 +487,10 @@
       {
         "label": "State or county fee",
         "value": "Set where you file"
+      },
+      {
+        "label": "Expedited filing",
+        "value": "No charge"
       }
     ],
     "receipt_note": "You’ll see the total before you pay.",
@@ -753,8 +757,8 @@
         "value": "Set by your state"
       },
       {
-        "label": "Expedited filing, optional",
-        "value": "[rate:expedited] + any rush fee"
+        "label": "Expedited filing",
+        "value": "No charge"
       }
     ],
     "receipt_note": "You’ll see the total before you pay.",
@@ -959,8 +963,8 @@
         "value": "Set by your state"
       },
       {
-        "label": "Expedited filing, optional",
-        "value": "[rate:expedited] + any rush fee"
+        "label": "Expedited filing",
+        "value": "No charge"
       }
     ],
     "receipt_note": "You’ll see the total before you pay.",
@@ -1032,8 +1036,8 @@
         "value": "Set by your state"
       },
       {
-        "label": "Expedited filing, optional",
-        "value": "[rate:expedited] + any rush fee"
+        "label": "Expedited filing",
+        "value": "No charge"
       }
     ],
     "receipt_note": "You’ll see the total before you pay.",
@@ -1106,8 +1110,8 @@
         "value": "Set by your state"
       },
       {
-        "label": "Expedited filing, optional",
-        "value": "[rate:expedited] + any rush fee"
+        "label": "Expedited filing",
+        "value": "No charge"
       }
     ],
     "receipt_note": "You’ll see the total before you pay.",
@@ -1170,7 +1174,7 @@
     "layout": "dark",
     "art": "service-reinstatement",
     "price": "From $259",
-    "price_note": "+ state fee",
+    "price_note": "+ state fee and anything owed",
     "price_details": "+ the state’s fee and anything you owe it",
     "price_full": "From $259",
     "receipt_note": "You’ll see the full total before we start.",
@@ -1234,6 +1238,10 @@
       {
         "label": "State fee, back taxes and penalties",
         "value": "Set by your state"
+      },
+      {
+        "label": "Expedited filing",
+        "value": "No charge"
       }
     ]
   },
@@ -1258,8 +1266,8 @@
         "value": "Set by your state"
       },
       {
-        "label": "Expedited filing, optional",
-        "value": "[rate:expedited] + any rush fee"
+        "label": "Expedited filing",
+        "value": "No charge"
       }
     ],
     "receipt_note": "You’ll see the total before you pay.",

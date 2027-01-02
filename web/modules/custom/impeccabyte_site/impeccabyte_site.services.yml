@@ -27,3 +27,8 @@ services:
     tags:
       # Before the one that picks the admin theme.
       - { name: theme_negotiator, priority: 10 }
+  impeccabyte_site.skip_while_closed:
+    class: Drupal\impeccabyte_site\PageCache\SkipWhileClosed
+    arguments: ['@state']
+    tags:
+      - { name: page_cache_request_policy }

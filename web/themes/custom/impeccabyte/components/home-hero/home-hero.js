@@ -33,16 +33,6 @@
         show();
 
         const home = section.closest('.home');
-        const pauses = [...home.querySelectorAll('[data-pause]')];
-        pauses.forEach((pause) =>
-          pause.addEventListener('click', () => {
-            const still = home.classList.toggle('still');
-            pauses.forEach((button) => {
-              button.textContent = still ? Drupal.t('Play motion') : Drupal.t('Pause motion');
-            });
-          }),
-        );
-
         const trades = document.querySelector('.s-trades');
         SHOPS.forEach((name, n) => {
           const shop = section.querySelector(`.${name}`);

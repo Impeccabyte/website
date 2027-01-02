@@ -22,15 +22,6 @@
         display: none!important;
       }
     }
-    @media (max-width: 960px) {
-      .pause {
-        top: auto;
-        bottom: 46px;
-        right: 12px;
-        min-height: 44px;
-        font-size: 13px;
-      }
-    }
     .truck .wh {
       transform-box: fill-box;
       transform-origin: center;

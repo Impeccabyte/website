@@ -1,0 +1,18 @@
+<div class="s-maintenance-page">
+  <main id="main" tabindex="-1" class="s-maintenance-page__main">
+    <div class="wrap s-maintenance-page__logo">{{ art('logo') }}<span class="visually-hidden">Impeccabyte</span></div>
+    <div class="wrap s-maintenance-page__say">
+      <h1 class="big s-maintenance-page__heading">{{ heading }}</h1>
+      <div class="s-maintenance-page__lead">{{ lead }}</div>
+      <div class="s-maintenance-page__links">
+        {# An empty address loads the same page again. #}
+        <a href="" class="ib-btn ib-btn--lg ib-btn--strong">{{ 'Try again'|t }}</a>
+        <a href="mailto:howdy@impeccabyte.com" class="ib-btn ib-btn--lg ib-btn--white">{{ 'Email us'|t }}</a>
+      </div>
+    </div>
+    {{ art('scene-last-square', 's-maintenance-page__scene') }}
+  </main>
+  <footer class="wrap s-maintenance-page__footer">
+    <p>© {{ 'now'|date('Y') }} Impeccabyte, LLC. <a href="mailto:howdy@impeccabyte.com">howdy@impeccabyte.com</a></p>
+  </footer>
+</div>

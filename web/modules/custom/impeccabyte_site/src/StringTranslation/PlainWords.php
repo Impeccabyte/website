@@ -13,7 +13,7 @@ use Drupal\Core\StringTranslation\Translator\TranslatorInterface;
 final class PlainWords implements TranslatorInterface {
 
   private const WORDS = [
-    'Site under maintenance' => 'Closed for a quick repair',
+    'Site under maintenance' => 'We’re putting the site back together',
     'Login failed' => 'Too many tries',
     'The changes have been saved.' => 'Your changes are saved.',
     'Unrecognized username or password. <a href=":password">Forgot your password?</a>' => 'That username and password don’t match. Check both, or <a href=":password">reset your password</a>.',

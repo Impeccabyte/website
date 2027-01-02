@@ -19,7 +19,7 @@
               "I’m not sure yet"
             ],
             "button": "Start my business",
-            "text": "$249 plus the [state] filing fee. Tax ID and first year of registered agent included. You’ll see the total before you pay."
+            "text": "$249 plus the [state] filing fee. Tax ID, expedited filing and first year of registered agent included. You’ll see the total before you pay."
           },
           {
             "label": "Already open",
@@ -72,8 +72,8 @@
               "title": ""
             },
             "art": "line-papers",
-            "heading": "Start",
-            "text": "Your LLC, corporation or nonprofit, filed for you."
+            "heading": "Formation",
+            "text": "Your business entity’s documents, filed for you."
           },
           {
             "link": {
@@ -81,7 +81,7 @@
               "title": ""
             },
             "art": "line-calendar",
-            "heading": "Stay compliant",
+            "heading": "Compliance",
             "text": "Reports and reminders, in one place."
           },
           {
@@ -90,7 +90,7 @@
               "title": ""
             },
             "art": "line-card-machine",
-            "heading": "Get paid",
+            "heading": "Payments",
             "text": "Cards at the counter, online or on the road."
           },
           {
@@ -99,8 +99,8 @@
               "title": ""
             },
             "art": "line-bank",
-            "heading": "Bank",
-            "text": "Use yours, or open one with Mercury. New accounts can earn $250."
+            "heading": "Money",
+            "text": "Use your own bank, or open an account with Mercury."
           }
         ],
         "text_heading": "Take one, or take them all.",
@@ -136,7 +136,7 @@
           {
             "background": "green",
             "label": "Food trailer",
-            "heading": "Park anywhere. Get paid there.",
+            "heading": "Park anywhere. Take payments there.",
             "lines": [
               "Take cards with no counter",
               "See what each city asks for",
@@ -700,7 +700,7 @@
     "sections": [
       {
         "type": "sale_hero",
-        "heading": "Get paid, and know what it costs",
+        "heading": "Payments, and what they cost",
         "lead": "Take cards in person, online or on the road. Every fee is in writing before you sign.",
         "links": [
           {
@@ -1144,7 +1144,7 @@
           "uri": "internal:/payments",
           "title": "Payments"
         },
-        "heading": "Get paid without standing there",
+        "heading": "Payments without standing there",
         "lead": "Send a link, add checkout to your site or bill on a schedule. You don’t need a website to start.",
         "links": [
           {
