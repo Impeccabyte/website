@@ -35,8 +35,8 @@ function impeccabyte_site_deploy_0001_free_expedited_filing(): string {
     ['paragraph', 'field_heading', 'Get paid, and know what it costs', 'Payments, and what they cost'],
     ['paragraph', 'field_heading', 'Get paid without standing there', 'Payments without standing there'],
     ['node', 'field_price_details', '+ state fee. ' . $included[0], '+ state fee. ' . $included[1]],
-    ['node', 'field_band_lead', 'Filings can take up to 4 weeks, depending on the state. Expedited filing can bring that down to about 3 days. Our fee is $99, plus any rush fee your state charges.', 'We expedite our part of your filing at no charge. After that, it’s up to your state, and some states can take up to 4 weeks.'],
-    ['node', 'field_answer', $long, '<p>We expedite our part of every filing at no charge. After that, your state sets the pace, and some states can take up to 4 weeks.</p>'],
+    ['node', 'field_band_lead', 'Filings can take up to 4 weeks, depending on the state. Expedited filing can bring that down to about 3 days. Our fee is $99, plus any rush fee your state charges.', 'We expedite our part of your filing at no charge. After that, timing varies by state.'],
+    ['node', 'field_answer', $long, '<p>We expedite our part of every filing at no charge. After that, timing varies by state.</p>'],
     ['menu_link_content', 'title', 'Ways to get paid', 'Ways to take payments'],
   ];
 
